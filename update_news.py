@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Fetch RSS/Atom feeds from the tracker's sites and write news.json."""
-import json, re, sys, html, urllib.request
+import json, re, sys, time, html, urllib.request, urllib.parse
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
@@ -19,16 +19,33 @@ FEEDS = {
     'Codrops': 'https://tympanus.net/codrops/feed/',
     'Core77': 'https://www.core77.com/blog/rss.xml',
     'Webflow': 'https://webflow.com/blog/rss.xml',
+    'A List Apart': 'https://alistapart.com/main/feed/',
+    'UX Planet': 'https://uxplanet.org/feed',
+    'CSS-Tricks': 'https://css-tricks.com/feed/',
+    'Lovable': 'https://lovable.dev/blog/rss.xml',
+    'Fast Company': 'https://www.fastcompany.com/co-design/rss',
+    'Designboom': 'https://www.designboom.com/feed/',
+    'Medium UX': 'https://medium.com/feed/tag/ux-design',
+    'Medium Figma': 'https://medium.com/feed/tag/figma',
+    'Hacker News': 'https://hnrss.org/newest?q=figma+OR+%22design+system%22+OR+%22UX%22&points=30&count=30',
+    # Sites without a public feed: follow them through news search
+    'Adobe': 'gnews:Adobe Firefly OR Photoshop OR Illustrator AI',
+    'Canva': 'gnews:Canva AI design',
+    'Midjourney': 'gnews:Midjourney',
+    'Framer': 'gnews:Framer AI website',
+    'Google Design': 'gnews:"Google Stitch" OR "Material Design" AI',
+    'Sketch': 'gnews:Sketch OR Penpot design tool AI',
 }
 DAYS = 90
-MAX_ITEMS = 80
+MAX_ITEMS = 120
+PER_SEARCH = 6
 AI = re.compile(r'\b(AI|artificial intelligence|generative|agent|LLM|GPT|Claude|Gemini|Firefly|Midjourney|copilot|prompt)\b', re.I)
 HIGH = re.compile(r'\b(Figma|agent|Claude|prototyp\w*|design system|launch\w*|release\w*)\b', re.I)
 CONFIG = json.loads(Path(__file__).with_name('keywords.json').read_text())
 KEYWORDS = CONFIG['keywords']
 DESIGN_RE = [re.compile(r'(?<!\w)' + re.escape(t) + r'(?!\w)', re.I) for t in CONFIG['design_terms']]
 OFF_TOPIC = re.compile(r'\b(stock|shares|lawsuit|sued|funding|raises \$|valuation|IPO|election|chips?|Nvidia|regulat\w+|antitrust|data center|layoffs?|billion)\b', re.I)
-GENERAL_SOURCES = {'The Verge', 'TechCrunch', 'Dezeen', 'Core77'}
+GENERAL_SOURCES = {'Fast Company', 'Designboom', 'Hacker News', 'The Verge', 'TechCrunch', 'Dezeen', 'Core77'}
 
 
 def relevance(title, text):
@@ -110,16 +127,65 @@ def rank(sents, terms):
     return [s for _, _, s in top]
 
 
+STOP = set('the a an and or of to in on for with is are was were how why what new your you its this that from by at as it be can will more now just into about'.split())
+
+
+def tokens(title):
+    return {w for w in re.findall(r'[a-z0-9]+', title.lower()) if len(w) > 2 and w not in STOP}
+
+
+def group(items):
+    # Merge stories about the same thing: keep the richest item and list the others as "also covered by".
+    items = sorted(items, key=lambda i: (i['gnews'], -i['size'], -i['rel']))
+    out, toks = [], []
+    for it in items:
+        t = tokens(it['title'])
+        for k, o in enumerate(out):
+            u = t | toks[k]
+            if u and len(t & toks[k]) / len(u) >= (0.3 if it['source'] == o['source'] else 0.5):
+                o.setdefault('also', []).append({'source': it['source'], 'title': it['title'], 'url': it['url']})
+                o['ts'] = max(o['ts'], it['ts'])
+                o['rel'] += 1
+                break
+        else:
+            out.append(it)
+            toks.append(t)
+    # News-search sources are noisy: keep only each query's best stories (most covered, then most relevant).
+    best = {}
+    for o in out:
+        if o['gnews']:
+            best.setdefault(o['source'], []).append(o)
+    drop = {id(o) for lst in best.values() for o in sorted(lst, key=lambda o: (-len(o.get('also', [])), -o['rel'], -o['ts']))[PER_SEARCH:]}
+    return [o for o in out if id(o) not in drop]
+
+
 def main():
     cutoff = datetime.now(timezone.utc) - timedelta(days=DAYS)
     items, seen = [], set()
     for source, url in FEEDS.items():
         try:
-            req = urllib.request.Request(url, headers={'User-Agent': 'DesignAITracker/1.0'})
-            xml = urllib.request.urlopen(req, timeout=20).read()
+            gnews = url.startswith('gnews:')
+            if gnews:
+                url = 'https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=' + urllib.parse.quote(url[6:] + ' when:90d')
+            req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 DesignAITracker/1.0'})
+            for attempt in range(3):
+                if gnews:
+                    time.sleep(3 + 8 * attempt)
+                try:
+                    xml = urllib.request.urlopen(req, timeout=20).read()
+                    break
+                except urllib.error.HTTPError as ex:
+                    if ex.code != 429 or attempt == 2:
+                        raise
             for title, link, pub, desc in entries(xml):
                 d = parse_date(pub or '')
                 title, text = clean(title), clean(desc)
+                publisher = ''
+                if gnews:
+                    title, _, publisher = title.rpartition(' - ')
+                    text = ''
+                    if not title:
+                        continue
                 if not d or d < cutoff or not link.startswith('https://') or link in seen:
                     continue
                 blob = title + ' ' + text
@@ -137,7 +203,8 @@ def main():
                 why, tryit = advice(blob)
                 items.append({
                     'date': f'{d.day} {d.strftime("%b")}', 'ts': d.timestamp(), 'source': source,
-                    'title': title, 'summary': clean(text, 140) or title, 'url': link,
+                    'title': title, 'summary': clean(text, 140) or (f'Via {publisher}.' if publisher else title), 'url': link,
+                    'rel': rel, 'size': len(text), 'gnews': gnews,
                     'keywords': matched[:5], 'priority': 'high' if high else 'medium',
                     'points': [bold(clean(p, 220 if high else 160), matched) for p in pts],
                     'why': ('**Important:** ' if high else '') + bold(why, matched),
@@ -146,9 +213,11 @@ def main():
                 })
         except Exception as ex:
             print(f'skip {source}: {ex}', file=sys.stderr)
+    items = group(items)
     items.sort(key=lambda i: -i['ts'])
     for i in items:
-        del i['ts']
+        for k in ('ts', 'rel', 'size', 'gnews'):
+            del i[k]
     out = {'updated': datetime.now().strftime('%-d %B %Y'), 'keywords': KEYWORDS, 'items': items[:MAX_ITEMS]}
     Path(__file__).with_name('news.json').write_text(json.dumps(out, ensure_ascii=False, indent=1))
     print(f'{len(out["items"])} items from {len(FEEDS)} feeds')

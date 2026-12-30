@@ -24,6 +24,49 @@
  ],
  "items": [
   {
+   "date": "30 Dec",
+   "source": "Midjourney",
+   "title": "An enthusiast created a 3D city in Blender using Claude from a single image. Midjourney",
+   "summary": "Via GameGPU.",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMkhhc2hlMWJndFZIeUNSR2ZCS3NZQm9xMURCV1BEeVFwT2R0VTNRc0FnMi1oVHdmMm5CNXdNZk8zNmJGZTNBenNIeEVzeUZ0alMyTmlCY1RSRDFjVVd4a2lMTTlEeUhtT0dGZWZyR0pXWFMwcWYzTzMxb29leV9zWkx1TzdsSm5lMUJERGVKeDZwWm1YVFp6VjVqLVl1MVhveGhsTktrSjc1OGRvVzJYLVZUaG84N3BHTWRsaS1vYXk4bXVS?oc=5",
+   "keywords": [
+    "Midjourney",
+    "Claude"
+   ],
+   "priority": "medium",
+   "points": [
+    "An enthusiast created a 3D city in Blender using **Claude** from a single image. **Midjourney**"
+   ],
+   "why": "AI assistants are quickly becoming part of design research and prototyping.",
+   "tryIt": "Run **one real task** (a flow, a copy edit, a prototype) and note what you had to fix.",
+   "long": []
+  },
+  {
+   "date": "29 Dec",
+   "source": "Adobe",
+   "title": "How to use Adobe Firefly to level-up your AI image generation",
+   "summary": "Via TechRadar.",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONW9famxWWnpxQ2tYYXE2bzhCczhwZlpQd0R2OGxCMEEzVVNrTUJDcWdlekltMDI2WmJ2U2RaalVYUmRBQjFLbFU4ejF0b3FfMXZoN0tROVJVZHVOWlhVTGNZVzBFd3U3ak8xODhwMTE3ZXRqSjNsYXVodnd3Y3JLWXFlUDlWc2xBRWRDOXp0cTBRMlhiV1Z6elRVdlFJcVlrR0txMHlJcjBnWE11MEE?oc=5",
+   "keywords": [
+    "Adobe",
+    "Firefly"
+   ],
+   "priority": "medium",
+   "points": [
+    "How to use **Adobe** **Firefly** to level-up your AI image generation"
+   ],
+   "why": "**Adobe** tools often sit in production workflows, so check what is stable and what is beta.",
+   "tryIt": "Test the new feature on **one asset** and compare it with your usual process.",
+   "long": [],
+   "also": [
+    {
+     "source": "Adobe",
+     "title": "Four ways creators can use Adobe Firefly’s image and video AI tools in 2027",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWkRoYnlvbFdiZW9obDdKeUlDeEpFSkFIc09rdHFfamhsSHlpS3NORXRCYWIySlJ6YnNMRlhtbjRIem13TlY1eWo0R3g4RkpFU1QzQ2NOLUQ4SnJPQS0tcnlQb0duT1N0bG1OYTF3aU1ZTnVrMlAzLTVoT2lLWkRLOWhJMllMdzA4cjRrYkhySlI1bWYtSmU4UFQxbE9adGFjMXF5Wjk4UmE4RGF4UE8wTnYzekt1N0VERmRkR0RvdXM?oc=5"
+    }
+   ]
+  },
+  {
    "date": "29 Dec",
    "source": "UX Collective",
    "title": "Decoding the future: The evolution of human experience",
@@ -96,6 +139,36 @@
    "long": []
   },
   {
+   "date": "10 Nov",
+   "source": "Adobe",
+   "title": "The New Adobe Firefly AI Is All About Video Editing",
+   "summary": "Via CNET.",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdnJKdEcwTS05bWJ2Rm5wZktieGRzdENiTkF4cXczYzFQeGlDUmtXVHU5WmZBMU91M1RNNTI3bGJmNk9zVjYwQzd2UWJjUkE2SzA2VklvNGgzUXN4QlFodjdhdWFtRldOSEtWZDJWd2lScDJCdW1KTlc4d1cxZUEwZmtxMVRTeHN3cWR3?oc=5",
+   "keywords": [
+    "Adobe",
+    "Firefly"
+   ],
+   "priority": "medium",
+   "points": [
+    "The New **Adobe** **Firefly** AI Is All About Video Editing"
+   ],
+   "why": "**Adobe** tools often sit in production workflows, so check what is stable and what is beta.",
+   "tryIt": "Test the new feature on **one asset** and compare it with your usual process.",
+   "long": [],
+   "also": [
+    {
+     "source": "Adobe",
+     "title": "Adobe Firefly vs Runway vs Kling: AI Video Generation for Creators",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTm5NNGRLZ3hsOWoxUXFQTnBCVVMzdDR5Z0VrQ01uV2VsOFlndndaQWtUU3lLU0xyNVFCY2tiX0tPajdjSEFYbjFfbTkxTkxvRTkzOEp1Y2RRREE4UmdncktSdnY4MW1oVnJvTXFHNFAyTEdPU2Nrd1ZpYXVNZ1o1QWxVR0I0Wlp2TDhBc0FFU3hnZw?oc=5"
+    },
+    {
+     "source": "Adobe",
+     "title": "How to bring AI video generation into a professional video workflow with Adobe Firefly",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQLXRHdW9CZFMyZDNPaFQyMlRwLXZZbnNnN3liUFgzLW9hX052ZnJ0LVZ4T1dWOXFpM0JISVdqMjJBcjVpTkphcDlsdVVMeEVrcFgwTkN2RVlwX05Rcm4yRzlZSkhHVXV1TEtyeWMyWi1qdzRwLXBvR1ZMTndsUk9KWF9yQ2dzTl9QUlFlQ05kb2FnMV81QmdRYi1rekZhOExHRHQxS1BtU1VwMGxhN3o1TTVPbHF6eklFZ2d4UjJWTHR6QTI1WV84Q1NmOWNwQ3M?oc=5"
+    }
+   ]
+  },
+  {
    "date": "27 Dec",
    "source": "UX Collective",
    "title": "The danger of delegating UX research synthesis to AI",
@@ -113,6 +186,23 @@
    ],
    "why": "**Accessibility** problems multiply when AI output is shipped without review.",
    "tryIt": "Run the result through a **contrast and keyboard check**.",
+   "long": []
+  },
+  {
+   "date": "27 Dec",
+   "source": "Google Design",
+   "title": "Best AI for UI Design (2026): 5 Tools, One Brief, Tested",
+   "summary": "Via Fello AI.",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA4UWEtUFMya0MtNWt5eVdVUkIxclB1OGhpd1EzRVlPX0VscVdzSE1QVW5FRnZQYndST0JiQXZuTjZETFhqZmJTaTdULU5yWDdhMDhfVg?oc=5",
+   "keywords": [
+    "UI"
+   ],
+   "priority": "medium",
+   "points": [
+    "Best AI for **UI** Design (**2026**): 5 Tools, One Brief, Tested"
+   ],
+   "why": "It shows how AI is changing design work.",
+   "tryIt": "Read the source and pick **one idea** to test in your next project.",
    "long": []
   },
   {
@@ -196,7 +286,14 @@
    ],
    "why": "It shows how AI is changing design work.",
    "tryIt": "Read the source and pick **one idea** to test in your next project.",
-   "long": []
+   "long": [],
+   "also": [
+    {
+     "source": "NN/g",
+     "title": "Top 10 UX Articles of 2026",
+     "url": "https://www.nngroup.com/articles/top-articles-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication"
+    }
+   ]
   },
   {
    "date": "24 Dec",
@@ -211,6 +308,25 @@
    "points": [
     "Simon, Psychological Review (**1956**) Herbert Simon described a version of this seventy years ago.",
     "In **1956** he wrote that organisms adapt well enough to ‘ satisfice ’."
+   ],
+   "why": "It shows how AI is changing design work.",
+   "tryIt": "Read the source and pick **one idea** to test in your next project.",
+   "long": []
+  },
+  {
+   "date": "22 Dec",
+   "source": "UX Planet",
+   "title": "Opus 5.6 for UI Design",
+   "summary": "Anthropic just released its new state-of-the-art AI model, Opus 5.6. And the product design community’s response to this model has been……",
+   "url": "https://uxplanet.org/opus-5-6-for-ui-design-36c8bbf8a13b?source=rss----819cc2aaeee0---4",
+   "keywords": [
+    "UX",
+    "UI"
+   ],
+   "priority": "medium",
+   "points": [
+    "Anthropic just released its new state-of-the-art AI model, Opus **5.6**.",
+    "And the product design community’s response to this model has been… Continue reading on **UX** Planet »"
    ],
    "why": "It shows how AI is changing design work.",
    "tryIt": "Read the source and pick **one idea** to test in your next project.",
@@ -239,22 +355,129 @@
    "long": []
   },
   {
-   "date": "18 Dec",
-   "source": "NN/g",
-   "title": "Top 10 UX Articles of 2026",
-   "summary": "Summary: These 10 user-experience articles published in 2026 were the most popular at launch. The following user-experience articles…",
-   "url": "https://www.nngroup.com/articles/top-articles-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+   "date": "14 Dec",
+   "source": "Midjourney",
+   "title": "Midjourney V9 launches with Thinking mode, 4K upscaler and live preview",
+   "summary": "Via Pasquale Pillitteri.",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNN19RbU9FMTZjRnREX1IwTVdNS3k3cXBZRThwekoySDNrVGZPZy1DM1AtNHp5Y3UxLTJQckd5YlNJSlU0ckdGdHVubXJSVXV1X2NoUHFEc084VG5FZXhQcUtRQ0sxVjRXVWluV01LbHNTdDZmak13RVkzM0RKeHJKMUZxSXN5a3FmVE9ESC1DVE5sd2JJWENSMWYzbFc?oc=5",
    "keywords": [
-    "UX"
+    "Midjourney"
    ],
    "priority": "medium",
    "points": [
-    "The following user-experience articles published in **2026** were the most popular with our audience at launch: **UX** faced instability from layoffs, hiring freezes,…",
-    "Summary: These 10 user-experience articles published in **2026** were the most popular at launch."
+    "**Midjourney** V9 launches with Thinking mode, 4K upscaler and live preview"
    ],
    "why": "It shows how AI is changing design work.",
    "tryIt": "Read the source and pick **one idea** to test in your next project.",
-   "long": []
+   "long": [],
+   "also": [
+    {
+     "source": "Midjourney",
+     "title": "Midjourney announces V9 with previews as you type and “thinking mode”",
+     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFB6X0pEYWRwMUZlR3BOU1d5SENad0RkR08yTmZwdTVjVEswbFdMN3g4X2ZlcVRHMlZaOEVyMWxUdzN6UQ?oc=5"
+    },
+    {
+     "source": "Midjourney",
+     "title": "Midjourney moves users to V9 with a thinking mode and 4K upscaler",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQN0p0NHFOOGtHMHBzV0FGMkprdEZTcm5hTXZMZC03U2tFRkxHd3c0c3ltVVdYWjhaR0U5cmN6eTkyeEhXUTFzclNFVHA4eDFjQ3pmQTBhbFN1UjNzNmF6MGhXU1JYMzlnZkpYMFRxSVpwNW1SZUhHdDZvMVUzMldRMEx4MjhvY3JfXzBFWThpMA?oc=5"
+    }
+   ]
+  },
+  {
+   "date": "16 Dec",
+   "source": "Adobe",
+   "title": "Adobe Adds Generative AI Kill Switch to Lightroom and Photoshop",
+   "summary": "Via PetaPixel.",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRjBVNTBvVk9SY3lITVZ2NENUeXVCTjlsRHotVUx0NGpGX3IyR2g0bUF0YzdpQnpxLWo4NG5FYlFKRlRkb1M4dDc4eE5FNlEteWVQVGd3eklUWmRXa1dveVJMSm91MGNsUUplR2lnUVBjU0s4TDFRWVZkX3Q2Q2hrMVU0anRMb2o2UkJVRkJWanJzNzlteUZ1M0o0V0t5dw?oc=5",
+   "keywords": [
+    "Adobe",
+    "Photoshop",
+    "generative"
+   ],
+   "priority": "high",
+   "points": [
+    "**Adobe** Adds **Generative** AI Kill Switch to Lightroom and **Photoshop**"
+   ],
+   "why": "**Important:** **Adobe** tools often sit in production workflows, so check what is stable and what is beta.",
+   "tryIt": "Test the new feature on **one asset** and compare it with your usual process.",
+   "long": [],
+   "also": [
+    {
+     "source": "Adobe",
+     "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTDFab21zaXJMY281bXZlcjBGYTBnSkx1TTZldzZoYXU0a09iS0lsMzF0ZW9YT056LV9Zb2xpWF9VeWpabFZFQi12Y0U4cGJ1UHd6b1dGbEd1SHdBVzMtaEN4R1RGWnQ5TGI5V0xweF9tNVFPODl2bUFwUnBEZDhWb0RTUjFLamtNVVUyblVfa2dON3VnX2x6X2VEU0w5d2tjRnVCMw?oc=5"
+    },
+    {
+     "source": "Adobe",
+     "title": "Adobe Adds Option to Turn Off Generative AI in Photoshop",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSmNiTVoxNlFwNXRrZ2RtSFo3RTJpaFE0MjAtWjVSYUROT09ZcjFmcVY2Y0JiTUUteFlUb2RMU01xSWtlM2psMDVkMnN3Zkc1UndkRzVyNXNxMGRvTHpfWmNjTTZyWmI5WlQ2dmUtSWlJNnBjZTEyRGZBcTZBUG53OG5QZ0lwdEpWWTFXZzNkRkVBOUk?oc=5"
+    },
+    {
+     "source": "Adobe",
+     "title": "Adobe adds an off switch for generative AI in Photoshop and Lightroom",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNnRhbHpmbWdLQUVZUEpkWlpRRW5fbVhnM3N5TzRKcEdoTGZmMnlYUDlIcHVuR0hNWldWVjRMdG9SUHNOVXNoY1kxaTZTWkN3ZEQtLVRaZWoxOG9JNWVHN1h0Q1VCU3RvOGlzNnZsanhDSmlfVjJVTzBZV1hJbWxwaVN3RVYxQdIBlgFBVV95cUxOZjhxbTZmb1VsdnZPenAwMUNHZDhZM1NkdldqSm4xMF9XUTJYZEVPeFhtZ2JxMDZFcUg0VzRTSTd0MjM0VU9fa1NSLXFwdWdodGxjZEFmVXdvcFM4aU1YOVpYc0VUN0dVdkFxZ1FLNWFOOEFiUTFFQ3ljTmQwR2FNNk5lT1R2YU5MaXBlRkNwTHpqQWFYbVE?oc=5"
+    },
+    {
+     "source": "Adobe",
+     "title": "Adobe Adds Generative AI Opt-Outs to Photoshop and Lightroom Classic",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWlotWDFGTEJJcFQwNDVYckxTTWE1eWdwMkNUSWpRQkdoRUNtcUl3UWd2UXlyb043bk1tSFB5MkdNNTN6dVpCRjkyRnJQZ0lZUGQ2aTV3QjFmZm1VMUpubzQ3aXpTN3lkRjhxd3EtWTJXczhhTEtDTWs4dWM1MmxNNW00ZlBucDN2clJpSVpaR19IMmVB?oc=5"
+    },
+    {
+     "source": "Adobe",
+     "title": "Adobe Photoshop now has an AI off switch",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMHh5V3pBMjdkYmxiM19RUjRoQWxncmNxQXdfSElzU2x0c2ppem1GdjhKaVBxVTJHaUpka2RPcGtuZk5MaWVWTzhoTXYxRFYxd2xBWWFkQVNNVDZ4aDNTTWFvMll6aDBCVDl1WUpRdmZVX0MyQkRBS2cxNU1DZzBtVlNycTY1RlhfVHpSdnhR?oc=5"
+    },
+    {
+     "source": "Adobe",
+     "title": "Adobe is giving you a kill switch to stop AI features in Photoshop and Lightroom",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS05Pc3E3dFBuY19NWmpNSXlFck9FV1hWeVNTM3o1VUlQNk5zV2JFSWFsU2xIcXNWNG5wa0tZd2Z5Z3dMdVJUYXlNOVVxSnpFVFBsRzk4X21kQWo2bl9jS01QeHJLNUpEbGVYVTFOR1g2c0poWlhuT1U5OGNfQUlKYXNBdXNrX1g4?oc=5"
+    },
+    {
+     "source": "Adobe",
+     "title": "Adobe Photoshop and Lightroom Get a Generative AI Off Switch",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ2dfNngxQ2VLZVM0cHBkelZMN0hhbVYwNmNsQW5qRWl3dDdOV0FjYXQ5ZFhXZTFseTI4V0p6bS00QU1wUk5mTXh1dHpYbWZyRUtOODlKbkg3SHloTFdEeTdKaHVIek9NOGVKZXVoVzlmSTVhR1c3WjUzNTMwaU4zclV5RVFWTFFxUHRNMXd5bUhaZzhSbUg3cm9Yaw?oc=5"
+    },
+    {
+     "source": "Adobe",
+     "title": "Adobe will allow Photoshop and Lightroom users to turn off generative AI if they want",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPd3FIWVd2dVJmSXdoenBmRy1fY21kb0F1V2RJS2xRWDNTUEViQUJZRW51dzVuRjZYOWdfTjRjeVozU0N3UVhjdWFmd2FFbWJ5bGNtSzNzZkpnRXIxMmtiUThpaGZpeFpZODBZRFh1RVZEbUJRbDBuRFVXZy1IWEMyazVIaHY0T3JOX09iUmpfQkROaEtjcGM0UlJDdw?oc=5"
+    },
+    {
+     "source": "Adobe",
+     "title": "Adobe Expands Photoshop AI Tools and Adds Glow Effects to Lightroom",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONUNlR3Z5QURwUF9SSW83YjJEUDg5ZjFPVUxrU0VHUUlDMGcyX25uWVRNUmpsZVBIQmdSQzFqbERnSmxvYXE2QVdubWVCaWtjbmFOeTAxWnBTWDRRaGJrS0xPUnV0ZnQ4a0ozZm1pVzlqQy1lNXpqNkVJRWFINHhxQ19NWWYyQzJmNFNFM1dHTGl3Y2Z6dl82a2xXQWNZWlZXbDRQSW03Q3E4dw?oc=5"
+    },
+    {
+     "source": "Adobe",
+     "title": "Tired of Generative AI? Adobe Just Added an Off Switch to Photoshop and Lightroom",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYmRHQXN3WjZMbUVhVmJGUF8yVzhpcXhueUlWWV8yN0VRb0c4eHdIZ0dDdkZCQ1dBSXQtYXZGWTE1Y1o0SDNITHk4eFdqZVV1QTVPMFB4RmN4Q1FUV205Y0tmR2l6a3lWdFpBdGl2clhEXzBlVkRtREI3S2sySlZmbGdVMnZvTUlOeG1BaWoya0Fxdw?oc=5"
+    },
+    {
+     "source": "Adobe",
+     "title": "Adobe announces AI off button for Photoshop and Lightroom",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQS0xUOHNTYzNqNy1RdWNCY0FJRmNneVc4UHFWR1FkVi04WFhPQzRvazUwV1JPQzE0eFpXRy0zM2lQSDlrajZYV3l1aFJvZXJaRmoxSlRPQktGTWI0bFFIWmVxTlp1Q1JkaUFVUE1INmpmTGREazlQNHVJa2drZF9nLTBseUNPNmhMdWRVdV8tSlA?oc=5"
+    },
+    {
+     "source": "Adobe",
+     "title": "Adobe adds a one-click switch to turn off generative AI in Photoshop and Lightroom",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObnNvblhENjdBZ0FzdmM2MEw4RTBFQkIwNG51blpjQnBBYjgzREtVam9pdEpTNFV3V0dvaXRqNXhCZWdKaWltaDlVN2NtNTBRa0ZPN09zX0c1WjNTVDA0bHJ2MklXM2JpOVNlbjI1RkJvdmdmWGItWDhkV21sWlZHaXJMMTlJckdTcDNFemJnUGtSX2N1Mm50X2l1QUZMUDVHQTFRVVNaRGx1VFdSSFd3?oc=5"
+    },
+    {
+     "source": "Adobe",
+     "title": "Adobe Adds a Switch to Turn Off Generative AI in Photoshop",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1VbVZCOHY1Yl9HZEJkQXJJc0lHZVZnR19fR3BGTG45MHFjZWo2ckcxemJ1SWJIMDZ2cGdWS2FITXk1Yll6Y1FHTHBXQWJqWlBYMUNKMU5jS3BLQjRZbHkweEpGUDdDNDhHaHRjX3R3czM?oc=5"
+    },
+    {
+     "source": "Adobe",
+     "title": "How to Turn Off Generative AI in Photoshop and Lightroom",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQXBqUWNibnBLa2VUNGpaMk5qWWRLQm0zNUxDNU9vQ2wxZ0trWTdzbGg5MTAyUFl5RF9tRFc4Y0tIQWNTWkotX04yWXlaMGdiM3h2SW5YMXl5cFc5Q3pRRURFZFkyVTVJN1NJVE5rY1RIR0ZOWGN6VEgwTk1iVG8yNTJQeDMteXlEdm9ndnJyNTdhYUJTaWxVMEQta1VrS1JlandsZkJGYURXQklOc01kal9tVGdYVmlXSEZjMA?oc=5"
+    },
+    {
+     "source": "Adobe",
+     "title": "Photoshop and Lightroom will let you disable generative AI",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPY29rU0k1d2QxRVA5UmxybkI5eVBsNzI5UVV5Q3gxN3VXem9kcW1ESVowWG1KcXZycHJnVmJkNXpEb3JVcHc4OWhtSUlWbmg0SzdrT0o4TEg4TDhPS0hBZlkzaXZLbF9Xd3gtNDJ5VldNRU9PaXpxQjNwN3k2OGI0SVQ1WXIzXzlhTkY2RTd3?oc=5"
+    }
+   ]
   },
   {
    "date": "17 Dec",
@@ -284,23 +507,34 @@
    ]
   },
   {
-   "date": "17 Dec",
-   "source": "Webflow",
-   "title": "MCP updates let your agent audit your site",
-   "summary": "Webflow MCP updates give your agent performance, SEO, and accessibility audits, component slot actions, backups, and more. See what's new.",
-   "url": "https://www.webflow.com/blog/mcp-site-audits",
+   "date": "16 Dec",
+   "source": "Adobe",
+   "title": "Adobe Faced Intense Backlash for Forcing AI Into Photoshop. Now You Can Turn It Off",
+   "summary": "Via Inc.com.",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPS1Noc01kRzhLTUZvN3BReTlkQXUxZEZmZUZzM04weFk4ZnRFRzBvSGpzT0VXak4xZUgyUGsyVkZZYVBqOHAzUmhnMWl5V2FrclhxYUw0MWJKSk5Oek05UXduX0xmYXkzQ0dkd1V0ajIwSlBwVjhzSGtpUjB4NkpPU3ZrVkhiYmlnb2ZqRGxwNHhGMm9qUjM0SkxKQnBmcFdyVS03V3VqVW1JaFd2Ql9YSDh3LWIxd09TYm1sdGR4dw?oc=5",
    "keywords": [
-    "Webflow",
-    "agent",
-    "accessibility"
+    "Adobe",
+    "Photoshop"
    ],
    "priority": "medium",
    "points": [
-    "**Webflow** MCP updates give your **agent** performance, SEO, and **accessibility** audits, component slot actions, backups, and more."
+    "**Adobe** Faced Intense Backlash for Forcing AI Into **Photoshop**. Now You Can Turn It Off"
    ],
-   "why": "Agents act on your files for you, so agree what they may change and who reviews it.",
-   "tryIt": "Give an agent **one small, reversible task** and review every change.",
-   "long": []
+   "why": "**Adobe** tools often sit in production workflows, so check what is stable and what is beta.",
+   "tryIt": "Test the new feature on **one asset** and compare it with your usual process.",
+   "long": [],
+   "also": [
+    {
+     "source": "Adobe",
+     "title": "Adobe Photoshop, Lightroom Get AI Toggle: Here’s How to Turn AI Off",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPR1pCc0VMUTJYX0lFRlV1S2VCSkVyc05pekJMRG1SejhOQTI5S1diMEFFdEZsck9uTHY1RUhyRV9DZFBFZXZsNkxIS2tOTHZlTzZvWko5dHdfZnVTbVI3LW9qem1iRGV4SzhfVlY3S2RYa3pGVVp3LVdsN1NpbjNzTGVTZGh2QW5uY2F5dGIzS3BUblBsamc?oc=5"
+    },
+    {
+     "source": "Adobe",
+     "title": "Adobe turn off AI — Why Photoshop Added a Generative AI Toggle",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE94NzhpeWhGZkp6NldpS0lWR2dtZDJ2aVNIbkp3TUdTVDk1N2YyY2VlYUpWUWdONk5pd0F5OTc1bk11TzBXRlZETWZXRjNUSnB5VWlVSEZyN1hYTF9PaVFRcWNTcGhhWnhMd0U2V3hJT0pDRWd3MzhodVJ1QWs1UQ?oc=5"
+    }
+   ]
   },
   {
    "date": "17 Dec",
@@ -318,6 +552,32 @@
    ],
    "why": "AI assistants are quickly becoming part of design research and prototyping.",
    "tryIt": "Run **one real task** (a flow, a copy edit, a prototype) and note what you had to fix.",
+   "long": [],
+   "also": [
+    {
+     "source": "Webflow",
+     "title": "How to build an AI content generator for Webflow",
+     "url": "https://www.webflow.com/blog/ai-content-generator-webflow"
+    }
+   ]
+  },
+  {
+   "date": "17 Dec",
+   "source": "Webflow",
+   "title": "MCP updates let your agent audit your site",
+   "summary": "Webflow MCP updates give your agent performance, SEO, and accessibility audits, component slot actions, backups, and more. See what's new.",
+   "url": "https://www.webflow.com/blog/mcp-site-audits",
+   "keywords": [
+    "Webflow",
+    "agent",
+    "accessibility"
+   ],
+   "priority": "medium",
+   "points": [
+    "**Webflow** MCP updates give your **agent** performance, SEO, and **accessibility** audits, component slot actions, backups, and more."
+   ],
+   "why": "Agents act on your files for you, so agree what they may change and who reviews it.",
+   "tryIt": "Give an agent **one small, reversible task** and review every change.",
    "long": []
   },
   {
@@ -401,6 +661,158 @@
    "long": []
   },
   {
+   "date": "30 Nov",
+   "source": "Midjourney",
+   "title": "What Is Midjourney? How to Use This AI Image Generator (2026)",
+   "summary": "Via Shopify.",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LYzd4bzQybTNqYnBPNEhPUjlVSnFySDFrQm5JNzFtcUhaZnFRc3o4UHUtTGJEcEprdHhHRjZfOXZfbThxamQ4RVBzUTFsNnduTzhyNFRRQXV2WnM?oc=5",
+   "keywords": [
+    "Midjourney"
+   ],
+   "priority": "medium",
+   "points": [
+    "What Is **Midjourney**? How to Use This AI Image Generator (**2026**)"
+   ],
+   "why": "It shows how AI is changing design work.",
+   "tryIt": "Read the source and pick **one idea** to test in your next project.",
+   "long": [],
+   "also": [
+    {
+     "source": "Midjourney",
+     "title": "Midjourney is back with a major V9 update to its AI image generator",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOejA2aXBvdzZyN0RzYjJnTXkzcnEyZTBOTlZ2MUtaNlZEeV8wVWx6WlZSUVZ6dk5JMTdUMk1BdTZIeXlkVlVVYVpTOURvV0RaaTBIQVRDMUx3QkE3LVIwbzNDcnYzQk1KdzhqMTg1VjQ1TzVycFV2NVVnVElrMTFwdDg0NXc4RThTbEV1dGxQVHRxaGl2dFZZ?oc=5"
+    }
+   ]
+  },
+  {
+   "date": "9 Dec",
+   "source": "Midjourney",
+   "title": "Midjourney V9 Adds Live Image Previews and 4K Upscaling",
+   "summary": "Via The Defiant.",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWmI3TFRuY0gyeVFmQXdJN2ZrdGFhXzJjaUJQdDRUSk5xUlFJeGdYemdZUmNCVGFpdGpfcDdBcUtWRWprTDFjTGlXTUU2V2FtY2o5c1o3WWZmQkoxZ2hNMFZqNGstTXBUMWs0SjlSckhBWllleE43X1QxdUN1SVl2T05LeXV4UGlmTkFBbXZZalRmX1E?oc=5",
+   "keywords": [
+    "Midjourney"
+   ],
+   "priority": "medium",
+   "points": [
+    "**Midjourney** V9 Adds Live Image Previews and 4K Upscaling"
+   ],
+   "why": "It shows how AI is changing design work.",
+   "tryIt": "Read the source and pick **one idea** to test in your next project.",
+   "long": [],
+   "also": [
+    {
+     "source": "Midjourney",
+     "title": "Midjourney V9: Live previews, 4K images and a new Thinking Mode",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1TZ2tqbFBET2ZaZGtTUk04Qm91RklVdUF5WU5LbDA0b2g5MnNxY01acTM3ZmZ2SDdvYXdyMzlmVVp6OWRra2txRUl6dmxvQQ?oc=5"
+    },
+    {
+     "source": "Midjourney",
+     "title": "Midjourney V9 Adds Live Previews, 4K Upscaler and Thinking Mode",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNldfUE5UVVVZVWo1QTU5TG1GY2tCVldHTjlzSWlWYVd3UlIwYWdOT0dQT3dzdXZFa1Y5WkpkNmd3N1pGM0V0ckNwekNYb0xFYVZoY2pwMFpRTHFvenNpbXZkeFgyeGJWMDd0TWJxUmozdExaR3gwNTNiODhqcWlqblA0NHoydE5oQVYtTm1IUFNocmUtRVEwMEJmeVlVZ3BvSXcwMWZvSXFxMHNfRS00LWVOTHpHc183UEVCdS0zNWE5YTcyelBSOW53V2RHSXdZdFphMHRobGY1Wm8?oc=5"
+    }
+   ]
+  },
+  {
+   "date": "8 Dec",
+   "source": "Canva",
+   "title": "Canva introduces Cora, its next-generation AI design agent",
+   "summary": "Via 9to5Mac.",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONlhUbkhWWDlmQmZwa0NjMTdZSVJVdUFzNXUwV0piM25tY2dTY2R3MmJmY3Q3Y1RYbFJJRVo5Zm9ZUkhKWlV0dDhWekNjZE0xUndQUW1VcC11SUFKNWxBRVFHUHVtaUlDT0NnSUtfeE02aHFwSEpTQU1zdVJtZGxFaWotam8yZ1lHSnItNk9OMlowQzQ?oc=5",
+   "keywords": [
+    "Canva",
+    "agent"
+   ],
+   "priority": "medium",
+   "points": [
+    "**Canva** introduces Cora, its next-generation AI design **agent**"
+   ],
+   "why": "Agents act on your files for you, so agree what they may change and who reviews it.",
+   "tryIt": "Give an agent **one small, reversible task** and review every change.",
+   "long": [],
+   "also": [
+    {
+     "source": "Canva",
+     "title": "Canva’s new AI agent can design across its entire platform",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB4Mzd5aGdpd0RtMW9jaFBBN1F5ZEhNdFFMN3pITnpnZXE1cndYaVdoeU5zZ3JvREtHbnFlZUtUeWNUSk1xUEg2ei13N2FORXIyb2pib2cyUWJTNWl4TXhZNnIxTHZzTW10bndJYnZlOFlIdw?oc=5"
+    },
+    {
+     "source": "Canva",
+     "title": "Canva’s new Cora AI agent can create, edit, and manage entire design projects for you",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVm9aams4RVJ1WENMZmhCdkRsZHBpLXBVa1dqUU50TG1EUHpod3lUZXRDemRmd1UxMUowTnA0S3d2Mno1RFFzaTlZQTBnRnBUalVjdW1YYnRXUXBQSjZnSnBJaE1YZFlpSWRZQnNDZkEtSlRfVVZwS1N5VFdOUjhSb1JKeFBNa3k4aFVzSWNJazc0WU9FOXExTC1xQmk2VW1rbmdSMWRrNjBOT3laYkRmb2JwV212ZUZvc2xwWWpxang?oc=5"
+    },
+    {
+     "source": "Canva",
+     "title": "Canva opens its design engine to every AI agent",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUTJiVWo0OVJGVkJXN2prX3ZIUDlxekFva0JjWjZZMV92ZnZvUENKTkVkeV9vaWg4UUhnakxoSGFUamtKZ3FIOTZWMGxSOXdOOXhOZEtMcGFGejFmTm9LZmYwVWJ3SFB1cGV4c2RPYnFyS29EV0ZudkFPVWx2cGJ0cTc3LUU2VGlR?oc=5"
+    },
+    {
+     "source": "Canva",
+     "title": "Canva is relaunching its AI ambitions with a new agent named Cora",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1OUHVkY0w4dGQtVzI5RHY0NkFFN1pIaUUtb0VfM0xNSzR1UWR1TTNaTHB0T1haaW5mQVVPZGlhTklXdlc2WlBSbHo3b2duRGVYQzlac3lWOWxfYzhwWDJ0ekVwU0NLMk5wOVB5NTVkUUlzNllGQlphYU5B?oc=5"
+    },
+    {
+     "source": "Canva",
+     "title": "Canva releases Cora, one AI agent to rule them all on the design platform",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOSHF0WUFfTlQ1OGdDR25oZHBtSGRkOHpQbE1XTHVHOF8xb3pDQ1dfN0FXajYySW1zN0t6eEZib1VDd2phNFRUZ0lPbF9KZUlEOU5GY2I4YXliU2xOZUxPWERqR3YtVGJkSE1XZ2RGczQ4THBUVklMTkFFcHpxdFMwdVJkclpVcGpUQjJ5bjlkNUNNSHNxQlozMlZSOTQ5Y2c5elNfMVhocC03RXZhalVSSWpLdklZb290VWhFTFM4Q2RBTmp2RVI1b1hESTdLcWhtMDliVERlNU55ZDFTbmJwd0NFcw?oc=5"
+    },
+    {
+     "source": "Canva",
+     "title": "Canva unveils AI design agent Cora as AI users surpass 80 million",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1KUHRFZ3JZRFlUbFItZG5kemlJSGNhTzR4UGlnVjRzdC1ZZmhFdDJSXzhSOTlodzZXUXNXTzNzZ0VoS0JuNW5mWWhtS0NwSlFjb1Rwem5JdWFUdkxFZVBGbGd4bWtpOVduZDJBMHRMNUowNnAtdWdzVWx30gGOAUFVX3lxTE5NTEY3RnZQcm93b0gxc2VPcHpsLThiZUZfWmUxR2JVTFFCUnowOVZQX2YxNXFqYl9tSmd2NjRGOWNUdUY4SWlMeV9jSUxfeTZubU9jaEIySGwtNU41cVFzRlFFelNVRmlyUDQ4NUlNZlJxcTh1NzM4dHczYmg5ZW1HUGV0MUFLeUkzS3BSTXc?oc=5"
+    },
+    {
+     "source": "Canva",
+     "title": "Canva launches Cora, a new generation of AI for creatives",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXbHM2Mk80REVfUGVQQW9na1BYb01DMnAxMkJzSzlKMzEwd1NlbHB3RXRNNmlPZzFKZGhhUjFlTVlXdERYVVBkcFMzSHdCbktVSk5xUFQ3SHE2Rl9ITHZBZUhmZlJhQQ?oc=5"
+    },
+    {
+     "source": "Canva",
+     "title": "Canva launches Cora, an AI design agent it says runs at 90% lower cost",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTDJ2LUVsT3J6dHJ2ZkRBakhnUzQxWUhOTlNVQXQ3RS1HMmNMYWhEMmgyR2t2dW1PT1c3UERYaEl5a0lIVFQ1dVN1anNJQ1IwUzN4Z1k4UllBQ25yVk5LLWlraXgzNkxDX3JUMEYzSlZxY0l4OUhpMDcwRUZLRWxFS3hCRXd4d0t3cTZ1dkk1MlVoazF4cDZsU0x1dHd6ZndhMlZjUnNJdV9ZMmpkM1Bzb3N5QlB0ampEdFNRZ1ZoVlpvX29GUkE?oc=5"
+    }
+   ]
+  },
+  {
+   "date": "8 Dec",
+   "source": "Canva",
+   "title": "Canva Unveils Cora: A Breakthrough in Creative AI",
+   "summary": "Via AFP.com.",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVnkzS1FPY0NPX2Q5MEQxUmhDYjhaTjlBLUdybkVJamx2UDBDWTQ4UFRmRkhZWG1ZT2g4T3BySE43ZVk1YkRMX2twcTRqVGRNQ0tBcVpUVGdjNkdLdjRwLU5KbzNVZjZuMFZoQ0dIbXBUSlpGQ3BlTWF2YVk0RmVZcmdNaEF0bl9NdTBlQ3h2OTZvLXNs?oc=5",
+   "keywords": [
+    "Canva"
+   ],
+   "priority": "medium",
+   "points": [
+    "**Canva** Unveils Cora: A Breakthrough in Creative AI"
+   ],
+   "why": "It shows how AI is changing design work.",
+   "tryIt": "Read the source and pick **one idea** to test in your next project.",
+   "long": [],
+   "also": [
+    {
+     "source": "Canva",
+     "title": "Canva unveils Cora, rebuilding its agentic AI platform from the ground up",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOLUZMaklmMWhpemllNVA3VkVxck5zTlJ4VmUwWFdNekRsVE5qQjMzU29PWjhneXhBcU5HUm4xd0ZQQVNHVm00NS1jSWJXNEo2RWZ1c3I2THF3ZnJUdXhDcGlDTjJ5VVd1OWVaSUhCMXEyUUxLUWowejM3VExacFdZcFVwei15cEczVElaUFY0TnJSUXdObTY3WlNyRGFEOFo0OWRKZUhqU2NSaWhfemc?oc=5"
+    },
+    {
+     "source": "Canva",
+     "title": "Canva Unveils Cora: The Revolutionary AI That Transforms Creative Work",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTHJoclBHbC1LZ21EV2pFYl9od2lGa29iUGFHUFdXdnBxdGZ5Z010Rm5GMkx0MXYzOUVaeVdTb3FMdUswVHRuOWEtVGNtM1ZidGRyWHpvdzV2NVVuT0tETG5YeURVY21zY3pPdDdrTlUyUHB5Q1BzamJ2OUp0d0ZXTno4ZnNlYkNwLWFvRzZBV2JZYnpiOE1CZ3YtX2hjdw?oc=5"
+    },
+    {
+     "source": "Canva",
+     "title": "Canva Cora shifts AI creative work to whole campaigns",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5YUzF5N1JDRlFFTDBVYTBUcUh6R0E3VDg5eG9ZZnlPaHRVU001YW5TT2ZTcW9sbEtsQ0dHRHc0WVBleEJ1cHUzRThrS1Z4Nl9XMTZzLXFmeGxleS1sN2h0cE02RzhLTXladm4xSg?oc=5"
+    },
+    {
+     "source": "Canva",
+     "title": "Canva Unveils Cora: A Breakthrough in Creative AI",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZHZrQ2FrdWxmLUdxQUpJeFM4Rm9mNmlwcnhFbDR4RVk3b0J3RUo5YnZ1el83aEg1TGU2Sy1wbUpIUWdlUjRaY3c4ZWVlY3FIMkJMdkFOVFh1WGo1ZDJPajZEcHBldXdDMU15RlVjUjRRMkhXVGxMTjZKeHB5SzIzWE0tVnZzVV9TZXNkUEJzVlRUZndUbDhBcGdOdFJBMTBnYzZzNXk2SjY?oc=5"
+    }
+   ]
+  },
+  {
    "date": "9 Dec",
    "source": "Smashing",
    "title": "Meet Maturing Design Systems, A Brand-New Smashing Book",
@@ -424,6 +836,90 @@
    "long": [
     "How do we structure our **Figma** libraries? How do we design a component API? The human side of design systems, the processes and culture that shape and mature the system are often not part of the discussion.",
     "For our brand-new book, “ Maturing Design Systems ”, we’ve teamed up with Ben Callahan to change that. Maturing Design Systems is your practical guide to funding, leading, or working on a **design system** . Instead of treating systems as a purely technical investment, it focuses on the people, culture, and hidden forces that determine whether a system delivers real value ."
+   ]
+  },
+  {
+   "date": "8 Dec",
+   "source": "Canva",
+   "title": "Canva launches Cora, a conversational AI that orchestrates end-to-end visual design projects",
+   "summary": "Via Diginomica.",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTXd5aXY4X3dpRGlaUjVqMGRYdVlQM1BYZFdNcjUxQ1VNLXBUZjRycVBmODREYjZvS3hGY1R2ZU5hNzlCOHl6SHZKaVVaai1GNm9TcGV1RDhsUmJDTkJjaHBkSVZLUi00UlZsNk5NNVJvblcyZHRSeGVJa1o3Y3NFQ0hCUFFELWlsd1hSLTRIcmtoUFBFOFRZUEYzM000ZXFZUW1TMHpZZw?oc=5",
+   "keywords": [
+    "Canva"
+   ],
+   "priority": "medium",
+   "points": [
+    "**Canva** launches Cora, a conversational AI that orchestrates end-to-end visual design projects"
+   ],
+   "why": "It shows how AI is changing design work.",
+   "tryIt": "Read the source and pick **one idea** to test in your next project.",
+   "long": [],
+   "also": [
+    {
+     "source": "Canva",
+     "title": "Canva Launches Cora, a New AI Design Agent That Can Build Entire Projects",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNF9QVWdrVEF6QVdIYXU0TkFrU0hDV19CZlpOX0UydHNRYTRvVktMUzNNNDR6blltbmVUc1pDTXBZaUh0QmQ1TXBDZXRlV2ZVTkRFeERxbXBneE0tS2dxMUhyMDQ2V045eGdwS0hoSzRWck9GN3dHZEh6RmtGQ2gxQ3NhYURtUlVWVlM4WjNMWmlScDlLOEZyTGNRNVhqV29vbFJqcjBpSDRmUQ?oc=5"
+    },
+    {
+     "source": "Canva",
+     "title": "Canva launches end-to-end Cora AI as a successor to Canva AI 2.0, and it's 95% cheaper to run",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxON0RWVGpJSFk0bnZKeUJOdHVJZGREREVMcXFVQ2R1d1NQQUZ2alkwTGFCY0hrQTlwbGRKN2t4NnE5SzF6bWFkNHh0b2ROTzBrSXVZRWkzVWVJVlhpRmRyRHQ3SmlCZjdIaTZSckZ6dWFRYlUyenZySENJMFpxNHI0MXBkMVV4ZjY0c1lROUoyQ1ZCLXUwSzY3SDE5MnFPNGVibUxpNXo5X3otT29RZzNydUVxTXQ5bkpWaVZwUXlSWGZ1RUdSNUs4?oc=5"
+    },
+    {
+     "source": "Canva",
+     "title": "Canva launches Cora, an AI agent that can design almost anything",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQTh2Unc0T0JwNlZtejZySllUWXVneVY4QTJOZVlkY0U0bmludVZxZ2J6S24xQk9SS0ZCVHNtS0tzZVdTZDNKZGt6MVFmZTl0Y0UyU1RRZHJxdjFBLUJRWW9pOTU2LUwyaHY0anFpWVliNnlaUlN2b2JRR3FPOXUwd1FFb0NJUXR6VEJ1cGJ6ajI5cXB5VzFKaVRqaw?oc=5"
+    }
+   ]
+  },
+  {
+   "date": "9 Dec",
+   "source": "Midjourney",
+   "title": "Best AI Image Generators: ChatGPT, Gemini, Firefly and Midjourney Compared",
+   "summary": "Via gHacks.",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95TU1xZERJdy02TWREUTBFVk9uaXBsa3lOTzlfRUJzb0IxVHVwVEl5SnpqQkZTalpTQ3ZHT01yUk1FOGNiWlFCYjlCSzJiZ1VjSWd1NVY4QjdWV3NmQWYtTmdOb29QcjZtQm1qUDZ2dHJJMHpyX0FPWnhXdm9QTEE?oc=5",
+   "keywords": [
+    "Firefly",
+    "Midjourney",
+    "ChatGPT",
+    "Gemini"
+   ],
+   "priority": "high",
+   "points": [
+    "Best AI Image Generators: **ChatGPT**, **Gemini**, **Firefly** and **Midjourney** Compared"
+   ],
+   "why": "**Important:** Adobe tools often sit in production workflows, so check what is stable and what is beta.",
+   "tryIt": "Test the new feature on **one asset** and compare it with your usual process.",
+   "long": []
+  },
+  {
+   "date": "9 Dec",
+   "source": "Canva",
+   "title": "Canva launches Cora AI agent to build and edit designs across its visual suite",
+   "summary": "Via Storyboard18.",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQWpjbDh6Tll0enNyT3FfNnEtTDdlNm10UjlyT0ptVXpENmo0cmpDcFR4MHlRZzQ3V2dyak92UEdJSmNBcjMycG5qNFEwV3BzbDdjbERMSERRU2lsMGtNdWZGQjQ0LWliQlVPbHZPSFJ5cW5oTUdDWXUwRUFXaHd5WlRIYURIcjRVYTNGdC1JNzdpVDc5YmF1dnd2dnFZWHRXMmF0dXdBR0hrLXNXMVHSAbMBQVVfeXFMT3RmMzhLZEZhdWZoc0kyVkpHUlBKR2JaNTRWN3JfOUFBMTU5V0dvRVRWa05VdUZ1N2Q4NjVHdFFSaEVXQ2RzeXJiRUhMX3h4V2gxUjNfUXU0ejZyOGkxRmpHdS1nckZMUDZNQWJ2bXp6LVRNRjJLZjZDdmg5NG0yeGRBVVJxc2lOdnJDdlA0MWhyM2lNNGMxNXJPalg5cUF5NTdaeFZURXpUR0dVZWVyUXpmNFU?oc=5",
+   "keywords": [
+    "Canva",
+    "agent"
+   ],
+   "priority": "medium",
+   "points": [
+    "**Canva** launches Cora AI **agent** to build and edit designs across its visual suite"
+   ],
+   "why": "Agents act on your files for you, so agree what they may change and who reviews it.",
+   "tryIt": "Give an agent **one small, reversible task** and review every change.",
+   "long": [],
+   "also": [
+    {
+     "source": "Canva",
+     "title": "Canva Launches AI Agent Cora to Create Editable Designs Across Visual Suite",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeHl4Ym5ZNF8xbFFXejNWckh1bVNKZHRDVEtNOHdudmptczVKUVdLbElSRnE2SXFfMkFWUF84cU52eW1zd0t4VmhyQ3JtTC1sc1E2U0lCN19Fbkl0azl1T1FYWXh5aWVXcDR6UWp0UndrbVNBczJHLUFWTnUwbENWNTA2R3lTaTBMckR4am42ckhxZG1rd1NEeUVpWi1scnM1RHNjVmd2QWJHbkx0ZHJYdnVodw?oc=5"
+    },
+    {
+     "source": "Canva",
+     "title": "Canva Launches Cora, an AI Agent That Builds Editable Designs",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaDJ5elZ1cTZiMjgzZElBeGY0cFhSOVhnOXk5dHowdncyYWprSFcyRmh0ai1fbUtCcFQwcV85XzZQRDB3SEhJYjJsY0pYS01IX29ka0tVQmlqTUhKRmFkV3VnT1hjNE9KeVJsZXV4MmNHWHkwdTl5T2hzamQ0VDVzRUd0ODdFRTNpdDZwNjR6cW1ZenZNdG9BOWVB?oc=5"
+    }
    ]
   },
   {
@@ -564,32 +1060,6 @@
   {
    "date": "2 Dec",
    "source": "NN/g",
-   "title": "Job Opening: Senior Experience Designer (Remote, Full-time; Europe)",
-   "summary": "Senior Experience Designer (EU) Job type Full-time, permanent, employed through our employer-of-record partner in your country Location…",
-   "url": "https://www.nngroup.com/news/item/job-opening-senior-experience-designer-remote-full/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-   "keywords": [
-    "Figma",
-    "design system",
-    "UX",
-    "accessibility"
-   ],
-   "priority": "high",
-   "points": [
-    "Start date February **2027**, or as soon as your notice period allows Reports to Raquel Rei , Design Lead at NN/G Apply for this Position About NN/G NN/G is a globally trusted **UX** consultancy and research company, recognized…",
-    "90 days: Own day-to-day **UX** design work on nngroup.com and contribute accessible, responsive improvements to our **design system**.",
-    "Level Senior (5+ years of **UX** and interaction design experience) Salary range Set in local currency for your country, based on experience.",
-    "Join us as we shape the products that teach the **UX** field."
-   ],
-   "why": "**Important:** **Figma** is where most of your files live, so changes here can alter your daily workflow.",
-   "tryIt": "Try it on a **copy of a real file** before using it on shared work.",
-   "long": [
-    "Senior Experience Designer (EU) Job type Full-time, permanent, employed through our employer-of-record partner in your country Location Fully remote, based in the EU. This role works on US Eastern time, which is afternoons into evenings in most of Europe. We’ll share the range with you before your first interview.",
-    "We provide evidence-based insights, guidelines, and practical skill-building through articles, videos, in-depth training courses, and consulting. We focus on AI and human beings and how each uses software. Our mission is to help the world learn about good design by empowering professionals to learn and improve their work and careers."
-   ]
-  },
-  {
-   "date": "2 Dec",
-   "source": "NN/g",
    "title": "Job Opening: Senior Experience Designer (Remote, Full-Time, US Based)",
    "summary": "Senior Experience Designer Job type Full-time, permanent, salaried (exempt) Location Fully remote, US-based (Southeast preferred to support…",
    "url": "https://www.nngroup.com/news/item/job-opening-senior-experience-designer-remote-us-b/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
@@ -611,6 +1081,13 @@
    "long": [
     "We provide evidence-based insights, guidelines, and practical skill-building through articles, videos, in-depth training courses, and consulting. We focus on AI and human beings and how each uses software. Our mission is to help the world learn about good design by empowering professionals to learn and improve their work and careers.",
     "We’re a small, fully remote company with a global team and clients across nearly every industry. You’ll partner with our Product Lead to prioritize work against business goals, and work closely with our visual designers and our front-end and back-end developers. Success in this role means consistently delivering high-quality products and improvements that meet user needs and support business goals."
+   ],
+   "also": [
+    {
+     "source": "NN/g",
+     "title": "Job Opening: Senior Experience Designer (Remote, Full-time; Europe)",
+     "url": "https://www.nngroup.com/news/item/job-opening-senior-experience-designer-remote-full/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication"
+    }
    ]
   },
   {
@@ -654,19 +1131,89 @@
   },
   {
    "date": "25 Nov",
-   "source": "Webflow",
-   "title": "How to build an AI content generator for Webflow",
-   "summary": "Build a guarded AI content generator on Webflow Cloud that writes OpenAI drafts into your CMS, with an access key, set tones and draft-only…",
-   "url": "https://www.webflow.com/blog/ai-content-generator-webflow",
+   "source": "Adobe",
+   "title": "New York Times bans Adobe Photoshop 2027 over AI tool use and metadata disclosures",
+   "summary": "Via Boing Boing.",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWlR4ZkNuUVRqdFA4cEEzYWtBSFlxV0h0WEVPbHNyUjg2amxXeHVkT1hXR1ZIek1xUmJvU2JOeGlsQko3WGtEQUI3bFZ3c2hWRmlmYnQzTGEwdE9YZDhHdzdPMU5pOG9semd0bHhhLXEyYWhTQXdoVnhQeWNOSW91M0l3RDhJeTlfZjdCeTJlajRqNjhyclgtbmJ6elplR3liOXZrSEg2VmVHV2lRdm53TFUtUi1IM2Ewc3Iyb1Vn0gHDAUFVX3lxTFBtZm93VGVFV1BabzR4a2pmWThpeU5WTE9KQUFhQUhieHVzRHlJY25hWDhRR0pkZVhzRFNPNmR5Z1U4ZkhIVjNhYVk1d1dtVEdkWW9jY3JFTDZIXy1pTHJ5Z1ZndU1Gazl5Q1ZLRzVPbmZwWHB1ZzkteGVORVdjalZfd1p0ZWlvX3BybGVSMUFsOTAxVUx4emhOcXpVZk5DMC16UzVEZTNNTndOMkVtRmNVM0M3UVg0aU9yRDZKUU8yX3N6NA?oc=5",
    "keywords": [
-    "Webflow"
+    "Adobe",
+    "Photoshop"
    ],
    "priority": "medium",
    "points": [
-    "Build a guarded AI content generator on **Webflow** Cloud that writes OpenAI drafts into your CMS, with an access key, set tones and draft-only saves."
+    "New York Times bans **Adobe** **Photoshop** 2027 over AI tool use and metadata disclosures"
    ],
-   "why": "Faster prototyping changes how early you can test ideas with users.",
-   "tryIt": "Rebuild **one existing screen** with it and time how long it takes.",
+   "why": "**Adobe** tools often sit in production workflows, so check what is stable and what is beta.",
+   "tryIt": "Test the new feature on **one asset** and compare it with your usual process.",
+   "long": [],
+   "also": [
+    {
+     "source": "Adobe",
+     "title": "The New York Times Bans Photoshop 2027: Has Adobe’s AI Gone Too Far?",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9zcF9NM2QzUVNQNnc4YU9JQ05mZTJOcVNHckNTR2dWQlBESi1xWHhKUlQ4M2lPUGsxQl82RUVITG9oNXVzY09tX1JsWWd5NWVHQlRkM2N1UnI5NlRCcE5nS3dwN1Y5cTJNSzAzQ0M3MjdiLUU?oc=5"
+    },
+    {
+     "source": "Adobe",
+     "title": "The New York Times Restricts Photoshop 2027 Over AI Metadata",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMFdOVVotc0hDQ09iMmJMaGtiRWp5bnJXNXNrVDI3OUhOLXlnTlgtcEVUM1ZubnpkWlB3clVPYkIzeDdfU05JSVZwU1ltakhwYjJnVW5kZUhNcnRwbkt5aFpuUm1XdUlEb2NRWExzSVZEYzJXU0xIM0toZVJCYnpjaWxuNzhRclFJX2c?oc=5"
+    },
+    {
+     "source": "Adobe",
+     "title": "The New York Times bars Photoshop 2027 from assignments over unclear AI use",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMHoyY25XSjFCMTNydERiWGl5TXFaVUZGY2JRcjV1ZUUtcTJQQzBDNHdIQnZ3dU14am95WXNkaXNSSk1oUGY1amIyTE5tU1hSaVZCMnBBUm9Ec1FibzBBUVFsYUVqVWtKajBNd2c5dlBuVnB4NU1abG83bmUzM3RGaWNmRVFPbjFodG1IaGFRMHBaeDBfbXZRM0lPNkJqbGNONmkxZ29R?oc=5"
+    },
+    {
+     "source": "Adobe",
+     "title": "Avoid Photoshop 2027: New York Times Tells Photographers, Over AI Metadata",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNc05CQ0s4bVQxNTd2Q2FhMjNQQU81bUFYMVl6Q3RhQ2RJZkpmeW55dXZwX28weXdFcTd3Zzh2M1pIektQcWM4bDhiUnV5RmdnQmRxbjBmMTNtVGRVM1RfNXUzTjhEdWcyNldsajlXOGxaV3RxMnRSRDZXdUUzZ01iXw?oc=5"
+    }
+   ]
+  },
+  {
+   "date": "24 Nov",
+   "source": "Canva",
+   "title": "Canva opens its design tools to AI agents and outside developers",
+   "summary": "Via The Next Web.",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xamJLQmRIeV83X1kzdVRPS3UtNW1jdGJaazN4OGlQTFJyNjk1S0VMRzhpQUNRc0V4ZnlyZF9xTFloNm4wOHVsQlNIQ3UxTGNMSU5tZ3RXM2RSQnFrWHFBaDZvT004TEl4OVE?oc=5",
+   "keywords": [
+    "Canva"
+   ],
+   "priority": "medium",
+   "points": [
+    "**Canva** opens its design tools to AI agents and outside developers"
+   ],
+   "why": "Agents act on your files for you, so agree what they may change and who reviews it.",
+   "tryIt": "Give an agent **one small, reversible task** and review every change.",
+   "long": [],
+   "also": [
+    {
+     "source": "Canva",
+     "title": "Canva Opens Design Tools To AI Agents And Developers",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPejRPekNDUEtvLTRJb1VZRHZEZGZRQlh0RXZ5WmhSWC1HQmpjSjExdC1weldTTW9TUlRMYmlLbWFoVHR0REx4MGRmeTdnd2gyT1A1Z0JLUlpWd3J0bFhGQk5saWtFeFZWSkFJb2k5X1pUZ0NOcUtkZGFLYVJvNU5yNnlQR2pxQTcwb2pKRU83ZW0?oc=5"
+    },
+    {
+     "source": "Canva",
+     "title": "Canva opens AI tools to developers in platform push",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdm9QckNHNDJpVWM2WUdNcjdtaW9MOUZhVW1SVE1tRDkyLWYwMXAyMElHUWN4S0w1UlJ1cmIzQ3JCWVBPNE5qT1N4UkxJYk5vdk5hNzVUeW85N0syWVZyaWFDd2M0QXNhMWFOWmZkeWpCcFdTZFZ4T0t5bjVYLTZsUFBHNVliZmFpOWgyMVNXaFpWY1RqY3ZxTmZrM1VRdmkwd0hyT3ZHQWtnZDZSWjlXLVliUTN0U1RFOG5DLVBvN2ZQQzRicVE?oc=5"
+    }
+   ]
+  },
+  {
+   "date": "25 Nov",
+   "source": "Webflow",
+   "title": "How to add Gemini AI to a Webflow site securely using Webflow Cloud",
+   "summary": "Add a Gemini chat assistant to your Webflow site with a Webflow Cloud route that keeps your API key on the server and checks every message…",
+   "url": "https://www.webflow.com/blog/google-gemini-ai-webflow",
+   "keywords": [
+    "Webflow",
+    "Gemini"
+   ],
+   "priority": "medium",
+   "points": [
+    "Add a **Gemini** chat assistant to your **Webflow** site with a Webflow Cloud route that keeps your API key on the server and checks every message it sends."
+   ],
+   "why": "AI assistants are quickly becoming part of design research and prototyping.",
+   "tryIt": "Run **one real task** (a flow, a copy edit, a prototype) and note what you had to fix.",
    "long": []
   },
   {
@@ -682,24 +1229,6 @@
    "priority": "medium",
    "points": [
     "Add a **Claude** chat assistant to your **Webflow** site with a Webflow Cloud app that keeps your Anthropic API key on the server and checks every message."
-   ],
-   "why": "AI assistants are quickly becoming part of design research and prototyping.",
-   "tryIt": "Run **one real task** (a flow, a copy edit, a prototype) and note what you had to fix.",
-   "long": []
-  },
-  {
-   "date": "25 Nov",
-   "source": "Webflow",
-   "title": "How to add Gemini AI to a Webflow site securely using Webflow Cloud",
-   "summary": "Add a Gemini chat assistant to your Webflow site with a Webflow Cloud route that keeps your API key on the server and checks every message…",
-   "url": "https://www.webflow.com/blog/google-gemini-ai-webflow",
-   "keywords": [
-    "Webflow",
-    "Gemini"
-   ],
-   "priority": "medium",
-   "points": [
-    "Add a **Gemini** chat assistant to your **Webflow** site with a Webflow Cloud route that keeps your API key on the server and checks every message it sends."
    ],
    "why": "AI assistants are quickly becoming part of design research and prototyping.",
    "tryIt": "Run **one real task** (a flow, a copy edit, a prototype) and note what you had to fix.",
@@ -740,7 +1269,77 @@
    ],
    "why": "**Figma** is where most of your files live, so changes here can alter your daily workflow.",
    "tryIt": "Try it on a **copy of a real file** before using it on shared work.",
-   "long": []
+   "long": [],
+   "also": [
+    {
+     "source": "Figma",
+     "title": "Workflow lab: Test ideas with code layers and the Figma agent",
+     "url": "https://www.figma.com/blog/workflow-lab-build-with-code-on-the-canvas-using-the-figma-agent-and-code-layers/"
+    },
+    {
+     "source": "Figma",
+     "title": "Workflow lab: Staying in the flow with Figma’s agent",
+     "url": "https://www.figma.com/blog/workflow-lab-staying-in-the-flow-with-the-figma-agent/"
+    }
+   ]
+  },
+  {
+   "date": "19 Nov",
+   "source": "Canva",
+   "title": "Canva adds an AI ‘off’ button",
+   "summary": "Via The Verge.",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcE4xZV9mX2VDUGs5LVlMbWtKRjVocGl0NlJzaXhKTlJJLXdfeHlVQnN1MXBsRXdvZldTTnRwc0FCLUVfQ3Vra0ZGZ0hMbWRyQXdQY0JPdmk4N05hVTVZSmtaYkRSQm1LZnU1a0k0UVM4ZFBTN3JXSXY0NHBENXphaTdrWjE2U3lfeV9kQ0QzTXFyZw?oc=5",
+   "keywords": [
+    "Canva"
+   ],
+   "priority": "medium",
+   "points": [
+    "**Canva** adds an AI ‘off’ button"
+   ],
+   "why": "It shows how AI is changing design work.",
+   "tryIt": "Read the source and pick **one idea** to test in your next project.",
+   "long": [],
+   "also": [
+    {
+     "source": "Canva",
+     "title": "Canva Launches AI 'Off' Button Amid User Control Debate",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQY3FRV1VoOU1LcUxndkFDNDl2MkRzOHVRLVNkcDJWMzJaT3VhZ2s5dU9WSG1mbkdIdGhEd19xQU02T3ZPMHZLMTJHNWNWRlNGVEcyWXFIS0hGSC1ydnhCZk1tT1RQVUZoUTJyUmd5dFEtZG9aakR1Qk1YS1JxbGZ1Wk5RQk5SeTdWcVV3ZndYVQ?oc=5"
+    },
+    {
+     "source": "Canva",
+     "title": "Canva brings in AI f-off button for users",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORVJJU19CQTZISzJ2T09ENWZ6U1NZa1J0bXhkSWNIQ0J4UTBCWUdfNHk2Q1hYSDVaZjJpMjg4U2pMVTJJbEJMWENmSDNkNk5OT3dIUjlmendFbnpaaXVnUUhHc0stZGVoaDJtNDA2dWJuTmpIU2Y5UnFGeXFPcWh0cm1nZDlBc05pYWlseGpSMA?oc=5"
+    }
+   ]
+  },
+  {
+   "date": "19 Nov",
+   "source": "Google Design",
+   "title": "Google Stitch Loop: Always-On Agent Rewrites Code 24/7",
+   "summary": "Via Emergent.",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8xTlQ0X1VKMkJ6YmRzdEFHRURMSUg2RzZPaWdiQmVPLUViOXhnUDZ6OHNCTVNNREdWNjlvemdtUm5qMlJkZFRRYkxTY0F3LS1VbzNYdmJyb2lvZUxsdjYxV2ZQX05CVXF1UUJZbjQ3X3lDUWZjRFl4d1VR?oc=5",
+   "keywords": [
+    "agent"
+   ],
+   "priority": "medium",
+   "points": [
+    "Google Stitch Loop: Always-On **Agent** Rewrites Code 24/7"
+   ],
+   "why": "Agents act on your files for you, so agree what they may change and who reviews it.",
+   "tryIt": "Give an agent **one small, reversible task** and review every change.",
+   "long": [],
+   "also": [
+    {
+     "source": "Google Design",
+     "title": "Google Labs Announces Product Agent “Stitch Loop”",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1X3N1d1gya2E5bFliZFRwUnoxQkN2bDQxTWZnbG9tS0gyVHpudnZNekstV1BwbWpVZFJwa3M3UVJ5dzVlVWVTZVAxM2dRVUVCUXZRdFVEbGdNNHJvUDl3?oc=5"
+    },
+    {
+     "source": "Google Design",
+     "title": "Google Labs Stitch Loop AI Product Agent & Waitlist Guide",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOM2pVV2dsWEtONW9UTzFPSjVfaEtOVWhTemZaNjFYT2F4OHRRa3hYQnRNZ2tIOFVKLVdWTWxGMDZzcnBwS1dLbkJZY1JXaGtQaUlEd0pmcjFUNnVId2JrZ2JEdWRxUGVVUTVWM1dnQ2F4bXA0bVZIMi1mYTY4XzFxOGtKNWMwbnFDcDBVd1VPd01zMW9uQjd2Mnlxd3JLMVlxVnc?oc=5"
+    }
+   ]
   },
   {
    "date": "17 Nov",
@@ -816,6 +1415,23 @@
    "long": []
   },
   {
+   "date": "15 Nov",
+   "source": "Google Design",
+   "title": "Google Stitch Skills: Install for Claude Code & Cursor",
+   "summary": "Via explainx.ai.",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeWttRFM2c3ozblNmR3VNYV9GREt5T0RqZXN2SUNFSVJOeEEyZEFFR2dxM1hCQWh4WTJPeE9VSFA3dnFGaTlsTnp2WWw3TmlRRXhMcHVzU0tPOHdrYWQ0Z3ZQT2JPejlrV0NBbmJUV0xrNGZFQUEyMHJxd3VqTHZ6Yzd2WmpxZk43WlF6WDlNM3Y0eEZuaEVaanJB?oc=5",
+   "keywords": [
+    "Claude"
+   ],
+   "priority": "medium",
+   "points": [
+    "Google Stitch Skills: Install for **Claude** Code & Cursor"
+   ],
+   "why": "AI assistants are quickly becoming part of design research and prototyping.",
+   "tryIt": "Run **one real task** (a flow, a copy edit, a prototype) and note what you had to fix.",
+   "long": []
+  },
+  {
    "date": "12 Nov",
    "source": "Figma",
    "title": "How 3D transforms and Figma’s agent brought a launch video to life",
@@ -834,6 +1450,57 @@
    "long": []
   },
   {
+   "date": "10 Nov",
+   "source": "Adobe",
+   "title": "Adobe brings AI agents and new creative tools to Photoshop, Premiere, and Firefly",
+   "summary": "Via TechCrunch.",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRk1iWnBiRk80V2l2bE5vdnVQYVU5LUdUdUhaMHFVdU90czRPZ3RoWnBhLWlVeVNXdzlFX2EtaWtPSnUteU1CQ2pBZHJsWlNIZWZMNV9idjh5VmxZZ2huaV9UWFVNQXJhRUlWMjJJQW9GY3A3RTlReDhzNEdlVTRFQ3h1MHFDa1ZVOG5XQTZGMmM4UTA?oc=5",
+   "keywords": [
+    "Adobe",
+    "Firefly",
+    "Photoshop"
+   ],
+   "priority": "high",
+   "points": [
+    "**Adobe** brings AI agents and new creative tools to **Photoshop**, Premiere, and **Firefly**"
+   ],
+   "why": "**Important:** **Adobe** tools often sit in production workflows, so check what is stable and what is beta.",
+   "tryIt": "Test the new feature on **one asset** and compare it with your usual process.",
+   "long": [],
+   "also": [
+    {
+     "source": "Adobe",
+     "title": "Adobe enhances Photoshop, Premiere, and Firefly with new AI features",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQd2QxRW02Zm9jRGktVVB4SFVJc1ZGTEZqR0ZBQ0dzZTY4SVZvcEQyT2RiMFVCUDh3TVdobk4yS0YyZzRkREZpUHJYOUxRcjAzT3h4WE1LOFFrMklsaEVsOXFyVnFyaXRkQmNLeTByN2x3M0I0V2VWTTl1SlpDRVVXdEMxV0VWYUQtQ3BtcGNrQ0pPT2VZcnNHR096U1VlbHhD?oc=5"
+    },
+    {
+     "source": "Adobe",
+     "title": "Adobe Firefly Becomes An AI Creative Studio With Agents",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1JUTc5MHBOTF9IOWlJWDAyM2FCbTE2N0dHSzI2R19BSE9fN1NkZXVSczRpaFBZRzZSM1lfa292TFkyUEVQX0RQWXRVb3ptQzFpVEpuU3daQVoxRWdQaC1ib2NnVHB2YnNHY3c?oc=5"
+    },
+    {
+     "source": "Adobe",
+     "title": "Adobe Expands Firefly AI Tools and Adds Licensed Music to Premiere Mobile",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUnlKU0pZN1lBUk44b1lHY2dYSnpzOV9EUnRKVnRrZEJZSmI4UnphUVUyT3FfdVNrWnJSa042dXdRVUIySEpZMklzbzVpVjRFYkNIcEFLZXI0RXoxQWI3d1BRU2diREtEdUZyYk0zdEtmLXVRZnVxMUlpWkdXQTBZX2NrV1FkekZwU2FTRkllWEphWWJqUU1VNEtNZ0k0eEM1cWM4?oc=5"
+    },
+    {
+     "source": "Adobe",
+     "title": "Adobe Opens Photoshop and Premiere to Third-Party AI Agents",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYVpxaDRBUVZOb2dKdzVvLWZnNXpZazNwVXliUWN2b3dwSU5Yb0JJYTdVcGdpSlFWZ0cyN0ltMmR5UWdSM1ZrQ2c0bkpWc29nVEEyZXBmZGVJMXpYd2I3M1pXZXM0QlBkQkpweUFkUGY1TVpvZXl2WlByVTY3a21DRS0wU1R1TzVrN0ZjZVp2MVd3UGpfdmZEMzh5X0tSbXotOG9xUnJEU3ZQTzhlR3EzVjJVLXFtTmRS?oc=5"
+    },
+    {
+     "source": "Adobe",
+     "title": "Adobe unveils new AI tools for Photoshop, Premiere, and more, with MCP support coming in 2027",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORnpuUFQ0djY4aUFPTWZXZll6UWxJOW0wMndfaG51cWR5U1dNcWFqcl82eTRFazI2MUNCUEFudXJERVowMjJhX0toT3p2S0poel9xVDdyQlVOOTFWdGVMMGdVendQLTlrRUFoV29ONklad0dsZVlxTnNzVklwT0lwSUk3ZVBiei1Yb1h6VERKTHppdlBOdHFyaDdzZERBQThSaWx1eVJaRWp1bzJIV3B3MFBLTGJ1bVdlUWFZVTlCVQ?oc=5"
+    },
+    {
+     "source": "Adobe",
+     "title": "Adobe Brings AI Agents to After Effects, Premiere at Adobe MAX 2026",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcmRlVHc0c211VjhCaDRlUXZ5bGdBU0hnOWNCcTFVYmg2WUZIYzZRT3Y4dmM0YmxycmJaYVZPZ2tEMHRLX2FQbm5hMnBScldBTkF2MndkRlNpS3pkcXhmSkFTZUJmTUNEaXQ2QUZVTmVtaGY2NVhtdnZtTDZMSDd5MERoMUNvZlAwSjExVjFn?oc=5"
+    }
+   ]
+  },
+  {
    "date": "9 Nov",
    "source": "Figma",
    "title": "6 easy ways to use the Figma agent right now",
@@ -849,6 +1516,82 @@
    ],
    "why": "**Figma** is where most of your files live, so changes here can alter your daily workflow.",
    "tryIt": "Try it on a **copy of a real file** before using it on shared work.",
+   "long": [],
+   "also": [
+    {
+     "source": "Figma",
+     "title": "3 ways product designers use the Figma agent for craft, speed, and creative expression",
+     "url": "https://www.figma.com/blog/3-ways-product-designers-use-the-figma-agent/"
+    }
+   ]
+  },
+  {
+   "date": "9 Nov",
+   "source": "Lovable",
+   "title": "The Radish AI team joins Lovable to scale agentic capabilities for businesses",
+   "summary": "Lovable has acquired the team behind Radish AI, an agentic infrastructure platform. Its co-founders join our engineering team in London and…",
+   "url": "https://lovable.dev/blog/radish-ai-team-joins-lovable",
+   "keywords": [
+    "agent"
+   ],
+   "priority": "medium",
+   "points": [
+    "Lovable has acquired the team behind Radish AI, an agentic infrastructure platform.",
+    "Its co-founders join our engineering team in London and Stockholm to build the **agent** capabilities and infrastructure behind Lovable."
+   ],
+   "why": "Agents act on your files for you, so agree what they may change and who reviews it.",
+   "tryIt": "Give an agent **one small, reversible task** and review every change.",
+   "long": []
+  },
+  {
+   "date": "9 Nov",
+   "source": "Google Design",
+   "title": "Coderick AI by SiteGround Lets Users Turn Claude and Stitch Designs Into Working Web Apps",
+   "summary": "Via Yahoo Finance.",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSThvV1dpcG44eEUzallkQTY1MkNiZ3V3dXpKUk1lLUM3U0FNaFJiMV9uRTVHcTg1SUNnZ3l1OU9EZUtfQVpkY01OeVRqOWxhQWI0azcyVmp2ZUM4Z1dyajZqX2NINlg3a0xfdjFFUzJNTGxjYUY5TVBHdHEtSGpKcl9VTS0yaEY3dkZkVWV4dDRvTHlrTVByRUdleV9Tdw?oc=5",
+   "keywords": [
+    "Claude"
+   ],
+   "priority": "medium",
+   "points": [
+    "Coderick AI by SiteGround Lets Users Turn **Claude** and Stitch Designs Into Working Web Apps"
+   ],
+   "why": "AI assistants are quickly becoming part of design research and prototyping.",
+   "tryIt": "Run **one real task** (a flow, a copy edit, a prototype) and note what you had to fix.",
+   "long": []
+  },
+  {
+   "date": "9 Nov",
+   "source": "Sketch",
+   "title": "Disney, Adobe Partner On AI Tools To Automate Concept Art",
+   "summary": "Via Cartoon Brew.",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOY3J4Nm9oX21nd0pIVzF5MUtFOEE1Q2JRb3dha2xrMXN1c205U0NmOWF0ME5zZUxaemk2ek85ckxmOVpQdVQ4MWtlTG8wblJTZHdxR0wyeEwweWJEclBQNkxGV0VxVXAxNHBGVE9UbTBxSGRBVVQwbVNXVEpkSHFxLXFlV2h0eXdKZGJaNXFpY1VfRDhnc1lwczBQeFlsTFU3bVZ3cw?oc=5",
+   "keywords": [
+    "Adobe"
+   ],
+   "priority": "medium",
+   "points": [
+    "Disney, **Adobe** Partner On AI Tools To Automate Concept Art"
+   ],
+   "why": "**Adobe** tools often sit in production workflows, so check what is stable and what is beta.",
+   "tryIt": "Test the new feature on **one asset** and compare it with your usual process.",
+   "long": []
+  },
+  {
+   "date": "9 Nov",
+   "source": "Sketch",
+   "title": "Adobe Named AI Partner as Disney Expands Use for Parks & Cruises",
+   "summary": "Via BlogMickey.com.",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMHpVQzZoUE1lUjBXckJXeXRWazAxSGRRaXl0Vm9MYjFlMVJqTEFCd2hxU1EwLUd2WHhaSE8zWVBadnJQenhJOU9kZHJNNmprZUl4dGJUU0J4ODQzOTIwRGE1SV9BN1Jpc3RQRDltUjRxUjFQbUlkcGQ1WkptRklmTjR6TUpYY1hSTEpCeHQ1bXdUQUs5WTlROTJB?oc=5",
+   "keywords": [
+    "Adobe"
+   ],
+   "priority": "medium",
+   "points": [
+    "**Adobe** Named AI Partner as Disney Expands Use for Parks & Cruises"
+   ],
+   "why": "**Adobe** tools often sit in production workflows, so check what is stable and what is beta.",
+   "tryIt": "Test the new feature on **one asset** and compare it with your usual process.",
    "long": []
   },
   {
@@ -917,25 +1660,6 @@
   {
    "date": "4 Nov",
    "source": "Figma",
-   "title": "Workflow lab: Test ideas with code layers and the Figma agent",
-   "summary": "Bringing code onto the canvas gives teams a shared space to compare working prototypes side by side, refine a direction, and collaborate on…",
-   "url": "https://www.figma.com/blog/workflow-lab-build-with-code-on-the-canvas-using-the-figma-agent-and-code-layers/",
-   "keywords": [
-    "Figma",
-    "agent"
-   ],
-   "priority": "medium",
-   "points": [
-    "This workflow shows how a designer uses code layers and the **Figma** **agent** to explore a new feature.",
-    "Bringing code onto the canvas gives teams a shared space to compare working prototypes side by side, refine a direction, and collaborate on ideas with…"
-   ],
-   "why": "**Figma** is where most of your files live, so changes here can alter your daily workflow.",
-   "tryIt": "Try it on a **copy of a real file** before using it on shared work.",
-   "long": []
-  },
-  {
-   "date": "4 Nov",
-   "source": "Figma",
    "title": "How Figma manages sandboxes at scale",
    "summary": "Figma’s AI products require tens of thousands of sandboxes to run untrusted code safely. That’s why we built Nimbus: a platform that makes…",
    "url": "https://www.figma.com/blog/how-figma-manages-sandboxes-at-scale/",
@@ -949,6 +1673,23 @@
    ],
    "why": "**Figma** is where most of your files live, so changes here can alter your daily workflow.",
    "tryIt": "Try it on a **copy of a real file** before using it on shared work.",
+   "long": []
+  },
+  {
+   "date": "4 Nov",
+   "source": "Lovable",
+   "title": "How we built Lovable, and why we keep rebuilding it",
+   "summary": "Anton Osika shares lessons from building Lovable through 100,000 pull requests, from matching agent freedom to model ability to faster…",
+   "url": "https://lovable.dev/blog/how-we-built-lovable-and-why-we-keep-rebuilding-it",
+   "keywords": [
+    "agent"
+   ],
+   "priority": "medium",
+   "points": [
+    "Anton Osika shares lessons from building Lovable through 100,000 pull requests, from matching **agent** freedom to model ability to faster feedback loops and…"
+   ],
+   "why": "Agents act on your files for you, so agree what they may change and who reviews it.",
+   "tryIt": "Give an agent **one small, reversible task** and review every change.",
    "long": []
   },
   {
@@ -1005,11 +1746,11 @@
    "long": []
   },
   {
-   "date": "23 Oct",
+   "date": "6 Oct",
    "source": "Figma",
-   "title": "How to put your design system to work with the Figma agent",
-   "summary": "Your design system can help the Figma agent understand the principles and guidelines that define your product. Here’s how to make that…",
-   "url": "https://www.figma.com/blog/how-to-put-your-design-system-to-work-with-the-figma-agent/",
+   "title": "How to lighten design system upkeep with the Figma agent",
+   "summary": "Figma’s agent can take on repetitive work across your design system, from maintaining your library to automating how designs adhere to it.…",
+   "url": "https://www.figma.com/blog/figma-agent-and-design-systems/",
    "keywords": [
     "Figma",
     "agent",
@@ -1017,11 +1758,35 @@
    ],
    "priority": "high",
    "points": [
-    "Your **design system** can help the **Figma** **agent** understand the principles and guidelines that define your product.",
-    "Here’s how to make that context useful to the **agent**."
+    "**Figma**’s **agent** can take on repetitive work across your **design system**, from maintaining your library to automating how designs adhere to it.",
+    "Here, we share a few ways to put the **Figma** **agent** to work."
    ],
    "why": "**Important:** **Figma** is where most of your files live, so changes here can alter your daily workflow.",
    "tryIt": "Try it on a **copy of a real file** before using it on shared work.",
+   "long": [],
+   "also": [
+    {
+     "source": "Figma",
+     "title": "How to put your design system to work with the Figma agent",
+     "url": "https://www.figma.com/blog/how-to-put-your-design-system-to-work-with-the-figma-agent/"
+    }
+   ]
+  },
+  {
+   "date": "22 Oct",
+   "source": "Framer",
+   "title": "Framer opens its website builder to outside AI agents with a new MCP server",
+   "summary": "Via Dealroom.",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORldscFp4TFFIaTZUeUhycWtrbWhfRHpBc19hUEV3d0NPWDZ5TDJlUVFMOTJhR1hWWFRXZ3ZhXzM4cXBCS2M0WnBodmE1elAtejNKQnJSQkpMT29RemF6NkRIQUZETWpGSUYyUE1vSm1Xem9tWTdtdUl6X1ktSkpTcWF4NkppUHo4eWhYWThkNHNlNF8yZ290ZlRzZFdmeTU2dWdzVGV2WG4zbHRkTmc?oc=5",
+   "keywords": [
+    "Framer"
+   ],
+   "priority": "medium",
+   "points": [
+    "**Framer** opens its website builder to outside AI agents with a new MCP server"
+   ],
+   "why": "Agents act on your files for you, so agree what they may change and who reviews it.",
+   "tryIt": "Give an agent **one small, reversible task** and review every change.",
    "long": []
   },
   {
@@ -1051,62 +1816,44 @@
    ]
   },
   {
-   "date": "6 Oct",
-   "source": "Figma",
-   "title": "3 ways product designers use the Figma agent for craft, speed, and creative expression",
-   "summary": "Here’s how teams at Uber, Granola, and Atlassian support high-quality, fast-moving work with the Figma agent, now generally available.",
-   "url": "https://www.figma.com/blog/3-ways-product-designers-use-the-figma-agent/",
+   "date": "7 Oct",
+   "source": "Midjourney",
+   "title": "Musk: Grok Bot to Route Tasks to Claude Opus 5.5, Midjourney, Suno",
+   "summary": "Via AI Weekly.",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOT0hKcVpnRzhxdlhpTzFjdU9iQjRUYnRVWUJJMmFGNGtid0hWRnhIam85UEd4RFpTNkVKN3liUmQ0aEw1cEZaUU9wZUVPaXo1M0M0X0hCaUhXRUhsWVpvUkZmdThmb2x3dThRNFMwZ2VlS1JxQWI2S3hiWjNpSzFNbXRDXzZhc1o2MVpveDJJb1VSUjg?oc=5",
    "keywords": [
-    "Figma",
-    "agent"
+    "Midjourney",
+    "Claude"
    ],
-   "priority": "high",
+   "priority": "medium",
    "points": [
-    "Here’s how teams at Uber, Granola, and Atlassian support high-quality, fast-moving work with the **Figma** **agent**, now generally available."
+    "Musk: Grok Bot to Route Tasks to **Claude** Opus **5.5**, **Midjourney**, Suno"
    ],
-   "why": "**Important:** **Figma** is where most of your files live, so changes here can alter your daily workflow.",
-   "tryIt": "Try it on a **copy of a real file** before using it on shared work.",
-   "long": []
-  },
-  {
-   "date": "6 Oct",
-   "source": "Figma",
-   "title": "Workflow lab: Staying in the flow with Figma’s agent",
-   "summary": "Knowing what work to hand to an agent is a skill of its own. This workflow shows how a designer shapes a new temporary-access feature while…",
-   "url": "https://www.figma.com/blog/workflow-lab-staying-in-the-flow-with-the-figma-agent/",
-   "keywords": [
-    "Figma",
-    "agent",
-    "design system"
-   ],
-   "priority": "high",
-   "points": [
-    "This workflow shows how a designer shapes a new temporary-access feature while the **Figma** **agent** handles the library updates, crit feedback, and a first draft of a **design system** spec.",
-    "Knowing what work to hand to an **agent** is a skill of its own."
-   ],
-   "why": "**Important:** **Figma** is where most of your files live, so changes here can alter your daily workflow.",
-   "tryIt": "Try it on a **copy of a real file** before using it on shared work.",
-   "long": []
-  },
-  {
-   "date": "6 Oct",
-   "source": "Figma",
-   "title": "How to lighten design system upkeep with the Figma agent",
-   "summary": "Figma’s agent can take on repetitive work across your design system, from maintaining your library to automating how designs adhere to it.…",
-   "url": "https://www.figma.com/blog/figma-agent-and-design-systems/",
-   "keywords": [
-    "Figma",
-    "agent",
-    "design system"
-   ],
-   "priority": "high",
-   "points": [
-    "**Figma**’s **agent** can take on repetitive work across your **design system**, from maintaining your library to automating how designs adhere to it.",
-    "Here, we share a few ways to put the **Figma** **agent** to work."
-   ],
-   "why": "**Important:** **Figma** is where most of your files live, so changes here can alter your daily workflow.",
-   "tryIt": "Try it on a **copy of a real file** before using it on shared work.",
-   "long": []
+   "why": "AI assistants are quickly becoming part of design research and prototyping.",
+   "tryIt": "Run **one real task** (a flow, a copy edit, a prototype) and note what you had to fix.",
+   "long": [],
+   "also": [
+    {
+     "source": "Midjourney",
+     "title": "Musk: Grok will route tasks to the best model, including Claude Opus 5.5, Midjourney and Suno",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaDU5dEgyY2lIOUcxWkVBUzZkZ0FXdWlDSDNhaU9oQmN4LWFPMWhNakFic29rNW5TakRUNFQtOWc5VUd5RXViUTVKbnJmU1VzMm1sbTRDWEhoRnNxSkFkZ01QaDlYb0thRFpmMGZnNVlOd0RtUW0xdXlNTEkyWEhrcG5jS1VOVHBhNGVMNTB6bHpWVjhaWnlHUTV4YXZEOUttZ2dWbGxOSEp5WHZGQUFUSVd2b0JSWi1yV043VlVKdmhYdw?oc=5"
+    },
+    {
+     "source": "Midjourney",
+     "title": "Grok Bot switches to Claude Opus 5.5, adds Midjourney, Suno",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1ZVlhTmgwNWZLLThSQmt1VjFIamNZRUxINzJXNkNqOHlsNnBFdXRLYzBRUnRFUjBWc053Sm55NjVlbnVrMmNaWW9Xa21SRXNvMjBlNFFZeGRmNlJNSDJNU0hwcm1sSWs?oc=5"
+    },
+    {
+     "source": "Midjourney",
+     "title": "Elon Musk's Grok Bot AI Will Use Third-Party Models Claude, Midjourney, and Suno",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNVZULS1iZFE5dnQ3dUFJa0FiRWxpZTZrNFJ3ekNQQVF0SXlwenNYUGpMSTVoRl9TRjZOZ09qbWhtdzl6X0RzMlNPOUtzZVY3dVhDUXREdEE3ajJmbUZKWldlZERNc1QtbXA0Z1hscmloUXJOa1YzQnBmS1Z6eWVtQUwzQ2ctc2o2WVE?oc=5"
+    },
+    {
+     "source": "Midjourney",
+     "title": "Musk Confirms Grok Bot Will Choose Between Claude Opus 5.5, Midjourney and Suno",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcFJVMHFPMGJvbUN5Zk9GOUVkcUpaeHVsTGR2V2VRX1hEZlhSaDhMMmFmd05PT1djQTlsWDJRRVZhcnRUM3RwcDB3X2hXd192SHBWek9GaS1KZXpfN2RCeWI0bk5VamFOOEx6dktXdG9uek5aZkxRLW5tT2RydEExMkxHQU1qa3JuSThyb0VnNWRyX2w2aUN3UzByOUtyUzA1MmFTWTJLeEs0by14aVhZ?oc=5"
+    }
+   ]
   }
  ]
 }

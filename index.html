@@ -65,7 +65,8 @@ article>a,.path p a{display:inline-flex;align-items:center;min-height:44px}
 #fbox .filters button:hover{background:var(--bg)}
 #fbox .filters button[aria-pressed=true]{background:var(--bg);font-weight:800}
 #fbox .filters button[aria-pressed=true]::after{content:'✓';color:var(--pop)}
-.kws{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0}.kw{min-height:0;padding:2px 12px;font-size:.8rem;border-width:1px}#pager{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0}#q{border-radius:99px;padding:8px 16px}
+.kws{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0}.kw{min-height:0;padding:2px 12px;font-size:.8rem;border-width:1px}article.read{opacity:.6}.sv{float:right;min-height:32px;padding:2px 12px;font-size:.85rem}
+#pager{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0}#q{border-radius:99px;padding:8px 16px}
 </style>
 </head>
 <body>
@@ -102,6 +103,9 @@ const paths=[
 ['Adobe basics','Photoshop and Firefly',['Remove an object with Generative Fill','Change the lighting with Relight','Generate a background in Firefly','Compare your result with the original and fix the edges']]];
 const $=id=>document.getElementById(id);
 let done={};try{done=JSON.parse(localStorage.getItem('done'))||{}}catch(e){}
+const load=k=>{try{return new Set(JSON.parse(localStorage.getItem(k))||[])}catch(e){return new Set}};
+const store=(k,v)=>{try{localStorage.setItem(k,JSON.stringify([...v]))}catch(e){}};
+const newSeen=new Set,saved=load('saved'),read=load('read'),known=load('known'),isNew=new Set,alsoOf={};
 let filter='All',query='',kwList=[],page=0;const PER=16;
 const level=n=>({high:'Learn',medium:'Good to know',low:'Skip'})[ux[n[2]][0]]||'Good to know';
 const long={
@@ -139,16 +143,19 @@ const points={
 function when(d){const p=d.match(/(\d*)\s*([A-Z][a-z]{2})/);if(!p)return 0;const now=new Date(),x=new Date(`${p[2]} ${p[1]||1}, ${now.getFullYear()}`);if(x-now>172800000)x.setFullYear(x.getFullYear()-1);return +x||0}
 function drawNews(){news.sort((a,b)=>when(b[0])-when(a[0]));
 $('fsum').textContent='Filter: '+new DOMParser().parseFromString(filter,'text/html').body.textContent;
-$('filters').innerHTML=[['How important',['All','Learn','Good to know','Skip']],['Keyword',kwList],['Topic',[...new Set(news.map(n=>n[1]))]]].map(([h,l])=>`<p class="mh">${h}</p>`+l.map(f=>`<button aria-pressed="${f===filter}">${f}</button>`).join('')).join('');
-const shown=news.filter(n=>(filter==='All'||n[1]===filter||level(n)===filter||(kws[n[2]]||[]).includes(filter))&&(!query||(n[2]+' '+n[3]+' '+(kws[n[2]]||[]).join(' ')).toLowerCase().includes(query)));
-const card=n=>`<article><span class="tag ${ux[n[2]][0]==='high'?'hot':''}">${level(n)}</span> <small>${n[0]}, ${n[1]}</small><h2>${n[2]}</h2><p>${n[3]}</p>${(kws[n[2]]||[]).length?`<p class="kws">${kws[n[2]].map(k=>`<button class="kw">${k}</button>`).join('')}</p>`:''}<details><summary>Key points for UX/UI</summary><ul>${points[n[2]].map(k=>`<li>${bd(k)}</li>`).join('')}</ul><p><b>Why:</b> ${bd(ux[n[2]][1])}</p><p><b>Try this:</b> ${bd(ux[n[2]][2])}</p></details>${long[n[2]]?`<details><summary>Read more</summary>${long[n[2]].map(t=>`<p>${bd(t)}</p>`).join('')}</details>`:''}${ai?`<details><summary>Ask AI about this</summary><form data-i="${news.indexOf(n)}"><input class="q" aria-label="Your question" placeholder="How does this affect my work?" required><button>Ask</button><p class="a" role="status"></p></form></details>`:''}<a href="${n[4]}" target="_blank" rel="noopener">Read source</a></article>`;
+$('filters').innerHTML=[['How important',['All','Learn','Good to know','Skip']],['Keyword',kwList],['Topic',[...new Set(news.map(n=>n[1]))]],['My list',['Saved','Unread','New']]].map(([h,l])=>`<p class="mh">${h}</p>`+l.map(f=>`<button aria-pressed="${f===filter}">${f}</button>`).join('')).join('');
+const shown=news.filter(n=>(filter==='All'||n[1]===filter||level(n)===filter||(kws[n[2]]||[]).includes(filter)||(filter==='Saved'&&saved.has(n[4]))||(filter==='Unread'&&!read.has(n[4]))||(filter==='New'&&isNew.has(n[4])))&&(!query||(n[2]+' '+n[3]+' '+(kws[n[2]]||[]).join(' ')).toLowerCase().includes(query)));
+const card=n=>`<article class="${read.has(n[4])?'read':''}"><button class="sv" data-u="${n[4]}" aria-pressed="${saved.has(n[4])}" aria-label="Save">${saved.has(n[4])?'★ Saved':'☆ Save'}</button>${isNew.has(n[4])?'<span class="tag hot">New</span> ':''}<span class="tag ${ux[n[2]][0]==='high'?'hot':''}">${level(n)}</span> <small>${n[0]}, ${n[1]}</small><h2>${n[2]}</h2><p>${n[3]}</p>${(kws[n[2]]||[]).length?`<p class="kws">${kws[n[2]].map(k=>`<button class="kw">${k}</button>`).join('')}</p>`:''}<details><summary>Key points for UX/UI</summary><ul>${points[n[2]].map(k=>`<li>${bd(k)}</li>`).join('')}</ul><p><b>Why:</b> ${bd(ux[n[2]][1])}</p><p><b>Try this:</b> ${bd(ux[n[2]][2])}</p></details>${long[n[2]]?`<details><summary>Read more</summary>${long[n[2]].map(t=>`<p>${bd(t)}</p>`).join('')}</details>`:''}${ai?`<details><summary>Ask AI about this</summary><form data-i="${news.indexOf(n)}"><input class="q" aria-label="Your question" placeholder="How does this affect my work?" required><button>Ask</button><p class="a" role="status"></p></form></details>`:''}${(alsoOf[n[2]]||[]).length?`<p><small>Also covered by: ${alsoOf[n[2]].slice(0,6).map(a=>`<a href="${a.u}" target="_blank" rel="noopener" class="src">${a.s}</a>`).join(', ')}${alsoOf[n[2]].length>6?` and ${alsoOf[n[2]].length-6} more`:''}</small></p>`:''}<a href="${n[4]}" target="_blank" rel="noopener" class="src">Read source</a></article>`;
 const pages=Math.max(1,Math.ceil(shown.length/PER));page=Math.min(page,pages-1);
 $('list').innerHTML=shown.slice(page*PER,(page+1)*PER).map(card).join('');
 $('pager').innerHTML=pages>1?`<button id="pv" ${page?'':'disabled'}>Previous</button><span>Page ${page+1} of ${pages}</span><button id="nx" ${page<pages-1?'':'disabled'}>Next</button>`:'';
 }
 $('q').oninput=e=>{query=e.target.value.trim().toLowerCase();page=0;drawNews()};
 $('pager').onclick=e=>{const b=e.target.closest('button');if(!b)return;page+=b.id==='nx'?1:-1;drawNews();$('q').scrollIntoView()};
-$('list').onclick=e=>{if(e.target.classList.contains('kw')){filter=e.target.textContent;page=0;drawNews()}};
+$('list').onclick=e=>{const t=e.target;
+if(t.classList.contains('kw')){filter=t.textContent;page=0;drawNews()}
+else if(t.classList.contains('sv')){const u=t.dataset.u;saved.has(u)?saved.delete(u):saved.add(u);store('saved',saved);drawNews()}
+else if(t.classList.contains('src')){const u=t.closest('article').querySelector('.sv').dataset.u;if(!read.has(u)){read.add(u);store('read',read);setTimeout(drawNews,300)}}};
 $('filters').onclick=e=>{if(e.target.tagName==='BUTTON'){filter=e.target.textContent;page=0;$('fbox').open=false;drawNews()}};
 $('learn').innerHTML=paths.map((p,i)=>`<section class="path"><h2>${p[0]}</h2><p>Practice in ${p[1]}</p><progress id="p${i}" max="${p[2].length}" aria-label="${p[0]} progress"></progress>${p[2].map((s,j)=>`<label><input type="checkbox" data-k="${i}-${j}" ${done[i+'-'+j]?'checked':''}><span>${s}</span></label>`).join('')}</section>`).join('');
 function progress(){paths.forEach((p,i)=>$('p'+i).value=p[2].filter((_,j)=>done[i+'-'+j]).length)}
@@ -191,8 +198,8 @@ $('bn').onclick=()=>tab('news');$('bl').onclick=()=>tab('learn');$('bs').onclick
 let ai=null;const kws={};
 const bd=t=>t.replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');
 const esc=t=>String(t).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
-function add(list){[...list].reverse().forEach(x=>{const t=esc(x.title);if(!/^https:\/\//.test(x.url)||points[t])return;points[t]=x.points.map(esc);kws[t]=(x.keywords||[]).map(esc);if((x.long||[]).length)long[t]=x.long.map(esc);ux[t]=[esc(x.priority),esc(x.why),esc(x.tryIt)];news.unshift([esc(x.date),esc(x.source||'New'),t,esc(x.summary),esc(x.url)])})}
-let saved=[];try{saved=JSON.parse(localStorage.getItem('fresh'))||[];add(saved)}catch(e){saved=[]}
+function add(list){[...list].reverse().forEach(x=>{const t=esc(x.title);if(!/^https:\/\//.test(x.url)||points[t])return;points[t]=x.points.map(esc);kws[t]=(x.keywords||[]).map(esc);if((x.also||[]).length)alsoOf[t]=x.also.filter(a=>/^https:\/\//.test(a.url)).map(a=>({s:esc(a.source),u:esc(a.url)}));if((x.long||[]).length)long[t]=x.long.map(esc);ux[t]=[esc(x.priority),esc(x.why),esc(x.tryIt)];news.unshift([esc(x.date),esc(x.source||'New'),t,esc(x.summary),esc(x.url)])})}
+try{add(JSON.parse(localStorage.getItem('fresh'))||[])}catch(e){}
 $('list').onsubmit=async e=>{e.preventDefault();const f=e.target,n=news[f.dataset.i],out=f.querySelector('.a'),b=f.querySelector('button');b.disabled=true;out.textContent='Thinking…';
 try{const r=await ai(`You help a UX/UI designer. Answer briefly in plain text, in the language of the question. Search the web if needed, and say if something is unknown.\nArticle: ${n[2]}. ${n[3]} Notes: ${points[n[2]].join(' ')} Source: ${n[4]}\nQuestion: ${f.querySelector('.q').value}`,{webSearch:true,cache:false,onText:({text})=>out.textContent=text});out.textContent=r.text}catch(x){out.textContent='No answer this time. Please try again in a moment.'}b.disabled=false};
 $('up').onclick=async()=>{const b=$('up');b.disabled=true;$('st').textContent='Searching. This can take a minute.';
@@ -200,7 +207,7 @@ try{const list=await ai.json(`Today is ${new Date().toDateString()}. Search the 
 document.addEventListener('click',e=>{if(e.target.isConnected&&(e.target===$('fbox')||!$('fbox').contains(e.target)))$('fbox').open=false});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')$('fbox').open=false});
 drawNews();progress();
-async function loadNews(){try{const r=await fetch('news.json',{cache:'no-cache'});if(!r.ok)return;const j=await r.json();add(j.items);kwList=(j.keywords||[]).map(esc);$('upd').textContent='News updated '+j.updated+'.';drawNews()}catch(e){}}
+async function loadNews(){try{const r=await fetch('news.json',{cache:'no-cache'});if(!r.ok)return;const j=await r.json();const first=!known.size;j.items.forEach(x=>{if(!first&&!known.has(x.url)&&!newSeen.has(x.url))isNew.add(x.url);newSeen.add(x.url)});j.items.forEach(x=>known.add(x.url));store('known',known);add(j.items);kwList=(j.keywords||[]).map(esc);$('upd').textContent='News updated '+j.updated+'.';drawNews()}catch(e){}}
 $('refresh').onclick=async()=>{const b=$('refresh');b.disabled=true;$('st').textContent='Updating news. This can take a minute.';
 let fresh=false;try{fresh=(await fetch('update',{method:'POST'})).ok}catch(e){}
 await loadNews();$('st').textContent=fresh?'News updated.':'Loaded the latest published news. Fresh fetching needs the local server or the daily update.';b.disabled=false};
