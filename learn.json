@@ -1,0 +1,343 @@
+{
+ "updated": "30 December 2026",
+ "videos": [
+  {
+   "title": "How I Built a Productivity Game in 2 Hours with Claude Code",
+   "channel": "Jesse Showalter",
+   "date": "29 Dec",
+   "url": "https://www.youtube.com/watch?v=OSddO1OWmlU",
+   "thumb": "https://i4.ytimg.com/vi/OSddO1OWmlU/hqdefault.jpg",
+   "summary": "I built a multiplayer productivity game with Claude, and now my team uses it to focus together."
+  },
+  {
+   "title": "Dogfooding Isn’t User Research",
+   "channel": "NNgroup",
+   "date": "24 Dec",
+   "url": "https://www.youtube.com/watch?v=T-ad-Znh-9s",
+   "thumb": "https://i1.ytimg.com/vi/T-ad-Znh-9s/hqdefault.jpg",
+   "summary": "Dogfooding means employees use their own company's products to improve them."
+  },
+  {
+   "title": "Turn Sketches and Low-Res Logos into Clean Vectors in Illustrator",
+   "channel": "Adobe Creative Cloud",
+   "date": "23 Dec",
+   "url": "https://www.youtube.com/watch?v=Izyt0UyiOIk",
+   "thumb": "https://i2.ytimg.com/vi/Izyt0UyiOIk/hqdefault.jpg",
+   "summary": "A rough sketch or a blurry client JPEG is all you need to start."
+  },
+  {
+   "title": "Getting Started with Canva's AI Connector in Claude",
+   "channel": "Canva",
+   "date": "23 Dec",
+   "url": "https://www.youtube.com/watch?v=Y6Vvm_KM51o",
+   "thumb": "https://i2.ytimg.com/vi/Y6Vvm_KM51o/hqdefault.jpg",
+   "summary": "To use Canva in Claude, turn on the Canva AI Connector, also known as Canva MCP, in Claude's settings and switch it on in a chat."
+  },
+  {
+   "title": "Build a live website in ChatGPT (Framer)",
+   "channel": "Framer",
+   "date": "22 Dec",
+   "url": "https://www.youtube.com/watch?v=PEKf_SA48lg",
+   "thumb": "https://i1.ytimg.com/vi/PEKf_SA48lg/hqdefault.jpg",
+   "summary": "Take a site from first idea to live URL: explore, build, refine, and publish directly from ChatGPT and Codex without using Framer Agent credits."
+  },
+  {
+   "title": "Lenne Chai on Starting, Trying, and Making (and Sometimes Failing) | Adobe Creative Cloud",
+   "channel": "Adobe Creative Cloud",
+   "date": "21 Dec",
+   "url": "https://www.youtube.com/watch?v=Qw-bpBaXl40",
+   "thumb": "https://i2.ytimg.com/vi/Qw-bpBaXl40/hqdefault.jpg",
+   "summary": "Get a peek into Lenne Chai’s artistic mindset and her philosophy of doing in this exclusive clip. Simply making, trying, and doing (and using Lightroom to do it)."
+  },
+  {
+   "title": "5 Ways to Use Claude in Webflow – Webflow tutorial",
+   "channel": "Webflow",
+   "date": "21 Dec",
+   "url": "https://www.youtube.com/watch?v=NU_C0S4jUYY",
+   "thumb": "https://i3.ytimg.com/vi/NU_C0S4jUYY/hqdefault.jpg",
+   "summary": "What can you do with Claude and MCP in Webflow? Here are five examples from LOOPER, a landing page for a fictional flying golf caddie."
+  },
+  {
+   "title": "Find the Sludge: Designing Easier Decisions (feat. Tanner Kohler, NN/G)",
+   "channel": "NNgroup",
+   "date": "18 Dec",
+   "url": "https://www.youtube.com/watch?v=FgRJtiGqfbQ",
+   "thumb": "https://i3.ytimg.com/vi/FgRJtiGqfbQ/hqdefault.jpg",
+   "summary": "Every product asks people to choose something, so why do some decisions feel effortless while others feel overwhelming?"
+  },
+  {
+   "title": "Vectorize Sketches Without Losing the Hand-Drawn Feel in Illustrator",
+   "channel": "Adobe Creative Cloud",
+   "date": "18 Dec",
+   "url": "https://www.youtube.com/watch?v=eExe5Qwpp9M",
+   "thumb": "https://i2.ytimg.com/vi/eExe5Qwpp9M/hqdefault.jpg",
+   "summary": "The hardest part of vectorizing a sketch is keeping the line quality you drew."
+  },
+  {
+   "title": "Your Year in Framer Is Here - Published ’26",
+   "channel": "Framer",
+   "date": "18 Dec",
+   "url": "https://www.youtube.com/watch?v=JZxHB3lwU2g",
+   "thumb": "https://i3.ytimg.com/vi/JZxHB3lwU2g/hqdefault.jpg",
+   "summary": "How many times did you hit Publish this year? How many people saw what you built?"
+  },
+  {
+   "title": "What's new in the Webflow MCP: audits, component slots, backups and more",
+   "channel": "Webflow",
+   "date": "17 Dec",
+   "url": "https://www.youtube.com/watch?v=5b556TXTY6A",
+   "thumb": "https://i2.ytimg.com/vi/5b556TXTY6A/hqdefault.jpg",
+   "summary": "AI agents change Webflow sites fast, and it's easy to miss when something gets worse."
+  },
+  {
+   "title": "Figma for Edu: 3D transform and Motion holiday workshop",
+   "channel": "Figma",
+   "date": "17 Dec",
+   "url": "https://www.youtube.com/watch?v=JG8BFq1ERkw",
+   "thumb": "https://i3.ytimg.com/vi/JG8BFq1ERkw/hqdefault.jpg",
+   "summary": "In this Figma for EDU Holiday Workshop, we walk through the new 3D Transform tool and Figma Motion to design and build animated holiday cards and export them as video."
+  },
+  {
+   "title": "UX Context Design",
+   "channel": "NNgroup",
+   "date": "17 Dec",
+   "url": "https://www.youtube.com/watch?v=14oroWWe118",
+   "thumb": "https://i2.ytimg.com/vi/14oroWWe118/hqdefault.jpg",
+   "summary": "As AI tools produce more designs, research and design output must become context that guides AI."
+  },
+  {
+   "title": "How to Build Community Riffs with Code Layers | Figma on Figma",
+   "channel": "Figma",
+   "date": "16 Dec",
+   "url": "https://www.youtube.com/watch?v=w2DN3XhUO5w",
+   "thumb": "https://i4.ytimg.com/vi/w2DN3XhUO5w/hqdefault.jpg",
+   "summary": "Welcome to Figma on Figma, the series where we show how we use our own products in our everyday work."
+  },
+  {
+   "title": "From Design to Code with Figma MCP",
+   "channel": "Figma",
+   "date": "15 Dec",
+   "url": "https://www.youtube.com/watch?v=1JFiJnMKF04",
+   "thumb": "https://i2.ytimg.com/vi/1JFiJnMKF04/hqdefault.jpg",
+   "summary": "The Figma MCP server brings design context from your canvas into your AI coding assistant, including layout, variables, and components."
+  },
+  {
+   "title": "Figma Weave 101: An introduction tutorial for building brand design workflows #ad",
+   "channel": "CharliMarieTV",
+   "date": "14 Dec",
+   "url": "https://www.youtube.com/watch?v=M5GKZoRV3NY",
+   "thumb": "https://i2.ytimg.com/vi/M5GKZoRV3NY/hqdefault.jpg",
+   "summary": "Use code CMARIE20 for 20% off the first payment for first-time customers."
+  },
+  {
+   "title": "Made with Canva: TSU LANGE YOR",
+   "channel": "Canva",
+   "date": "10 Dec",
+   "url": "https://www.youtube.com/watch?v=WJ6eg1FASJM",
+   "thumb": "https://i4.ytimg.com/vi/WJ6eg1FASJM/hqdefault.jpg",
+   "summary": "See how TSU LANGE YOR used Canva to collaborate on & create a new fragrance campaign."
+  },
+  {
+   "title": "AI workflows in Webflow",
+   "channel": "Webflow",
+   "date": "7 Dec",
+   "url": "https://www.youtube.com/watch?v=xw9iVpSTjAU",
+   "thumb": "https://i1.ytimg.com/vi/xw9iVpSTjAU/hqdefault.jpg",
+   "summary": "What happens when your AI agent becomes a teammate on your Webflow site?"
+  },
+  {
+   "title": "What's new in Lovable - November 2026",
+   "channel": "Lovable",
+   "date": "3 Dec",
+   "url": "https://www.youtube.com/watch?v=FDToS2E4r84",
+   "thumb": "https://i3.ytimg.com/vi/FDToS2E4r84/hqdefault.jpg",
+   "summary": "Here's what shipped in Lovable in November: visitor monitoring for your published apps, sharper dictation, a real audio player in chat, and 24 new connectors."
+  },
+  {
+   "title": "A launch film made in UXPin Wire: meet Wire Motion",
+   "channel": "UXPin",
+   "date": "25 Nov",
+   "url": "https://www.youtube.com/watch?v=IOoZvJoo4mc",
+   "thumb": "https://i2.ytimg.com/vi/IOoZvJoo4mc/hqdefault.jpg",
+   "summary": "This one was made entirely in UXPin Wire. Generate AI video clips, trim them, add them to your website, or turn your own clips and product screens into a complete launch film."
+  },
+  {
+   "title": "Your website can do more - Framer Automations & Connectors",
+   "channel": "Framer",
+   "date": "24 Nov",
+   "url": "https://www.youtube.com/watch?v=05Os8Cqr7Ic",
+   "thumb": "https://i1.ytimg.com/vi/05Os8Cqr7Ic/hqdefault.jpg",
+   "summary": "Connect Framer’s Agent to the tools your team already uses. It can find context and take action across apps while you work in Framer."
+  },
+  {
+   "title": "Stop upskilling in AI (Do this instead)",
+   "channel": "Mizko",
+   "date": "24 Nov",
+   "url": "https://www.youtube.com/watch?v=EbCa4s3Cik0",
+   "thumb": "https://i2.ytimg.com/vi/EbCa4s3Cik0/hqdefault.jpg",
+   "summary": "Today's video timestamps: 0:00 - I pushed myself to... Today I'm building and scaling a portfolio of businesses."
+  },
+  {
+   "title": "a realistic work week as a Creative Director at a tech company",
+   "channel": "CharliMarieTV",
+   "date": "18 Nov",
+   "url": "https://www.youtube.com/watch?v=jxUrzlIKb1Q",
+   "thumb": "https://i3.ytimg.com/vi/jxUrzlIKb1Q/hqdefault.jpg",
+   "summary": "Follow along with a week in my life as Creative Director at a remote tech company."
+  },
+  {
+   "title": "Let CSS figure out the layout",
+   "channel": "Kevin Powell",
+   "date": "11 Nov",
+   "url": "https://www.youtube.com/watch?v=UYgFF47blb0",
+   "thumb": "https://i2.ytimg.com/vi/UYgFF47blb0/hqdefault.jpg",
+   "summary": "HTML & CSS for absolute beginners is for you: https://learn.kevinpowell.co 🎓 Start writing CSS with confidence with CSS Demystified."
+  },
+  {
+   "title": "$10K Animated Website in 10 Minutes with Framer and Claude MCP",
+   "channel": "Jesse Showalter",
+   "date": "9 Nov",
+   "url": "https://www.youtube.com/watch?v=SpCsb1r_8dA",
+   "thumb": "https://i4.ytimg.com/vi/SpCsb1r_8dA/hqdefault.jpg",
+   "summary": "I built a video website hero section with scroll hijacking in a few minutes using Claude and @Framer MCP. I grabbed my design and shared it in my agent chat."
+  },
+  {
+   "title": "The Fastest Way to Add Login, Payments, and Gated Content to a Framer Site",
+   "channel": "Jesse Showalter",
+   "date": "6 Nov",
+   "url": "https://www.youtube.com/watch?v=ci74Pvt4vjM",
+   "thumb": "https://i4.ytimg.com/vi/ci74Pvt4vjM/hqdefault.jpg",
+   "summary": "If you've ever tried to sell a course, a coaching package, or a digital product from a Framer site, you know exactly where it falls apart."
+  },
+  {
+   "title": "What's New in Lovable - October 2026",
+   "channel": "Lovable",
+   "date": "5 Nov",
+   "url": "https://www.youtube.com/watch?v=euHOJTpB0vs",
+   "thumb": "https://i2.ytimg.com/vi/euHOJTpB0vs/hqdefault.jpg",
+   "summary": ""
+  },
+  {
+   "title": "How to Run Facebook & Instagram Ads With Lovable (Full Walkthrough)",
+   "channel": "Lovable",
+   "date": "3 Nov",
+   "url": "https://www.youtube.com/watch?v=iwNTCdWtJF0",
+   "thumb": "https://i2.ytimg.com/vi/iwNTCdWtJF0/hqdefault.jpg",
+   "summary": ""
+  },
+  {
+   "title": "FAST Video Voice Dubbing in Multiple Languages with ElevenCreative",
+   "channel": "DesignCourse",
+   "date": "12 Oct",
+   "url": "https://www.youtube.com/watch?v=plM_uqendqM",
+   "thumb": "https://i1.ytimg.com/vi/plM_uqendqM/hqdefault.jpg",
+   "summary": "It's fixing the one thing you're worst at. For me, that's speaking any language other than English."
+  },
+  {
+   "title": "Full Control AI Video Editing with Elevenlabs Studio V4",
+   "channel": "DesignCourse",
+   "date": "11 Oct",
+   "url": "https://www.youtube.com/watch?v=FAYQieRN5BY",
+   "thumb": "https://i3.ytimg.com/vi/FAYQieRN5BY/hqdefault.jpg",
+   "summary": "So I cut the whole thing in ElevenLabs Studio 4.0."
+  }
+ ],
+ "courses": [
+  {
+   "title": "A Guide to Figma Component Properties",
+   "source": "Designmodo",
+   "kind": "Guide",
+   "date": "25 Dec",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HNDdFQjBCcUwwNW12bHJYSnh1OFdUdkpJUWQ5dkpHOXZZdEhCZmxKWlFrRm41clZ4emhxNWhHaEZ1OUJkZk1hTTZ4WlRHTkVCSnVoR3F0Q0lWSU0wV3A0?oc=5",
+   "summary": ""
+  },
+  {
+   "title": "Victoria Marvis Unveils AI, Data and UI/UX Course Track to Turn Graduates Into Business Owners",
+   "source": "naijapreneur",
+   "kind": "Course",
+   "date": "7 Dec",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPa0lhQnZ2VHd4cjZTZTFkNHdyUlM5OW1SZmJ6elFTMHFDOVBqeWNfQjBHMnpxcHFaZ1M2WU1QVmM1bnp4QjROYmRCb2xIQmUtc0dSa3Y2dXBaYk9rUjgxcER3NW1YZDRsWk9VTV9zSGxhOXFGU3IzRzlkYUhtYno0aFI5WEs0cUxheXE4YkFkS0d4MkJqNW5SLVdES1R4UkhGMkpCX0hDand1bmowTXZ5TllWZlhiWXB1Y3lhRU0yc0M?oc=5",
+   "summary": ""
+  },
+  {
+   "title": "UX Design Learning Roadmap: Skills, Tools, Certifications",
+   "source": "Coursera",
+   "kind": "Guide",
+   "date": "2 Dec",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE96X0RNN1hMWll1OUhHaUVZSmt1RHljckd4TnpEZ2RRM201UURmWmhHN3RwNHo0UFhNZmpqU25uQ0JjUXZ2cTNjal8zOTh6NlFJZExQbE5obm9nN3lRdlVScjYtaFc?oc=5",
+   "summary": ""
+  },
+  {
+   "title": "UX Certifications and Bootcamps: Your 2027 Guide",
+   "source": "Coursera",
+   "kind": "Course",
+   "date": "30 Nov",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNFdGMlFxeTZuN3Q2REFKWVRHWF93VTNEbk1kdUNZVlN2Tk1VT0lPUExrbWd6SE0tbFdNd0xSd2ZJRzB0NnNrb0lOM2tDaG56VnFySHJ0R3EtRW4wSnRVZWUyYTBjLTd4b19kQ091NEdLbUcyRE85VTNFbjZxRHVvYlptWHJQUQ?oc=5",
+   "summary": ""
+  },
+  {
+   "title": "The AI-powered designer: A complete AI study guide for UX professionals",
+   "source": "UX Design Institute",
+   "kind": "Guide",
+   "date": "11 Nov",
+   "url": "https://www.uxdesigninstitute.com/blog/complete-ai-study-guide-for-ux/",
+   "summary": "This AI study guide for UX professionals brings together tools, prompts and practical advice for using AI responsibly in your everyday work, all in one place."
+  },
+  {
+   "title": "Beyond the Certificate: Four ways our graduates put their skills to work",
+   "source": "UX Design Institute",
+   "kind": "Course",
+   "date": "3 Nov",
+   "url": "https://www.uxdesigninstitute.com/blog/beyond-the-certificate/",
+   "summary": "What does professional growth look like beyond the certificate?"
+  },
+  {
+   "title": "The Ultimate UI UX Tutorial for 2025",
+   "source": "Simplilearn.com",
+   "kind": "Guide",
+   "date": "20 Oct",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBybHZPNVJEd2dXYWFubnVoN3RMRlVvSDFFOUZiOWxHdklrVWRNMTQzQUZSVDBrZWZfZ0VNTDl5RDFoN3dGM2lNRGd6bWtRbHByMk9OdjJqRlhZQzJmVWNJSi1B?oc=5",
+   "summary": ""
+  },
+  {
+   "title": "IIT Delhi Opens Applications For Sixth-Month UX Design Certificate Programme",
+   "source": "BW Education",
+   "kind": "Course",
+   "date": "13 Oct",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPY2VXcVdaMjhUMnc4UEZja0FSbU9ub0ZRWnFFc2ZpcERTY2FMNU1aX3psOThZbWJ4elExZHhyV21rVjI2ZzNtY2F1dW9qQzdfNTY3N21HandnMGNyNEcxeXRaX2dIQ3BLUFo5TGt0NFMtLXlrS0RLN0k4WWozVzNqX0xhbnBOTnlKeWZ3aGN0aDZLbkJpaTZ5ZGlra3VkTDk4MVhPUG1lenM1NjVRQjdON2dZcXFpd25VajNF?oc=5",
+   "summary": ""
+  },
+  {
+   "title": "IIT Delhi opens applications for UX design certificate programme; check eligibility, fees",
+   "source": "EdexLive",
+   "kind": "Course",
+   "date": "13 Oct",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUkFuM0NEa0dxTHplSTJicTBJYTJLR0dDdjFPWUcwYm9OX1VtVTAyOGRrX2hlYVJLTXA0Sm42eXdVTjdGWGxuT0dvOXF6MThjZmxwYmgtVGlzUnVJVW93OEV1bUxNenNfeTNmd2EybEVNdVNnUkV5VC1QVTduVElaUVhyeHRTMUI1dWtDMUlLMGZnT0lIclUtTXVORWxueFBrODRnUzdsQXNMcERoV2tfUGdOQlZRQXNvZ3VB0gHIAUFVX3lxTE9VUkpvSjhrWk5IUUpoWEtqZ0hJWDJMQmlENWRUTGZaS3EzZjQxUF9TMmluZVluUUtlZUwtQ29KeFlhaFVqWUwtQ1RIcW0td0JTS3BVQTFvTktGVFVqOXhidUl1T2hXVkdvb09FRFpubTM4T0VGeWtTcnd6U2c4QWhTRENNbFJFekdDNXNtWWx1WjhmcjBxcU9zQnJIZHRKUnpaZllRX2V1eDRwSTk5QWVCMnluWDMtZUd3OTBYRVZMR3RNT3FaMEFp?oc=5",
+   "summary": ""
+  },
+  {
+   "title": "FigCraft guide, the free Figma alternative written in Rust",
+   "source": "Pasquale Pillitteri",
+   "kind": "Guide",
+   "date": "13 Oct",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYWdYbjVMS3lrelBYSkxhZU1vNHNCcUJicmNMeDB5SERERmhWRGtTZFc2ZnRuSHNfVVptVm0xVkZhb0lEeDdub0dwa0RsMVpoTTRrQzU0YS00U2hScWtTQkdNUWFubGhNTDdnZ244VEE4M0NUT3lmTXF1RTV0V19DaGhzNGt3NURtcEZSRlpVcw?oc=5",
+   "summary": ""
+  },
+  {
+   "title": "Best UI UX Bootcamp: Top Programs for Design Careers",
+   "source": "Simplilearn.com",
+   "kind": "Course",
+   "date": "8 Oct",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4X0N0Ry1lTGlaRlRfby1XdDVnSHQ0b1hBYllncUk5UFV4dF9HcThXYldDN2Zib040ZEo0Z2RUMExIY2pyLXdmaTBLTk5BejBpakdaQmZROW9mUzVoREw5ZEN6dUU?oc=5",
+   "summary": ""
+  },
+  {
+   "title": "A Practical Guide To Naming Things",
+   "source": "Smashing",
+   "kind": "Guide",
+   "date": "6 Oct",
+   "url": "https://smashingmagazine.com/2026/10/how-name-things/",
+   "summary": "The language we use shapes the way we think about things, but also the conversation we have about it."
+  }
+ ]
+}

@@ -14,7 +14,7 @@ class Handler(SimpleHTTPRequestHandler):
     def do_POST(self):
         if self.path != '/update':
             return self.send_error(404)
-        ok = subprocess.run([sys.executable, str(ROOT / 'update_news.py')], timeout=180).returncode == 0
+        ok = all(subprocess.run([sys.executable, str(ROOT / f)], timeout=240).returncode == 0 for f in ('update_news.py', 'update_learn.py'))
         self.send_response(200 if ok else 500)
         self.send_header('Content-Length', '0')
         self.end_headers()

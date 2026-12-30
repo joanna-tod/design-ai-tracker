@@ -66,6 +66,7 @@ article>a,.path p a{display:inline-flex;align-items:center;min-height:44px}
 #fbox .filters button[aria-pressed=true]{background:var(--bg);font-weight:800}
 #fbox .filters button[aria-pressed=true]::after{content:'✓';color:var(--pop)}
 .kws{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0}.kw{min-height:0;padding:2px 12px;font-size:.8rem;border-width:1px}article.read{opacity:.6}.sv{float:right;min-height:32px;padding:2px 12px;font-size:.85rem}
+.vids{display:grid;gap:12px;margin:12px 0}.vid{display:flex;gap:12px;text-decoration:none;color:var(--ink);background:var(--bg);border-radius:12px;padding:8px;align-items:flex-start}.vid img{width:112px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none}.vid span{display:flex;flex-direction:column;gap:2px;min-width:0}.vid small{display:block}.crs{margin:12px 0;color:var(--ink)}.crs small{display:block;margin-top:2px}#vmore,#cmore{width:100%}
 #pager{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0}#q{border-radius:99px;padding:8px 16px}
 </style>
 </head>
@@ -157,7 +158,14 @@ if(t.classList.contains('kw')){filter=t.textContent;page=0;drawNews()}
 else if(t.classList.contains('sv')){const u=t.dataset.u;saved.has(u)?saved.delete(u):saved.add(u);store('saved',saved);drawNews()}
 else if(t.classList.contains('src')){const u=t.closest('article').querySelector('.sv').dataset.u;if(!read.has(u)){read.add(u);store('read',read);setTimeout(drawNews,300)}}};
 $('filters').onclick=e=>{if(e.target.tagName==='BUTTON'){filter=e.target.textContent;page=0;$('fbox').open=false;drawNews()}};
-$('learn').innerHTML=paths.map((p,i)=>`<section class="path"><h2>${p[0]}</h2><p>Practice in ${p[1]}</p><progress id="p${i}" max="${p[2].length}" aria-label="${p[0]} progress"></progress>${p[2].map((s,j)=>`<label><input type="checkbox" data-k="${i}-${j}" ${done[i+'-'+j]?'checked':''}><span>${s}</span></label>`).join('')}</section>`).join('');
+$('learn').innerHTML='<div id="lnew"></div>'+paths.map((p,i)=>`<section class="path"><h2>${p[0]}</h2><p>Practice in ${p[1]}</p><progress id="p${i}" max="${p[2].length}" aria-label="${p[0]} progress"></progress>${p[2].map((s,j)=>`<label><input type="checkbox" data-k="${i}-${j}" ${done[i+'-'+j]?'checked':''}><span>${s}</span></label>`).join('')}</section>`).join('');
+const u=x=>/^https:\/\//.test(x)?esc(x):'#';
+let lj=null,vShow=6,cShow=6;
+function drawLearn(){if(!lj)return;const v=lj.videos||[],c=lj.courses||[];
+$('lnew').innerHTML=(v.length?`<section class="path"><h2>New videos</h2><p>From UX/UI and design-tool channels, latest first.</p><div class="vids">${v.slice(0,vShow).map(x=>`<a class="vid" href="${u(x.url)}" target="_blank" rel="noopener">${x.thumb?`<img src="${u(x.thumb)}" alt="" loading="lazy">`:''}<span><b>${esc(x.title)}</b><small>${esc(x.channel)} · ${esc(x.date)}</small>${x.summary?`<small>${esc(x.summary)}</small>`:''}</span></a>`).join('')}</div>${vShow<v.length?'<button id="vmore" type="button">Show more videos</button>':''}</section>`:'')+
+(c.length?`<section class="path"><h2>New courses and guides</h2><p>Learning resources published recently.</p>${c.slice(0,cShow).map(x=>`<p class="crs"><span class="tag ${x.kind==='Course'?'hot':''}">${esc(x.kind)}</span> <small>${esc(x.date)}, ${esc(x.source)}</small><br><a href="${u(x.url)}" target="_blank" rel="noopener"><b>${esc(x.title)}</b></a>${x.summary?`<small>${esc(x.summary)}</small>`:''}</p>`).join('')}${cShow<c.length?'<button id="cmore" type="button">Show more</button>':''}</section>`:'')}
+$('learn').addEventListener('click',e=>{if(e.target.id==='vmore'){vShow+=6;drawLearn()}if(e.target.id==='cmore'){cShow+=6;drawLearn()}});
+fetch('learn.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(j=>{lj=j;drawLearn()}).catch(()=>{});
 function progress(){paths.forEach((p,i)=>$('p'+i).value=p[2].filter((_,j)=>done[i+'-'+j]).length)}
 $('learn').onchange=e=>{done[e.target.dataset.k]=e.target.checked;try{localStorage.setItem('done',JSON.stringify(done))}catch(x){}progress()};
 const sites={

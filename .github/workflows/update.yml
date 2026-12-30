@@ -26,15 +26,16 @@ jobs:
           AI_API_KEY: ${{ secrets.AI_API_KEY }}
           AI_BASE_URL: ${{ vars.AI_BASE_URL || 'https://api.openai.com/v1' }}
           AI_MODEL: ${{ vars.AI_MODEL || 'gpt-4o-mini' }}
+      - run: python3 update_learn.py
       - name: Commit news
         run: |
           git config user.name "news-bot"
           git config user.email "news-bot@users.noreply.github.com"
-          git add news.json ai_cache.json article_cache.json
+          git add news.json learn.json ai_cache.json article_cache.json
           git diff --staged --quiet || git commit -m "Update news"
           git push
       - uses: actions/configure-pages@v5
-      - run: mkdir _site && cp index.html manifest.webmanifest sw.js keywords.json icon.svg news.json _site/
+      - run: mkdir _site && cp index.html manifest.webmanifest sw.js keywords.json icon.svg news.json learn.json _site/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
