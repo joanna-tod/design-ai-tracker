@@ -25,47 +25,6 @@
  "items": [
   {
    "date": "29 Dec",
-   "source": "The Verge",
-   "title": "Claude’s office suite is a logical step toward workplace slopification",
-   "summary": "Prompt your way through your next PowerPoint. Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude…",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-   "keywords": [
-    "Claude",
-    "prompt"
-   ],
-   "priority": "high",
-   "points": [
-    "**Prompt** your way through your next PowerPoint.",
-    "**Claude**'s version of Google Docs makes perfect sense.",
-    "If you spend a lot of time with **Claude** at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot?",
-    "But something slippery nagged at me as I tried using **Claude**'s office suite over the past week: Putting office tools right inside the chatbot charts a direct course to the inevitable slopification of the workplace."
-   ],
-   "why": "**Important:** AI assistants are quickly becoming part of design research and prototyping.",
-   "tryIt": "Run **one real task** (a flow, a copy edit, a prototype) and note what you had to fix.",
-   "long": [
-    "The AI office looks innocent enough. On **Claude**'s library tab, you'll find a familiar set of tools: docs, sheets, and slides included. But Microsoft Office (Claude's Version) is a little more malleable than the enter"
-   ]
-  },
-  {
-   "date": "29 Dec",
-   "source": "The Verge",
-   "title": "Anthropic removes Claude feature that silently scanned your devices",
-   "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users'…",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-   "keywords": [
-    "Claude"
-   ],
-   "priority": "medium",
-   "points": [
-    "In an updated **Claude** Support article , Anthropic said the module was a \"fraud prevention test\" that ran b",
-    "Information gathered by the feature included details about hardware specifications, security software, and even user activity."
-   ],
-   "why": "AI assistants are quickly becoming part of design research and prototyping.",
-   "tryIt": "Run **one real task** (a flow, a copy edit, a prototype) and note what you had to fix.",
-   "long": []
-  },
-  {
-   "date": "29 Dec",
    "source": "UX Collective",
    "title": "Decoding the future: The evolution of human experience",
    "summary": "What happens when ubiquitous intelligence expands what we can experience, what we can create, and what we can imagine? A Few Beats Ahead ·…",
@@ -134,41 +93,6 @@
    ],
    "why": "**Accessibility** problems multiply when AI output is shipped without review.",
    "tryIt": "Run the result through a **contrast and keyboard check**.",
-   "long": []
-  },
-  {
-   "date": "28 Dec",
-   "source": "The Verge",
-   "title": "The year AI broke our faith in the written world",
-   "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers , in small literary journals you've never heard…",
-   "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
-   "keywords": [
-    "generative"
-   ],
-   "priority": "medium",
-   "points": [
-    "At the center of it all is Pangram, an AI-detection startup founded in **2023**, whose mission is to \"rebuild trust amid the increase in **generative** AI content.\" A…",
-    "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers , in small literary journals you've never heard of, and magazines…"
-   ],
-   "why": "It shows how AI is changing design work.",
-   "tryIt": "Read the source and pick **one idea** to test in your next project.",
-   "long": []
-  },
-  {
-   "date": "27 Dec",
-   "source": "TechCrunch",
-   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-   "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-   "keywords": [
-    "Gemini"
-   ],
-   "priority": "medium",
-   "points": [
-    "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety."
-   ],
-   "why": "AI assistants are quickly becoming part of design research and prototyping.",
-   "tryIt": "Run **one real task** (a flow, a copy edit, a prototype) and note what you had to fix.",
    "long": []
   },
   {
@@ -276,24 +200,6 @@
   },
   {
    "date": "24 Dec",
-   "source": "TechCrunch",
-   "title": "Popular to-do app Things now works with ChatGPT and Claude",
-   "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-   "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-   "keywords": [
-    "Claude",
-    "ChatGPT"
-   ],
-   "priority": "high",
-   "points": [
-    "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things."
-   ],
-   "why": "**Important:** AI assistants are quickly becoming part of design research and prototyping.",
-   "tryIt": "Run **one real task** (a flow, a copy edit, a prototype) and note what you had to fix.",
-   "long": []
-  },
-  {
-   "date": "24 Dec",
    "source": "UX Collective",
    "title": "Good enough for whom?",
    "summary": "We usually measure enough against our own constraints. The people using the work measure it against what they had before. The old window…",
@@ -323,36 +229,13 @@
     "generative",
     "UX"
    ],
-   "priority": "high",
-   "points": [
-    "Most AI design guidance, including foundational industry resources like the Google People + AI Guidebook (Google PAIR, **2021**) and the NIST AI Risk Management Framework (National Institute of Standards and Technology,…",
-    "After empirical evaluations demonstrated that AI text detectors frequently misclassify non-native English writing (Liang et al., **2023**) and suffer from unreliable accuracy across commercial tools including Turnitin…",
-    "Coding agents like Cursor Composer and GitHub **Copilot** Edits illustrate multi-level control during complex updates (Figure 8).",
-    "Electronic health record systems like Epic apply this pattern through Best Practice Advisories for clinical risks such as sepsis or medication interactions, although these alerts also face criticism for inducing…"
-   ],
-   "why": "**Important:** AI assistants are quickly becoming part of design research and prototyping.",
-   "tryIt": "Run **one real task** (a flow, a copy edit, a prototype) and note what you had to fix.",
-   "long": [
-    "Yet transparency alone does not solve the practitioner's problem at the point of action. An AI recommendation becomes a **UX** problem the moment a user has to act on it and stays accountable for what happens next. The recommendation might suggest escalating an incident, approving a refund, merging customer records, or sending a policy response.",
-    "The system can generate each suggestion in seconds. The person still carries the blame if the evidence is weak, an assumption is wrong, or the action produces an outcome nobody anticipated. Across my enterprise research, the design philosophy has moved from explaining the algorithm to designing for ownership : giving the human the operational grounding to stand behind the decision."
-   ]
-  },
-  {
-   "date": "21 Dec",
-   "source": "Dezeen",
-   "title": "The best interiors of 2026",
-   "summary": "Continuing our review of the year , Dezeen editorial team have each picked the interior that most caught their attention in 2026. Images…",
-   "url": "https://www.dezeen.com/2026/12/21/best-interiors-2026-review/",
-   "keywords": [
-    "prompt"
-   ],
    "priority": "medium",
    "points": [
-    "Continuing our review of the year , Dezeen editorial team have each picked the interior that most caught their attention in **2026**.",
-    "A direction in which Perron is a clear frontrunner.\" Find out more about Bistrot à Franky **2026** review Dezeen's roundup of the biggest and best news and…"
+    "Most AI design guidance, including foundational industry resources like the Google People + AI Guidebook (Google PAIR, **2021**) and the NIST AI Risk Management…",
+    "After empirical evaluations demonstrated that AI text detectors frequently misclassify non-native English writing (Liang et al., **2023**) and suffer from…"
    ],
-   "why": "Better prompts are cheap to learn and improve results straight away.",
-   "tryIt": "Save a **prompt that works** and reuse it on a second task.",
+   "why": "AI assistants are quickly becoming part of design research and prototyping.",
+   "tryIt": "Run **one real task** (a flow, a copy edit, a prototype) and note what you had to fix.",
    "long": []
   },
   {
@@ -371,40 +254,6 @@
    ],
    "why": "It shows how AI is changing design work.",
    "tryIt": "Read the source and pick **one idea** to test in your next project.",
-   "long": []
-  },
-  {
-   "date": "17 Dec",
-   "source": "Codrops",
-   "title": "Letters Off an Enamel Sign: Designing the Mittel Grotesk Variable Font with an AI Agent",
-   "summary": "How a signage-inspired variable font came together, from hand-drawn key letters and design tokens to a working font file.",
-   "url": "https://tympanus.net/codrops/2026/12/17/mittel-grotesk-variable-font/",
-   "keywords": [
-    "agent"
-   ],
-   "priority": "medium",
-   "points": [
-    "How a signage-inspired variable font came together, from hand-drawn key letters and design tokens to a working font file."
-   ],
-   "why": "Agents act on your files for you, so agree what they may change and who reviews it.",
-   "tryIt": "Give an agent **one small, reversible task** and review every change.",
-   "long": []
-  },
-  {
-   "date": "17 Dec",
-   "source": "Codrops",
-   "title": "New on the Creative Web: Browser Games, Design References and Text That Catches Fire",
-   "summary": "Our picks from the newest Discover entries, from text selections that catch fire to a design system for AI products.",
-   "url": "https://tympanus.net/codrops/2026/12/17/new-on-the-creative-web-1/",
-   "keywords": [
-    "design system"
-   ],
-   "priority": "medium",
-   "points": [
-    "Our picks from the newest Discover entries, from text selections that catch fire to a **design system** for AI products."
-   ],
-   "why": "AI output only stays consistent if it follows your **design system**.",
-   "tryIt": "Check whether the tool can use **your tokens and components**.",
    "long": []
   },
   {
@@ -445,11 +294,11 @@
     "agent",
     "accessibility"
    ],
-   "priority": "high",
+   "priority": "medium",
    "points": [
     "**Webflow** MCP updates give your **agent** performance, SEO, and **accessibility** audits, component slot actions, backups, and more."
    ],
-   "why": "**Important:** Agents act on your files for you, so agree what they may change and who reviews it.",
+   "why": "Agents act on your files for you, so agree what they may change and who reviews it.",
    "tryIt": "Give an agent **one small, reversible task** and review every change.",
    "long": []
   },
@@ -506,11 +355,11 @@
     "Figma",
     "agent"
    ],
-   "priority": "high",
+   "priority": "medium",
    "points": [
     "From remembering your preferences across chats to acting on feedback in comments, our latest updates make the **Figma** **agent** a better collaborator on the canvas."
    ],
-   "why": "**Important:** **Figma** is where most of your files live, so changes here can alter your daily workflow.",
+   "why": "**Figma** is where most of your files live, so changes here can alter your daily workflow.",
    "tryIt": "Try it on a **copy of a real file** before using it on shared work.",
    "long": []
   },
@@ -549,41 +398,6 @@
    ],
    "why": "It shows how AI is changing design work.",
    "tryIt": "Read the source and pick **one idea** to test in your next project.",
-   "long": []
-  },
-  {
-   "date": "10 Dec",
-   "source": "Webflow",
-   "title": "How we built a multi-agent system in Source",
-   "summary": "Source splits work between agents. We cover what broke in the handoff and when a second agent is worth adding.",
-   "url": "https://www.webflow.com/blog/multi-agent-system-in-source",
-   "keywords": [
-    "agent"
-   ],
-   "priority": "medium",
-   "points": [
-    "Source splits work between agents.",
-    "We cover what broke in the handoff and when a second **agent** is worth adding."
-   ],
-   "why": "Agents act on your files for you, so agree what they may change and who reviews it.",
-   "tryIt": "Give an agent **one small, reversible task** and review every change.",
-   "long": []
-  },
-  {
-   "date": "9 Dec",
-   "source": "Figma",
-   "title": "How leaders are approaching AI adoption that endures",
-   "summary": "Figma’s Director of AI Model Design Emily Campbell joins Head of Insights Andrew Hogan in a conversation about how teams at Figma drive AI…",
-   "url": "https://www.figma.com/blog/how-leaders-are-approaching-ai-adoption-that-endures/",
-   "keywords": [
-    "Figma"
-   ],
-   "priority": "medium",
-   "points": [
-    "**Figma**’s Director of AI Model Design Emily Campbell joins Head of Insights Andrew Hogan in a conversation about how teams at Figma drive AI adoption that lasts."
-   ],
-   "why": "**Figma** is where most of your files live, so changes here can alter your daily workflow.",
-   "tryIt": "Try it on a **copy of a real file** before using it on shared work.",
    "long": []
   },
   {
@@ -674,59 +488,6 @@
    "long": []
   },
   {
-   "date": "8 Dec",
-   "source": "Webflow",
-   "title": "You still own the code your agent writes",
-   "summary": "Where AI coding agents help, what they can't see in your codebase, and the context an engineer still has to supply.",
-   "url": "https://www.webflow.com/blog/coding-agents-code-ownership",
-   "keywords": [
-    "agent"
-   ],
-   "priority": "medium",
-   "points": [
-    "Where AI coding agents help, what they can't see in your codebase, and the context an engineer still has to supply."
-   ],
-   "why": "Agents act on your files for you, so agree what they may change and who reviews it.",
-   "tryIt": "Give an agent **one small, reversible task** and review every change.",
-   "long": []
-  },
-  {
-   "date": "7 Dec",
-   "source": "Webflow",
-   "title": "AI teammates and workflows",
-   "summary": "Watch your agent work on the canvas and follow shared instructions, all through the Webflow MCP server, with any agent you use.",
-   "url": "https://www.webflow.com/blog/ai-teammates-and-workflows",
-   "keywords": [
-    "Webflow",
-    "agent"
-   ],
-   "priority": "medium",
-   "points": [
-    "Watch your **agent** work on the canvas and follow shared instructions, all through the **Webflow** MCP server, with any agent you use."
-   ],
-   "why": "Agents act on your files for you, so agree what they may change and who reviews it.",
-   "tryIt": "Give an agent **one small, reversible task** and review every change.",
-   "long": []
-  },
-  {
-   "date": "4 Dec",
-   "source": "NN/g",
-   "title": "Design Systems 101",
-   "summary": "Summary: A design system is a set of standards for managing design at scale, reducing redundancy and creating a shared language and visual…",
-   "url": "https://www.nngroup.com/articles/design-systems-101/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-   "keywords": [
-    "design system"
-   ],
-   "priority": "medium",
-   "points": [
-    "Summary: A **design system** is a set of standards for managing design at scale, reducing redundancy and creating a shared language and visual consistency across…",
-    "Design systems emerged as organizations outgrew their ability to keep design consistent by hand."
-   ],
-   "why": "AI output only stays consistent if it follows your **design system**.",
-   "tryIt": "Check whether the tool can use **your tokens and components**.",
-   "long": []
-  },
-  {
    "date": "4 Dec",
    "source": "Webflow",
    "title": "How to display Airtable data in Webflow without rebuilding your workflow",
@@ -754,12 +515,12 @@
     "agent",
     "design system"
    ],
-   "priority": "high",
+   "priority": "medium",
    "points": [
     "Generated code can look right while losing the connections that make a **design system** maintainable.",
     "Here’s how to make sure your **agent** is using your components the way it should."
    ],
-   "why": "**Important:** Agents act on your files for you, so agree what they may change and who reviews it.",
+   "why": "Agents act on your files for you, so agree what they may change and who reviews it.",
    "tryIt": "Give an agent **one small, reversible task** and review every change.",
    "long": []
   },
@@ -782,24 +543,6 @@
    "long": []
   },
   {
-   "date": "3 Dec",
-   "source": "Webflow",
-   "title": "When to vibecode your site, and when to keep your CMS",
-   "summary": "A prompt can get a page live. Keeping hundreds of pages accurate, on-brand, and visible in AI answers takes a system.",
-   "url": "https://www.webflow.com/blog/when-to-vibecode-vs-keep-your-cms",
-   "keywords": [
-    "prompt"
-   ],
-   "priority": "medium",
-   "points": [
-    "A **prompt** can get a page live.",
-    "Keeping hundreds of pages accurate, on-brand, and visible in AI answers takes a system."
-   ],
-   "why": "Better prompts are cheap to learn and improve results straight away.",
-   "tryIt": "Save a **prompt that works** and reuse it on a second task.",
-   "long": []
-  },
-  {
    "date": "2 Dec",
    "source": "Figma",
    "title": "How we secure Figma’s multiplayer agent platform",
@@ -809,12 +552,12 @@
     "Figma",
     "agent"
    ],
-   "priority": "high",
+   "priority": "medium",
    "points": [
     "Here’s how we isolate and limit agents in **Figma** Make and the Figma **agent**.",
     "Sandboxing untrusted code is familiar, but giving it authority to act on behalf of a user in a shared file isn’t."
    ],
-   "why": "**Important:** **Figma** is where most of your files live, so changes here can alter your daily workflow.",
+   "why": "**Figma** is where most of your files live, so changes here can alter your daily workflow.",
    "tryIt": "Try it on a **copy of a real file** before using it on shared work.",
    "long": []
   },
@@ -900,19 +643,14 @@
     "prompt",
     "UX"
    ],
-   "priority": "high",
+   "priority": "medium",
    "points": [
-    "The X-UA-Compatible meta tag only ever had any effect on Internet Explorer (which Microsoft retired on 15th June **2022**) , and MDN now states that “user agents now ignore this pragma” .",
-    "Flash is likewise gone, with **Adobe** ceasing to support Flash Player on 31st December **2020** and blocking Flash content on 12th January 2021.",
-    "This article is a sponsored by TestMu AI Pass the string \"10-03-**2024**\" to new Date() , and the answer is browser-dependent.",
-    "Chrome, Edge, and Firefox all return 3rd October **2024** with no warning."
+    "The X-UA-Compatible meta tag only ever had any effect on Internet Explorer (which Microsoft retired on 15th June **2022**) , and MDN now states that “user agents…",
+    "Flash is likewise gone, with **Adobe** ceasing to support Flash Player on 31st December **2020** and blocking Flash content on 12th January 2021."
    ],
-   "why": "**Important:** **Adobe** tools often sit in production workflows, so check what is stable and what is beta.",
+   "why": "**Adobe** tools often sit in production workflows, so check what is stable and what is beta.",
    "tryIt": "Test the new feature on **one asset** and compare it with your usual process.",
-   "long": [
-    "Safari returns Invalid Date . A user in Berlin who entered the 10th of March has the wrong booking in three browsers, and the form will simply not submit in the fourth. Neither of those results looks like a browser bug until a support ticket comes in.",
-    "I ran that line (along with a few dozen others) in Chrome, Edge, Firefox, and Safari on desktop and in Safari and Chrome on a real iPhone and a real Pixel using the TestMu AI grid. The majority of the differences we’ve found are minor and are already documented somewhere. All of them are completely invisible if you’re only testing in the browser that you develop in."
-   ]
+   "long": []
   },
   {
    "date": "25 Nov",
@@ -941,11 +679,11 @@
     "Webflow",
     "Claude"
    ],
-   "priority": "high",
+   "priority": "medium",
    "points": [
     "Add a **Claude** chat assistant to your **Webflow** site with a Webflow Cloud app that keeps your Anthropic API key on the server and checks every message."
    ],
-   "why": "**Important:** AI assistants are quickly becoming part of design research and prototyping.",
+   "why": "AI assistants are quickly becoming part of design research and prototyping.",
    "tryIt": "Run **one real task** (a flow, a copy edit, a prototype) and note what you had to fix.",
    "long": []
   },
@@ -977,11 +715,11 @@
     "Figma",
     "agent"
    ],
-   "priority": "high",
+   "priority": "medium",
    "points": [
     "Whether you’re exploring an idea, preparing for a meeting, or presenting your designs, the **Figma** **agent** can help you move work forward."
    ],
-   "why": "**Important:** **Figma** is where most of your files live, so changes here can alter your daily workflow.",
+   "why": "**Figma** is where most of your files live, so changes here can alter your daily workflow.",
    "tryIt": "Try it on a **copy of a real file** before using it on shared work.",
    "long": []
   },
@@ -995,31 +733,13 @@
     "Figma",
     "agent"
    ],
-   "priority": "high",
+   "priority": "medium",
    "points": [
     "This workflow shows how Specs and the **Figma** **agent** provide a container for that context so implementation is easy.",
     "Bringing scattered context onto the canvas helps teams connect the diagrams, designs, and technical decisions they need to build, all in one place."
    ],
-   "why": "**Important:** **Figma** is where most of your files live, so changes here can alter your daily workflow.",
+   "why": "**Figma** is where most of your files live, so changes here can alter your daily workflow.",
    "tryIt": "Try it on a **copy of a real file** before using it on shared work.",
-   "long": []
-  },
-  {
-   "date": "20 Nov",
-   "source": "NN/g",
-   "title": "Can AI Generate Good Designs from Raw User Data?",
-   "summary": "Summary: In our study, AI-generated designs were better when the AI received synthesized findings and recommendations instead of raw user…",
-   "url": "https://www.nngroup.com/articles/raw-data-vs-synthesized-data/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-   "keywords": [
-    "prompt"
-   ],
-   "priority": "medium",
-   "points": [
-    "In each task, the **prompt** and the design-system information remained the same, while the type of research context we provided to the model changed.",
-    "Summary: In our study, AI-generated designs were better when the AI received synthesized findings and recommendations instead of raw user comments alone."
-   ],
-   "why": "Faster prototyping changes how early you can test ideas with users.",
-   "tryIt": "Rebuild **one existing screen** with it and time how long it takes.",
    "long": []
   },
   {
@@ -1086,12 +806,12 @@
     "Figma",
     "agent"
    ],
-   "priority": "high",
+   "priority": "medium",
    "points": [
     "From autofill to AI **agent** approvals, every 1Password interaction counts.",
     "Here's how the design team uses **Figma** Make to design moments users trust."
    ],
-   "why": "**Important:** **Figma** is where most of your files live, so changes here can alter your daily workflow.",
+   "why": "**Figma** is where most of your files live, so changes here can alter your daily workflow.",
    "tryIt": "Try it on a **copy of a real file** before using it on shared work.",
    "long": []
   },
@@ -1105,30 +825,12 @@
     "Figma",
     "agent"
    ],
-   "priority": "high",
+   "priority": "medium",
    "points": [
     "See how **Figma**’s Brand Studio team combined 3D design, **agent**-built plugins, shaders, and motion to create a video together on the canvas."
    ],
-   "why": "**Important:** **Figma** is where most of your files live, so changes here can alter your daily workflow.",
+   "why": "**Figma** is where most of your files live, so changes here can alter your daily workflow.",
    "tryIt": "Try it on a **copy of a real file** before using it on shared work.",
-   "long": []
-  },
-  {
-   "date": "10 Nov",
-   "source": "Webflow",
-   "title": "Agent security is product security, and your marketing site counts",
-   "summary": "Agents now build, scrape, analyze, optimize, and attack public sites. Here is what each can change and what to check first.",
-   "url": "https://www.webflow.com/blog/agent-security-is-product-security",
-   "keywords": [
-    "agent"
-   ],
-   "priority": "medium",
-   "points": [
-    "Agents now build, scrape, analyze, optimize, and attack public sites.",
-    "Here is what each can change and what to check first."
-   ],
-   "why": "Agents act on your files for you, so agree what they may change and who reviews it.",
-   "tryIt": "Give an agent **one small, reversible task** and review every change.",
    "long": []
   },
   {
@@ -1141,37 +843,13 @@
     "Figma",
     "agent"
    ],
-   "priority": "high",
+   "priority": "medium",
    "points": [
-    "From making designs more expressive and automating busywork, to exploring more possibilities on the canvas, here are six ways to push designers further with the **Figma** **agent**."
+    "From making designs more expressive and automating busywork, to exploring more possibilities on the canvas, here are six ways to push designers further with…"
    ],
-   "why": "**Important:** **Figma** is where most of your files live, so changes here can alter your daily workflow.",
+   "why": "**Figma** is where most of your files live, so changes here can alter your daily workflow.",
    "tryIt": "Try it on a **copy of a real file** before using it on shared work.",
    "long": []
-  },
-  {
-   "date": "6 Nov",
-   "source": "NN/g",
-   "title": "Agent Harness: Definition",
-   "summary": "Summary: An agent harness manages a software loop between an AI model and its tools. Its context, permissions, and limits shape what users…",
-   "url": "https://www.nngroup.com/articles/agent-harness/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-   "keywords": [
-    "agent",
-    "prompt"
-   ],
-   "priority": "high",
-   "points": [
-    "Running this loop is what transforms an AI model from a simple chatbot into an AI **agent** that can persistently work through a task, rather than just replying to a **prompt**.",
-    "Summary: An **agent** harness manages a software loop between an AI model and its tools.",
-    "An **agent** harness (also called an agentic harness, or simply a harness) is the software around an AI model that runs its execution loop: it carries out the model’s requests to use tools, returns the results, and controls…",
-    "An **agent** harness handles each such request: it checks permissions, calls the appropriate tool, and returns the result to the AI model."
-   ],
-   "why": "**Important:** Agents act on your files for you, so agree what they may change and who reviews it.",
-   "tryIt": "Give an agent **one small, reversible task** and review every change.",
-   "long": [
-    "Its context, permissions, and limits shape what users can do. Imagine two AI scheduling assistants: one can copy-edit meeting agendas, while the other can check invitees’ calendars, find free time, and send meeting invitations. Both rely on the same AI model, but their capabilities are quite different.",
-    "Their capabilities depend on the software that surrounds and supports the AI model, called the harness. At its core, a large language model (LLM) generates data by predicting what comes next in a sequence. It can generate structured requests to check a calendar or send an invitation, but it cannot perform these actions on its own."
-   ]
   },
   {
    "date": "6 Nov",
@@ -1194,23 +872,6 @@
   {
    "date": "6 Nov",
    "source": "Webflow",
-   "title": "Prompt to production: building a headless workflows solution",
-   "summary": "Turning natural language into workflows",
-   "url": "https://www.webflow.com/blog/prompt-to-production-n8n-workflows",
-   "keywords": [
-    "prompt"
-   ],
-   "priority": "medium",
-   "points": [
-    "Turning natural language into workflows"
-   ],
-   "why": "Better prompts are cheap to learn and improve results straight away.",
-   "tryIt": "Save a **prompt that works** and reuse it on a second task.",
-   "long": []
-  },
-  {
-   "date": "6 Nov",
-   "source": "Webflow",
    "title": "AI agent accessibility vs. WCAG: What's the difference?",
    "summary": "Explore how AI agent accessibility differs from traditional WCAG guidelines, where they overlap, and how you can improve agent…",
    "url": "https://www.webflow.com/blog/ai-agent-accessibility",
@@ -1218,11 +879,11 @@
     "agent",
     "accessibility"
    ],
-   "priority": "high",
+   "priority": "medium",
    "points": [
     "Explore how AI **agent** **accessibility** differs from traditional WCAG guidelines, where they overlap, and how you can improve agent accessibility on your site."
    ],
-   "why": "**Important:** Agents act on your files for you, so agree what they may change and who reviews it.",
+   "why": "Agents act on your files for you, so agree what they may change and who reviews it.",
    "tryIt": "Give an agent **one small, reversible task** and review every change.",
    "long": []
   },
@@ -1254,23 +915,6 @@
    ]
   },
   {
-   "date": "5 Nov",
-   "source": "Webflow",
-   "title": "What’s an agent-readable website, and how do you build one?",
-   "summary": "Learn best practices for building agent-readable websites, including how to strengthen discovery signals and measure your site’s…",
-   "url": "https://www.webflow.com/blog/agent-readable-website",
-   "keywords": [
-    "agent"
-   ],
-   "priority": "medium",
-   "points": [
-    "Learn best practices for building **agent**-readable websites, including how to strengthen discovery signals and measure your site’s readability."
-   ],
-   "why": "Agents act on your files for you, so agree what they may change and who reviews it.",
-   "tryIt": "Give an agent **one small, reversible task** and review every change.",
-   "long": []
-  },
-  {
    "date": "4 Nov",
    "source": "Figma",
    "title": "Workflow lab: Test ideas with code layers and the Figma agent",
@@ -1280,12 +924,12 @@
     "Figma",
     "agent"
    ],
-   "priority": "high",
+   "priority": "medium",
    "points": [
     "This workflow shows how a designer uses code layers and the **Figma** **agent** to explore a new feature.",
-    "Bringing code onto the canvas gives teams a shared space to compare working prototypes side by side, refine a direction, and collaborate on ideas with teammates."
+    "Bringing code onto the canvas gives teams a shared space to compare working prototypes side by side, refine a direction, and collaborate on ideas with…"
    ],
-   "why": "**Important:** **Figma** is where most of your files live, so changes here can alter your daily workflow.",
+   "why": "**Figma** is where most of your files live, so changes here can alter your daily workflow.",
    "tryIt": "Try it on a **copy of a real file** before using it on shared work.",
    "long": []
   },
@@ -1405,50 +1049,6 @@
     "In design, we love spending hours obsessing over consistency, grids, and alignment. But when I heard that the native CSS random() function landed in Safari and is rolling out in Chrome 156, I started wondering: where does randomness actually make sense on the web? Is it something we want in our **design system**?",
     "To find out, I did what I always do in doubt: I built a bunch of playful CodePen demos exploring organic typography, bouncing letters, splayed cards, and a punk fanzine. We set up spacing scales, lock down typography, set up color tokens, and make sure everything aligns on a grid. Consistency is usually our bread and butter as design engineers and a proud badge of skill when creating design systems."
    ]
-  },
-  {
-   "date": "16 Oct",
-   "source": "Smashing",
-   "title": "Is Your Organization Messing Up AI Adoption?",
-   "summary": "The way I see most organizations roll out AI feels more like a farce than a strategy. If it were turned into a movie, reviewers would say…",
-   "url": "https://smashingmagazine.com/2026/10/is-your-organization-messing-up-ai-adoption/",
-   "keywords": [
-    "Claude",
-    "ChatGPT",
-    "Copilot",
-    "UX"
-   ],
-   "priority": "high",
-   "points": [
-    "Back in **2014**, I wrote a book for Smashing Magazine called Digital Adaptation , looking at the mistakes being made in how organizations were approaching digital transformation and what they should be doing instead.",
-    "Again, this is something I highlighted back in **2014** with digital transformation.",
-    "When the in-house AI tool will not let people do their jobs, they open a personal **ChatGPT** or **Claude** account on their phone or home laptop and get on with it.",
-    "Senior management are buying into the hype, and IT teams are rolling out **Copilot** Studio licenses company-wide and considering the job done."
-   ],
-   "why": "**Important:** AI assistants are quickly becoming part of design research and prototyping.",
-   "tryIt": "Run **one real task** (a flow, a copy edit, a prototype) and note what you had to fix.",
-   "long": [
-    "The way I see most organizations roll out AI feels more like a farce than a strategy. If it were turned into a movie, reviewers would say it was unbelievable. Nobody could be that stupid.",
-    "And what makes it all the more frustrating is that we have been here before . The similarities between then and now are striking. So in this post, I want to look back at Digital Adaptation and see how the lessons in that book apply to the AI era and what we can learn from the past to help us navigate the challenges of AI today."
-   ]
-  },
-  {
-   "date": "10 Oct",
-   "source": "Figma",
-   "title": "4 team rituals that drive AI adoption",
-   "summary": "Elevating AI’s impact from individual productivity gains to team-wide wins requires meeting people where they are. Here’s how teams at…",
-   "url": "https://www.figma.com/blog/4-team-rituals-that-drive-ai-adoption/",
-   "keywords": [
-    "Figma"
-   ],
-   "priority": "medium",
-   "points": [
-    "Here’s how teams at **Figma**, Sephora, Mercari, and Atlassian are making it easier for people to drive real value with AI.",
-    "Elevating AI’s impact from individual productivity gains to team-wide wins requires meeting people where they are."
-   ],
-   "why": "**Figma** is where most of your files live, so changes here can alter your daily workflow.",
-   "tryIt": "Try it on a **copy of a real file** before using it on shared work.",
-   "long": []
   },
   {
    "date": "6 Oct",

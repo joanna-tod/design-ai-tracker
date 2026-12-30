@@ -24,7 +24,17 @@ DAYS = 90
 MAX_ITEMS = 80
 AI = re.compile(r'\b(AI|artificial intelligence|generative|agent|LLM|GPT|Claude|Gemini|Firefly|Midjourney|copilot|prompt)\b', re.I)
 HIGH = re.compile(r'\b(Figma|agent|Claude|prototyp\w*|design system|launch\w*|release\w*)\b', re.I)
-KEYWORDS = json.loads(Path(__file__).with_name('keywords.json').read_text())['keywords']
+CONFIG = json.loads(Path(__file__).with_name('keywords.json').read_text())
+KEYWORDS = CONFIG['keywords']
+DESIGN_RE = [re.compile(r'(?<!\w)' + re.escape(t) + r'(?!\w)', re.I) for t in CONFIG['design_terms']]
+OFF_TOPIC = re.compile(r'\b(stock|shares|lawsuit|sued|funding|raises \$|valuation|IPO|election|chips?|Nvidia|regulat\w+|antitrust|data center|layoffs?|billion)\b', re.I)
+GENERAL_SOURCES = {'The Verge', 'TechCrunch', 'Dezeen', 'Core77'}
+
+
+def relevance(title, text):
+    # Designer relevance: distinct design terms, title hits count extra, off-topic business news is penalised.
+    score = sum((3 if r.search(title) else 0) + (1 if r.search(text) else 0) for r in DESIGN_RE)
+    return score - 4 * bool(OFF_TOPIC.search(title))
 KW_RE = {k: re.compile(r'(?<!\w)' + re.escape(k) + r'(?!\w)', re.I) for k in KEYWORDS}
 NS = {'a': 'http://www.w3.org/2005/Atom', 'c': 'http://purl.org/rss/1.0/modules/content/'}
 
@@ -114,12 +124,13 @@ def main():
                     continue
                 blob = title + ' ' + text
                 matched = [k for k, r in KW_RE.items() if r.search(blob)]
-                if not (AI.search(blob) and matched):
+                rel = relevance(title, text)
+                if not (AI.search(blob) and matched) or rel < (6 if source in GENERAL_SOURCES else 3):
                     continue
                 seen.add(link)
                 sents = sentences(text)
                 score = sum(len(KW_RE[k].findall(blob)) > 2 or bool(KW_RE[k].search(title)) for k in matched) + 2 * bool(HIGH.search(title)) + len(matched)
-                high = score >= 5
+                high = score >= 5 and rel >= 6
                 ranked = rank(sents, matched)
                 pts = ranked[:4 if high else 2] or [title]
                 longer = [s for s in sents if s not in pts][:6] if high else []
