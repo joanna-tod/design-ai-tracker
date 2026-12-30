@@ -58,6 +58,7 @@ AI_URL = os.environ.get('AI_BASE_URL', 'https://api.openai.com/v1').rstrip('/')
 AI_MODEL = os.environ.get('AI_MODEL', 'gpt-4o-mini')
 AI_MAX_CALLS = int(os.environ.get('AI_MAX_CALLS', '40'))
 CACHE_FILE = Path(__file__).with_name('ai_cache.json')
+ARTICLE_FILE = Path(__file__).with_name('article_cache.json')
 PROMPT = '''You write for a UX/UI designer who wants to stay current on AI in design.
 Using ONLY the article text given (never invent facts), reply with a JSON object:
 {"relevant": true/false (is it genuinely useful for a UX/UI designer? false for general tech or business news),
@@ -67,8 +68,9 @@ Using ONLY the article text given (never invent facts), reply with a JSON object
  "points": 3 short key points for high importance, 2 otherwise,
  "why": one or two sentences on why it matters to a UX/UI designer,
  "tryIt": one concrete action to try this week,
- "long": for high importance only, 1-2 short paragraphs with more detail; otherwise []}
+ "long": 1-3 short paragraphs of extra detail a UX/UI designer can use (what changed, how it works, limits, what to check); [] if the article has nothing more of value}
 Wrap the most important words or numbers in **double asterisks** in points, why, tryIt and long (2-4 per field). Plain language, no hype.'''
+ACTION = re.compile(r'\b(you can|lets you|allows?|supports?|helps?|enables?|available|requires?|limit\w*|beta|rolling out|launch\w*|introduc\w*|test\w*|check|should|compare|export|import|integrat\w*)\b', re.I)
 NS = {'a': 'http://www.w3.org/2005/Atom', 'c': 'http://purl.org/rss/1.0/modules/content/'}
 
 
@@ -217,6 +219,40 @@ def group(items):
     return [o for o in out if id(o) not in drop]
 
 
+def fetch_article(url, cache):
+    # Teaser-only feeds: read the article page itself and keep its paragraphs.
+    if url in cache:
+        return cache[url]
+    text = ''
+    try:
+        req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 DesignAITracker/1.0'})
+        page = urllib.request.urlopen(req, timeout=15).read(3000000).decode('utf-8', 'ignore')
+        blocks = re.findall(r'<(?:article|main)\b.*?</(?:article|main)>', page, re.S | re.I) or [page]
+
+        def paragraphs(b):
+            ps = [clean(x) for x in re.findall(r'<p\b[^>]*>(.*?)</p>', b, re.S | re.I)]
+            return [x if x[-1] in '.!?:' else x + '.' for x in ps if len(x) > 50 and not JUNK.search(x)]
+        paras = max((paragraphs(b) for b in blocks), key=lambda ps: sum(map(len, ps)))
+        text = ' '.join(paras)[:6000]
+    except Exception as ex:
+        print(f'article skipped {url}: {ex}', file=sys.stderr)
+    cache[url] = text
+    return text
+
+
+def designer_long(sents, used, high):
+    # Extra detail, in reading order, keeping only sentences a UX/UI designer can use.
+    keep = []
+    for x in sents:
+        if x in used or len(x) < 50 or OFF_TOPIC.search(x) or x.count('(') != x.count(')'):
+            continue
+        score = sum(bool(r.search(x)) for r in DESIGN_RE) + bool(NUM.search(x)) + bool(ACTION.search(x))
+        if score >= 1:
+            keep.append(x)
+    keep = keep[:9 if high else 6]
+    return [' '.join(keep[i:i + 3]) for i in range(0, len(keep), 3)] if len(keep) >= 2 else []
+
+
 def ai_enrich(it, cache, calls):
     # Replace the rule-based text with an AI-written version; results are cached per URL so each article is paid for once.
     if it['url'] in cache:
@@ -250,7 +286,7 @@ def apply_ai(items):
             high = res.get('importance') == 'high'
             it.update(priority='high' if high else 'medium', title=str(res.get('headline') or it['title'])[:90], summary=fit(str(res.get('summary') or it['summary']), 200),
                       points=[str(x) for x in res['points']][:4], why=('**Important:** ' if high else '') + str(res['why']),
-                      tryIt=str(res['tryIt']), long=[str(x) for x in (res.get('long') or [])][:2] if high else [], ai=True)
+                      tryIt=str(res['tryIt']), long=[str(x) for x in (res.get('long') or [])][:3], ai=True)
         out.append(it)
     live = {i['url'] for i in items}
     CACHE_FILE.write_text(json.dumps({u: v for u, v in cache.items() if u in live}, ensure_ascii=False, indent=1))
@@ -261,6 +297,7 @@ def apply_ai(items):
 def main():
     cutoff = datetime.now(timezone.utc) - timedelta(days=DAYS)
     items, seen = [], set()
+    art_cache = json.loads(ARTICLE_FILE.read_text()) if ARTICLE_FILE.exists() else {}
     for source, url in FEEDS.items():
         try:
             gnews = url.startswith('gnews:')
@@ -293,25 +330,30 @@ def main():
                 if not (AI.search(blob) and matched) or rel < (6 if source in GENERAL_SOURCES else 3):
                     continue
                 seen.add(link)
+                if not gnews and len(text) < 1500:
+                    text = fetch_article(link, art_cache) or text
                 sents = sentences(text)
                 score = sum(len(KW_RE[k].findall(blob)) > 2 or bool(KW_RE[k].search(title)) for k in matched) + 2 * bool(HIGH.search(title)) + len(matched)
                 high = score >= 5 and rel >= 6
                 ranked = rank(sents, matched)
                 pts = ranked[:4 if high else 2] or [title]
-                longer = [s for s in sents if s not in pts][:6] if high else []
+                summary = smart_summary(sents, title)
+                long_paras = designer_long(sents, set(pts) | {summary}, high)
                 why, tryit = advice(blob)
                 items.append({
                     'date': f'{d.day} {d.strftime("%b")}', 'ts': d.timestamp(), 'source': source,
-                    'title': title, 'summary': smart_summary(sentences(text), title), 'publisher': publisher, 'url': link,
-                    'rel': rel, 'size': len(text), '_text': text[:4000], 'gnews': gnews,
+                    'title': title, 'summary': summary, 'publisher': publisher, 'url': link,
+                    'rel': rel, 'size': len(text), '_text': text[:6000], 'gnews': gnews,
                     'keywords': matched[:5], 'priority': 'high' if high else 'medium',
                     'points': [bold(fit(p, 220 if high else 170), matched) for p in pts],
                     'why': ('**Important:** ' if high else '') + bold(why, matched),
                     'tryIt': tryit,
-                    'long': [bold(' '.join(longer[i:i + 3]), matched) for i in range(0, len(longer), 3)],
+                    'long': [bold(x, matched) for x in long_paras],
                 })
         except Exception as ex:
             print(f'skip {source}: {ex}', file=sys.stderr)
+    live = {i['url'] for i in items}
+    ARTICLE_FILE.write_text(json.dumps({u: t for u, t in art_cache.items() if u in live}, ensure_ascii=False))
     items = group(items)
     items.sort(key=lambda i: -i['ts'])
     items = apply_ai(items[:MAX_ITEMS])
