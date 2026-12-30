@@ -30,7 +30,7 @@ jobs:
           git diff --staged --quiet || git commit -m "Update news"
           git push
       - uses: actions/configure-pages@v5
-      - run: mkdir _site && cp index.html manifest.webmanifest sw.js icon.svg news.json _site/
+      - run: mkdir _site && cp index.html manifest.webmanifest sw.js keywords.json icon.svg news.json _site/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

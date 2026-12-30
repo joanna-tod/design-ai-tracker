@@ -40,7 +40,7 @@ nav{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;padding:4px;backgro
 nav button{border:0;border-radius:10px}
 .filters button{border-width:1px;padding:4px 18px}
 .filters button[aria-pressed=true]::before{content:'✓ '}
-#up,form button{width:100%;background:var(--pop);color:var(--on);border-radius:12px}
+#refresh,#up,form button{width:100%;background:var(--pop);color:var(--on);border-radius:12px}
 summary{min-height:44px;display:flex;align-items:center;justify-content:space-between;margin-top:8px;padding:8px 14px;border-radius:10px;background:var(--bg);cursor:pointer;font-weight:500;list-style:none}
 summary::-webkit-details-marker{display:none}
 summary::after{content:'+';font-size:1.4rem;color:var(--pop)}
@@ -77,7 +77,7 @@ article>a,.path p a{display:inline-flex;align-items:center;min-height:44px}
 <button id="bl" aria-pressed="false">Learn</button>
 <button id="bs" aria-pressed="false">Sites</button>
 </nav>
-<div id="news"><button id="up" hidden>Get today’s news</button><p id="st" role="status"></p><details id="fbox"><summary id="fsum">Filter: All</summary><div class="filters" id="filters"></div></details><div style="height:12px"></div><input id="q" class="q" type="search" placeholder="Search or pick a keyword" aria-label="Search news"><div id="kwbar" class="filters"></div><div id="list"></div></div>
+<div id="news"><button id="refresh" type="button">Update news</button><button id="up" hidden>Get today’s news</button><p id="st" role="status"></p><details id="fbox"><summary id="fsum">Filter: All</summary><div class="filters" id="filters"></div></details><div style="height:12px"></div><input id="q" class="q" type="search" placeholder="Search or pick a keyword" aria-label="Search news"><div id="list"></div></div>
 <div id="learn" hidden></div>
 <div id="sites" hidden></div>
 </main>
@@ -102,7 +102,7 @@ const paths=[
 ['Adobe basics','Photoshop and Firefly',['Remove an object with Generative Fill','Change the lighting with Relight','Generate a background in Firefly','Compare your result with the original and fix the edges']]];
 const $=id=>document.getElementById(id);
 let done={};try{done=JSON.parse(localStorage.getItem('done'))||{}}catch(e){}
-let filter='All',query='';
+let filter='All',query='',kwList=[];
 const level=n=>({high:'Learn',medium:'Good to know',low:'Skip'})[ux[n[2]][0]]||'Good to know';
 const long={
 'Figma’s agent comes to Slack':['Teams often discuss design changes in chat and then copy them into Figma by hand. Now you can mention @Figma in a thread and ask it to act on that feedback.','For UX work, the risk is that casual comments become changes too quickly. Decide what counts as approved feedback, work on a copy or branch, and check the result against your user research.'],
@@ -139,11 +139,11 @@ const points={
 function when(d){const p=d.match(/(\d*)\s*([A-Z][a-z]{2})/);if(!p)return 0;const now=new Date(),x=new Date(`${p[2]} ${p[1]||1}, ${now.getFullYear()}`);if(x-now>172800000)x.setFullYear(x.getFullYear()-1);return +x||0}
 function drawNews(){news.sort((a,b)=>when(b[0])-when(a[0]));
 $('fsum').textContent='Filter: '+new DOMParser().parseFromString(filter,'text/html').body.textContent;
-$('filters').innerHTML=[['How important',['All','Learn','Good to know','Skip']],['Topic',[...new Set(news.map(n=>n[1]))]]].map(([h,l])=>`<p class="mh">${h}</p>`+l.map(f=>`<button aria-pressed="${f===filter}">${f}</button>`).join('')).join('');
-$('list').innerHTML=news.filter(n=>(filter==='All'||n[1]===filter||level(n)===filter)&&(!query||(n[2]+' '+n[3]+' '+(kws[n[2]]||[]).join(' ')).toLowerCase().includes(query))).map(n=>`<article><span class="tag ${ux[n[2]][0]==='high'?'hot':''}">${level(n)}</span> <small>${n[0]}, ${n[1]}</small><h2>${n[2]}</h2><p>${n[3]}</p>${(kws[n[2]]||[]).length?`<p class="kws">${kws[n[2]].map(k=>`<button class="kw">${k}</button>`).join('')}</p>`:''}<details><summary>Key points for UX/UI</summary><ul>${points[n[2]].map(k=>`<li>${k}</li>`).join('')}</ul><p><b>Why:</b> ${ux[n[2]][1]}</p><p><b>Try this:</b> ${ux[n[2]][2]}</p></details>${long[n[2]]?`<details><summary>Read more</summary>${long[n[2]].map(t=>`<p>${t}</p>`).join('')}</details>`:''}${ai?`<details><summary>Ask AI about this</summary><form data-i="${news.indexOf(n)}"><input class="q" aria-label="Your question" placeholder="How does this affect my work?" required><button>Ask</button><p class="a" role="status"></p></form></details>`:''}<a href="${n[4]}" target="_blank" rel="noopener">Read source</a></article>`).join('');
+$('filters').innerHTML=[['How important',['All','Learn','Good to know','Skip']],['Keyword',kwList],['Topic',[...new Set(news.map(n=>n[1]))]]].map(([h,l])=>`<p class="mh">${h}</p>`+l.map(f=>`<button aria-pressed="${f===filter}">${f}</button>`).join('')).join('');
+$('list').innerHTML=news.filter(n=>(filter==='All'||n[1]===filter||level(n)===filter||(kws[n[2]]||[]).includes(filter))&&(!query||(n[2]+' '+n[3]+' '+(kws[n[2]]||[]).join(' ')).toLowerCase().includes(query))).map(n=>`<article><span class="tag ${ux[n[2]][0]==='high'?'hot':''}">${level(n)}</span> <small>${n[0]}, ${n[1]}</small><h2>${n[2]}</h2><p>${n[3]}</p>${(kws[n[2]]||[]).length?`<p class="kws">${kws[n[2]].map(k=>`<button class="kw">${k}</button>`).join('')}</p>`:''}<details><summary>Key points for UX/UI</summary><ul>${points[n[2]].map(k=>`<li>${k}</li>`).join('')}</ul><p><b>Why:</b> ${ux[n[2]][1]}</p><p><b>Try this:</b> ${ux[n[2]][2]}</p></details>${long[n[2]]?`<details><summary>Read more</summary>${long[n[2]].map(t=>`<p>${t}</p>`).join('')}</details>`:''}${ai?`<details><summary>Ask AI about this</summary><form data-i="${news.indexOf(n)}"><input class="q" aria-label="Your question" placeholder="How does this affect my work?" required><button>Ask</button><p class="a" role="status"></p></form></details>`:''}<a href="${n[4]}" target="_blank" rel="noopener">Read source</a></article>`).join('');
 }
 $('q').oninput=e=>{query=e.target.value.trim().toLowerCase();drawNews()};
-$('kwbar').onclick=$('list').onclick=e=>{if(e.target.classList.contains('kw')){$('q').value=query=e.target.textContent.toLowerCase();drawNews()}};
+$('list').onclick=e=>{if(e.target.classList.contains('kw')){filter=e.target.textContent;drawNews()}};
 $('filters').onclick=e=>{if(e.target.tagName==='BUTTON'){filter=e.target.textContent;$('fbox').open=false;drawNews()}};
 $('learn').innerHTML=paths.map((p,i)=>`<section class="path"><h2>${p[0]}</h2><p>Practice in ${p[1]}</p><progress id="p${i}" max="${p[2].length}" aria-label="${p[0]} progress"></progress>${p[2].map((s,j)=>`<label><input type="checkbox" data-k="${i}-${j}" ${done[i+'-'+j]?'checked':''}><span>${s}</span></label>`).join('')}</section>`).join('');
 function progress(){paths.forEach((p,i)=>$('p'+i).value=p[2].filter((_,j)=>done[i+'-'+j]).length)}
@@ -194,7 +194,11 @@ try{const list=await ai.json(`Today is ${new Date().toDateString()}. Search the 
 document.addEventListener('click',e=>{if(e.target.isConnected&&(e.target===$('fbox')||!$('fbox').contains(e.target)))$('fbox').open=false});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')$('fbox').open=false});
 drawNews();progress();
-fetch('news.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(j=>{if(!j)return;add(j.items);$('kwbar').innerHTML=(j.keywords||[]).map(k=>`<button class="kw">${esc(k)}</button>`).join('');$('upd').textContent='News updated '+j.updated+' from the sites in the Sites tab.';drawNews()}).catch(()=>{});
+async function loadNews(){try{const r=await fetch('news.json',{cache:'no-cache'});if(!r.ok)return;const j=await r.json();add(j.items);kwList=(j.keywords||[]).map(esc);$('upd').textContent='News updated '+j.updated+'.';drawNews()}catch(e){}}
+$('refresh').onclick=async()=>{const b=$('refresh');b.disabled=true;$('st').textContent='Updating news. This can take a minute.';
+let fresh=false;try{fresh=(await fetch('update',{method:'POST'})).ok}catch(e){}
+await loadNews();$('st').textContent=fresh?'News updated.':'Loaded the latest published news. Fresh fetching needs the local server or the daily update.';b.disabled=false};
+loadNews();
 window.claude?.use('sample').then(s=>{if(s){ai=s;$('up').hidden=false;drawNews();let tried;const check=()=>{const d=new Date().toDateString();let last;try{last=localStorage.getItem('day')}catch(e){}if(!document.hidden&&last!==d&&tried!==d&&!$('up').disabled){tried=d;$('up').click()}};check();document.addEventListener('visibilitychange',check);setInterval(check,3600000)}});
 if('serviceWorker'in navigator&&location.protocol!=='file:')navigator.serviceWorker.register('sw.js');
 </script>
