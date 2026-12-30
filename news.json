@@ -25,6 +25,24 @@
  "items": [
   {
    "date": "30 Dec",
+   "source": "Medium Figma",
+   "title": "Figma MCP + Claude Code: How Designers Ship Live React Prototypes Without Writing Code",
+   "summary": "← Blog DEC 27, 2026 5 MIN READ FIGMA MCP · CLAUDE CODE Continue reading on Medium »",
+   "url": "https://medium.com/@snaptolive/figma-mcp-claude-code-how-designers-ship-live-react-prototypes-without-writing-code-45a70c3ad023?source=rss------figma-5",
+   "keywords": [
+    "Figma",
+    "Claude"
+   ],
+   "priority": "high",
+   "points": [
+    "← Blog DEC 27, **2026** 5 MIN READ **FIGMA** MCP · **CLAUDE** CODE Continue reading on Medium »"
+   ],
+   "why": "**Important:** **Figma** is where most of your files live, so changes here can alter your daily workflow.",
+   "tryIt": "Try it on a **copy of a real file** before using it on shared work.",
+   "long": []
+  },
+  {
+   "date": "30 Dec",
    "source": "Midjourney",
    "title": "An enthusiast created a 3D city in Blender using Claude from a single image. Midjourney",
    "summary": "Via GameGPU.",
@@ -186,23 +204,6 @@
    ],
    "why": "**Accessibility** problems multiply when AI output is shipped without review.",
    "tryIt": "Run the result through a **contrast and keyboard check**.",
-   "long": []
-  },
-  {
-   "date": "27 Dec",
-   "source": "Google Design",
-   "title": "Best AI for UI Design (2026): 5 Tools, One Brief, Tested",
-   "summary": "Via Fello AI.",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA4UWEtUFMya0MtNWt5eVdVUkIxclB1OGhpd1EzRVlPX0VscVdzSE1QVW5FRnZQYndST0JiQXZuTjZETFhqZmJTaTdULU5yWDdhMDhfVg?oc=5",
-   "keywords": [
-    "UI"
-   ],
-   "priority": "medium",
-   "points": [
-    "Best AI for **UI** Design (**2026**): 5 Tools, One Brief, Tested"
-   ],
-   "why": "It shows how AI is changing design work.",
-   "tryIt": "Read the source and pick **one idea** to test in your next project.",
    "long": []
   },
   {
@@ -471,7 +472,39 @@
      "source": "Adobe",
      "title": "Photoshop and Lightroom will let you disable generative AI",
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPY29rU0k1d2QxRVA5UmxybkI5eVBsNzI5UVV5Q3gxN3VXem9kcW1ESVowWG1KcXZycHJnVmJkNXpEb3JVcHc4OWhtSUlWbmg0SzdrT0o4TEg4TDhPS0hBZlkzaXZLbF9Xd3gtNDJ5VldNRU9PaXpxQjNwN3k2OGI0SVQ1WXIzXzlhTkY2RTd3?oc=5"
+    },
+    {
+     "source": "Adobe",
+     "title": "Photoshop and Lightroom Now Let You Disable Generative AI",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9xOURZY1pLRnRrOU9qenlQYWowWGY3OGh1QjFhb3EwTWdXUC1qMy1vX2lfaGc1RFJnekw2T1VxbDlYT1NidVlIcS1YSGxzY1FZXzBWazJHd3N2eU5Ua1lvaU1LaVBOQWRLQUxJLWxNV3dRMGM?oc=5"
     }
+   ]
+  },
+  {
+   "date": "17 Dec",
+   "source": "Smashing",
+   "title": "The Accessibility Debt Of Vibe Coding",
+   "summary": "Vibe coding is a modern term in the programming industry describing a new workflow in which coders use artificial intelligence (AI) to…",
+   "url": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
+   "keywords": [
+    "Claude",
+    "Copilot",
+    "prompt",
+    "generative",
+    "design system"
+   ],
+   "priority": "high",
+   "points": [
+    "Preventing Issues Before Code Is Generated Developers can use well-trained **generative** models, such as DeepSeek-Coder-V2 or Anthropic **Claude** 3.7 Sonnet, and development environments like Cursor and GitHub **Copilot** to…",
+    "Why AI-Generated Code Creates **Accessibility** Debt Recent research found that **95.9**% of homepages had automatically detected Web Content Accessibility Guidelines (WCAG 2) failures.",
+    "Litigation risks , as surveys show the most frequently requested standard in a digital **accessibility** lawsuit is WCAG **2.1** AA.",
+    "AI creates most of the foundation with **generative** prompts and algorithms, and experts adjust the outputs based on colloquial “vibes” rather than rigorous auditing and editing."
+   ],
+   "why": "**Important:** AI assistants are quickly becoming part of design research and prototyping.",
+   "tryIt": "Run **one real task** (a flow, a copy edit, a prototype) and note what you had to fix.",
+   "long": [
+    "Vibe coding is a modern term in the programming industry describing a new workflow in which coders use artificial intelligence (AI) to build websites and applications. Delivery times may be faster, but **accessibility** debt accumulates because large language models miss what makes a user interface usable for people with disabilities. Teams that overlook vibe coding with accessibility in mind create functional barriers for assistive technology users and, in turn, increase legal risks .",
+    "Some of the most notable errors include low-contrast text, missing alt text, empty buttons, and more. How Vibe Coding Increases the Speed and Volume of What Teams Ship AI-generated code outputs are visually functional. However, researchers analyzed 153 million lines of altered code and found a rising trend of churn."
    ]
   },
   {
@@ -502,33 +535,6 @@
      "title": "Adobe turn off AI — Why Photoshop Added a Generative AI Toggle",
      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE94NzhpeWhGZkp6NldpS0lWR2dtZDJ2aVNIbkp3TUdTVDk1N2YyY2VlYUpWUWdONk5pd0F5OTc1bk11TzBXRlZETWZXRjNUSnB5VWlVSEZyN1hYTF9PaVFRcWNTcGhhWnhMd0U2V3hJT0pDRWd3MzhodVJ1QWs1UQ?oc=5"
     }
-   ]
-  },
-  {
-   "date": "17 Dec",
-   "source": "Smashing",
-   "title": "The Accessibility Debt Of Vibe Coding",
-   "summary": "Vibe coding is a modern term in the programming industry describing a new workflow in which coders use artificial intelligence (AI) to…",
-   "url": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
-   "keywords": [
-    "Claude",
-    "Copilot",
-    "prompt",
-    "generative",
-    "design system"
-   ],
-   "priority": "high",
-   "points": [
-    "Preventing Issues Before Code Is Generated Developers can use well-trained **generative** models, such as DeepSeek-Coder-V2 or Anthropic **Claude** 3.7 Sonnet, and development environments like Cursor and GitHub **Copilot** to…",
-    "Why AI-Generated Code Creates **Accessibility** Debt Recent research found that **95.9**% of homepages had automatically detected Web Content Accessibility Guidelines (WCAG 2) failures.",
-    "Litigation risks , as surveys show the most frequently requested standard in a digital **accessibility** lawsuit is WCAG **2.1** AA.",
-    "AI creates most of the foundation with **generative** prompts and algorithms, and experts adjust the outputs based on colloquial “vibes” rather than rigorous auditing and editing."
-   ],
-   "why": "**Important:** AI assistants are quickly becoming part of design research and prototyping.",
-   "tryIt": "Run **one real task** (a flow, a copy edit, a prototype) and note what you had to fix.",
-   "long": [
-    "Vibe coding is a modern term in the programming industry describing a new workflow in which coders use artificial intelligence (AI) to build websites and applications. Delivery times may be faster, but **accessibility** debt accumulates because large language models miss what makes a user interface usable for people with disabilities. Teams that overlook vibe coding with accessibility in mind create functional barriers for assistive technology users and, in turn, increase legal risks .",
-    "Some of the most notable errors include low-contrast text, missing alt text, empty buttons, and more. How Vibe Coding Increases the Speed and Volume of What Teams Ship AI-generated code outputs are visually functional. However, researchers analyzed 153 million lines of altered code and found a rising trend of churn."
    ]
   },
   {
@@ -728,13 +734,13 @@
    "also": [
     {
      "source": "Canva",
-     "title": "Canva’s new AI agent can design across its entire platform",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB4Mzd5aGdpd0RtMW9jaFBBN1F5ZEhNdFFMN3pITnpnZXE1cndYaVdoeU5zZ3JvREtHbnFlZUtUeWNUSk1xUEg2ei13N2FORXIyb2pib2cyUWJTNWl4TXhZNnIxTHZzTW10bndJYnZlOFlIdw?oc=5"
+     "title": "Canva’s new Cora AI agent can create, edit, and manage entire design projects for you",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVm9aams4RVJ1WENMZmhCdkRsZHBpLXBVa1dqUU50TG1EUHpod3lUZXRDemRmd1UxMUowTnA0S3d2Mno1RFFzaTlZQTBnRnBUalVjdW1YYnRXUXBQSjZnSnBJaE1YZFlpSWRZQnNDZkEtSlRfVVZwS1N5VFdOUjhSb1JKeFBNa3k4aFVzSWNJazc0WU9FOXExTC1xQmk2VW1rbmdSMWRrNjBOT3laYkRmb2JwV212ZUZvc2xwWWpxang?oc=5"
     },
     {
      "source": "Canva",
-     "title": "Canva’s new Cora AI agent can create, edit, and manage entire design projects for you",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVm9aams4RVJ1WENMZmhCdkRsZHBpLXBVa1dqUU50TG1EUHpod3lUZXRDemRmd1UxMUowTnA0S3d2Mno1RFFzaTlZQTBnRnBUalVjdW1YYnRXUXBQSjZnSnBJaE1YZFlpSWRZQnNDZkEtSlRfVVZwS1N5VFdOUjhSb1JKeFBNa3k4aFVzSWNJazc0WU9FOXExTC1xQmk2VW1rbmdSMWRrNjBOT3laYkRmb2JwV212ZUZvc2xwWWpxang?oc=5"
+     "title": "Canva’s new AI agent can design across its entire platform",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB4Mzd5aGdpd0RtMW9jaFBBN1F5ZEhNdFFMN3pITnpnZXE1cndYaVdoeU5zZ3JvREtHbnFlZUtUeWNUSk1xUEg2ei13N2FORXIyb2pib2cyUWJTNWl4TXhZNnIxTHZzTW10bndJYnZlOFlIdw?oc=5"
     },
     {
      "source": "Canva",
@@ -748,13 +754,13 @@
     },
     {
      "source": "Canva",
-     "title": "Canva releases Cora, one AI agent to rule them all on the design platform",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOSHF0WUFfTlQ1OGdDR25oZHBtSGRkOHpQbE1XTHVHOF8xb3pDQ1dfN0FXajYySW1zN0t6eEZib1VDd2phNFRUZ0lPbF9KZUlEOU5GY2I4YXliU2xOZUxPWERqR3YtVGJkSE1XZ2RGczQ4THBUVklMTkFFcHpxdFMwdVJkclpVcGpUQjJ5bjlkNUNNSHNxQlozMlZSOTQ5Y2c5elNfMVhocC03RXZhalVSSWpLdklZb290VWhFTFM4Q2RBTmp2RVI1b1hESTdLcWhtMDliVERlNU55ZDFTbmJwd0NFcw?oc=5"
+     "title": "Canva unveils AI design agent Cora as AI users surpass 80 million",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1KUHRFZ3JZRFlUbFItZG5kemlJSGNhTzR4UGlnVjRzdC1ZZmhFdDJSXzhSOTlodzZXUXNXTzNzZ0VoS0JuNW5mWWhtS0NwSlFjb1Rwem5JdWFUdkxFZVBGbGd4bWtpOVduZDJBMHRMNUowNnAtdWdzVWx30gGOAUFVX3lxTE5NTEY3RnZQcm93b0gxc2VPcHpsLThiZUZfWmUxR2JVTFFCUnowOVZQX2YxNXFqYl9tSmd2NjRGOWNUdUY4SWlMeV9jSUxfeTZubU9jaEIySGwtNU41cVFzRlFFelNVRmlyUDQ4NUlNZlJxcTh1NzM4dHczYmg5ZW1HUGV0MUFLeUkzS3BSTXc?oc=5"
     },
     {
      "source": "Canva",
-     "title": "Canva unveils AI design agent Cora as AI users surpass 80 million",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1KUHRFZ3JZRFlUbFItZG5kemlJSGNhTzR4UGlnVjRzdC1ZZmhFdDJSXzhSOTlodzZXUXNXTzNzZ0VoS0JuNW5mWWhtS0NwSlFjb1Rwem5JdWFUdkxFZVBGbGd4bWtpOVduZDJBMHRMNUowNnAtdWdzVWx30gGOAUFVX3lxTE5NTEY3RnZQcm93b0gxc2VPcHpsLThiZUZfWmUxR2JVTFFCUnowOVZQX2YxNXFqYl9tSmd2NjRGOWNUdUY4SWlMeV9jSUxfeTZubU9jaEIySGwtNU41cVFzRlFFelNVRmlyUDQ4NUlNZlJxcTh1NzM4dHczYmg5ZW1HUGV0MUFLeUkzS3BSTXc?oc=5"
+     "title": "Canva releases Cora, one AI agent to rule them all on the design platform",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOSHF0WUFfTlQ1OGdDR25oZHBtSGRkOHpQbE1XTHVHOF8xb3pDQ1dfN0FXajYySW1zN0t6eEZib1VDd2phNFRUZ0lPbF9KZUlEOU5GY2I4YXliU2xOZUxPWERqR3YtVGJkSE1XZ2RGczQ4THBUVklMTkFFcHpxdFMwdVJkclpVcGpUQjJ5bjlkNUNNSHNxQlozMlZSOTQ5Y2c5elNfMVhocC03RXZhalVSSWpLdklZb290VWhFTFM4Q2RBTmp2RVI1b1hESTdLcWhtMDliVERlNU55ZDFTbmJwd0NFcw?oc=5"
     },
     {
      "source": "Canva",
@@ -857,18 +863,13 @@
     },
     {
      "source": "Canva",
-     "title": "Canva Launches Cora AI Agent to Automate Design Work",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaEJUcFlzRWYyRC1zS1BTa2FuZDdUNjBRc0tkT2lnSnZZT0VyVHpzZUhpdnBwQmIzejdKTzE1YVdERzZTNnBiRlhyRWw1amtBMGtBRFlsaTFFdnZnUDRTSlpfSzRyeDlBVWVHVXRRWTlVUDNObEp4c3E1THg2MzZCdURDSnc5V3pUNmRTSHN3?oc=5"
+     "title": "Canva launches end-to-end Cora AI as a successor to Canva AI 2.0, and it's 95% cheaper to run",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxON0RWVGpJSFk0bnZKeUJOdHVJZGREREVMcXFVQ2R1d1NQQUZ2alkwTGFCY0hrQTlwbGRKN2t4NnE5SzF6bWFkNHh0b2ROTzBrSXVZRWkzVWVJVlhpRmRyRHQ3SmlCZjdIaTZSckZ6dWFRYlUyenZySENJMFpxNHI0MXBkMVV4ZjY0c1lROUoyQ1ZCLXUwSzY3SDE5MnFPNGVibUxpNXo5X3otT29RZzNydUVxTXQ5bkpWaVZwUXlSWGZ1RUdSNUs4?oc=5"
     },
     {
      "source": "Canva",
      "title": "Canva launches Cora, an AI agent that can design almost anything",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQTh2Unc0T0JwNlZtejZySllUWXVneVY4QTJOZVlkY0U0bmludVZxZ2J6S24xQk9SS0ZCVHNtS0tzZVdTZDNKZGt6MVFmZTl0Y0UyU1RRZHJxdjFBLUJRWW9pOTU2LUwyaHY0anFpWVliNnlaUlN2b2JRR3FPOXUwd1FFb0NJUXR6VEJ1cGJ6ajI5cXB5VzFKaVRqaw?oc=5"
-    },
-    {
-     "source": "Canva",
-     "title": "Canva launches end-to-end Cora AI as a successor to Canva AI 2.0, and it's 95% cheaper to run",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxON0RWVGpJSFk0bnZKeUJOdHVJZGREREVMcXFVQ2R1d1NQQUZ2alkwTGFCY0hrQTlwbGRKN2t4NnE5SzF6bWFkNHh0b2ROTzBrSXVZRWkzVWVJVlhpRmRyRHQ3SmlCZjdIaTZSckZ6dWFRYlUyenZySENJMFpxNHI0MXBkMVV4ZjY0c1lROUoyQ1ZCLXUwSzY3SDE5MnFPNGVibUxpNXo5X3otT29RZzNydUVxTXQ5bkpWaVZwUXlSWGZ1RUdSNUs4?oc=5"
     }
    ]
   },
