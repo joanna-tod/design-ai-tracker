@@ -1,4 +1,4 @@
-const CACHE = 'design-ai-tracker-v6';
+const CACHE = 'design-ai-tracker-v7';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'icon.svg'];
 
 self.addEventListener('install', e => {
