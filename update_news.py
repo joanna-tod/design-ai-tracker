@@ -32,6 +32,8 @@ NS = {'a': 'http://www.w3.org/2005/Atom', 'c': 'http://purl.org/rss/1.0/modules/
 def clean(t, n=None):
     t = html.unescape(re.sub(r'<[^>]+>', ' ', t or ''))
     t = re.sub(r'\s+', ' ', t).strip()
+    t = re.sub(r'\|?\s*Image:\s*\w+(?: \w+)?\s*/\s*\w+(?: \w+)?(?=\s+[A-Z])', '', t)
+    t = re.sub(r'\s*(?:…|\.\.\.)?\s*Read the full story.*$', '', t).strip()
     return t[:n].rsplit(' ', 1)[0] + '…' if n and len(t) > n else t
 
 
@@ -51,17 +53,51 @@ def entries(xml):
     for e in root.iter('item'):
         link = e.findtext('link') or ''
         yield (e.findtext('title'), link, e.findtext('pubDate') or e.findtext('{http://purl.org/dc/elements/1.1/}date'),
-               e.findtext('description') or e.findtext('c:encoded', namespaces=NS))
+               e.findtext('c:encoded', namespaces=NS) or e.findtext('description'))
     for e in root.findall('a:entry', NS):
         l = e.find('a:link[@rel="alternate"]', NS)
         l = l if l is not None else e.find('a:link', NS)
         yield (e.findtext('a:title', namespaces=NS), l.get('href') if l is not None else '',
                e.findtext('a:published', namespaces=NS) or e.findtext('a:updated', namespaces=NS),
-               e.findtext('a:summary', namespaces=NS) or e.findtext('a:content', namespaces=NS))
+               e.findtext('a:content', namespaces=NS) or e.findtext('a:summary', namespaces=NS))
+
+
+JUNK = re.compile(r'appeared first on|read more|subscribe|newsletter|sign up|cookie', re.I)
+NUM = re.compile(r'(\b(?:v|version )?\d+(?:\.\d+)+\b|\b\d+(?:%| percent|x)\b|\b(?:19|20)\d\d\b)', re.I)
+
+ADVICE = [
+    ('Figma', 'Figma is where most of your files live, so changes here can alter your daily workflow.', 'Try it on a **copy of a real file** before using it on shared work.'),
+    ('Adobe|Firefly|Photoshop', 'Adobe tools often sit in production workflows, so check what is stable and what is beta.', 'Test the new feature on **one asset** and compare it with your usual process.'),
+    ('Claude|ChatGPT|Gemini|Copilot', 'AI assistants are quickly becoming part of design research and prototyping.', 'Run **one real task** (a flow, a copy edit, a prototype) and note what you had to fix.'),
+    ('agent', 'Agents act on your files for you, so agree what they may change and who reviews it.', 'Give an agent **one small, reversible task** and review every change.'),
+    ('prototype|Framer|Webflow', 'Faster prototyping changes how early you can test ideas with users.', 'Rebuild **one existing screen** with it and time how long it takes.'),
+    ('design system', 'AI output only stays consistent if it follows your design system.', 'Check whether the tool can use **your tokens and components**.'),
+    ('accessibility', 'Accessibility problems multiply when AI output is shipped without review.', 'Run the result through a **contrast and keyboard check**.'),
+    ('prompt', 'Better prompts are cheap to learn and improve results straight away.', 'Save a **prompt that works** and reuse it on a second task.'),
+]
+
+
+def advice(blob):
+    for pat, why, tryit in ADVICE:
+        if re.search(pat, blob, re.I):
+            return why, tryit
+    return ('It shows how AI is changing design work.', 'Read the source and pick **one idea** to test in your next project.')
+
+
+def bold(text, terms):
+    for t in sorted(terms, key=len, reverse=True):
+        text = re.sub(r'(?<![\w*])(' + re.escape(t) + r')(?![\w*])', r'**\1**', text, count=1, flags=re.I)
+    return NUM.sub(lambda m: m.group(0) if '*' in text[max(0, m.start() - 2):m.start()] else '**' + m.group(0) + '**', text, count=1)
 
 
 def sentences(t):
-    return [s.strip() for s in re.split(r'(?<=[.!?])\s+', t) if len(s.strip()) > 25]
+    return [s.strip() for s in re.split(r'(?<=[.!?])\s+', t) if 25 < len(s.strip()) < 400 and not JUNK.search(s)]
+
+
+def rank(sents, terms):
+    scored = [(sum(bool(re.search(re.escape(k), s, re.I)) for k in terms) + 2 * bool(NUM.search(s)), -i, s) for i, s in enumerate(sents)]
+    top = sorted(scored, reverse=True)
+    return [s for _, _, s in top]
 
 
 def main():
@@ -81,16 +117,21 @@ def main():
                 if not (AI.search(blob) and matched):
                     continue
                 seen.add(link)
-                pts = sentences(text)[:2] or [title]
-                high = bool(HIGH.search(title))
+                sents = sentences(text)
+                score = sum(len(KW_RE[k].findall(blob)) > 2 or bool(KW_RE[k].search(title)) for k in matched) + 2 * bool(HIGH.search(title)) + len(matched)
+                high = score >= 5
+                ranked = rank(sents, matched)
+                pts = ranked[:4 if high else 2] or [title]
+                longer = [s for s in sents if s not in pts][:6] if high else []
+                why, tryit = advice(blob)
                 items.append({
                     'date': f'{d.day} {d.strftime("%b")}', 'ts': d.timestamp(), 'source': source,
                     'title': title, 'summary': clean(text, 140) or title, 'url': link,
                     'keywords': matched[:5], 'priority': 'high' if high else 'medium',
-                    'points': [clean(p, 160) for p in pts],
-                    'why': 'Worth a look: it touches the AI tools or workflows designers use.' if high
-                           else 'Good background on how AI is changing design work.',
-                    'tryIt': 'Read the source and note one thing to test in your next project.',
+                    'points': [bold(clean(p, 220 if high else 160), matched) for p in pts],
+                    'why': ('**Important:** ' if high else '') + bold(why, matched),
+                    'tryIt': tryit,
+                    'long': [bold(' '.join(longer[i:i + 3]), matched) for i in range(0, len(longer), 3)],
                 })
         except Exception as ex:
             print(f'skip {source}: {ex}', file=sys.stderr)

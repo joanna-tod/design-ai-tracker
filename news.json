@@ -27,18 +27,24 @@
    "date": "29 Dec",
    "source": "The Verge",
    "title": "Claude’s office suite is a logical step toward workplace slopification",
-   "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not…",
+   "summary": "Prompt your way through your next PowerPoint. Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude…",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
    "keywords": [
-    "Claude"
+    "Claude",
+    "prompt"
    ],
    "priority": "high",
    "points": [
-    "Claude's version of Google Docs makes perfect sense.",
-    "If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the…"
+    "**Prompt** your way through your next PowerPoint.",
+    "**Claude**'s version of Google Docs makes perfect sense.",
+    "If you spend a lot of time with **Claude** at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot?",
+    "But something slippery nagged at me as I tried using **Claude**'s office suite over the past week: Putting office tools right inside the chatbot charts a direct course to the inevitable slopification of the workplace."
    ],
-   "why": "Worth a look: it touches the AI tools or workflows designers use.",
-   "tryIt": "Read the source and note one thing to test in your next project."
+   "why": "**Important:** AI assistants are quickly becoming part of design research and prototyping.",
+   "tryIt": "Run **one real task** (a flow, a copy edit, a prototype) and note what you had to fix.",
+   "long": [
+    "The AI office looks innocent enough. On **Claude**'s library tab, you'll find a familiar set of tools: docs, sheets, and slides included. But Microsoft Office (Claude's Version) is a little more malleable than the enter"
+   ]
   },
   {
    "date": "29 Dec",
@@ -49,12 +55,14 @@
    "keywords": [
     "Claude"
    ],
-   "priority": "high",
+   "priority": "medium",
    "points": [
-    "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following…"
+    "In an updated **Claude** Support article , Anthropic said the module was a \"fraud prevention test\" that ran b",
+    "Information gathered by the feature included details about hardware specifications, security software, and even user activity."
    ],
-   "why": "Worth a look: it touches the AI tools or workflows designers use.",
-   "tryIt": "Read the source and note one thing to test in your next project."
+   "why": "AI assistants are quickly becoming part of design research and prototyping.",
+   "tryIt": "Run **one real task** (a flow, a copy edit, a prototype) and note what you had to fix.",
+   "long": []
   },
   {
    "date": "29 Dec",
@@ -69,13 +77,19 @@
     "Gemini",
     "agent"
    ],
-   "priority": "medium",
+   "priority": "high",
    "points": [
-    "What happens when ubiquitous intelligence expands what we can experience, what we can create, and what we can imagine?",
-    "A Few Beats Ahead · kobewan × OpenAI, AI-generated, 2026 At the end of the first Decoding the Future , I mentioned that I’d been experimenting with ChatGPT as…"
+    "A Few Beats Ahead · kobewan × OpenAI, AI-generated, **2026** At the end of the first Decoding the Future , I mentioned that I’d been experimenting with **ChatGPT** as a research assistant.",
+    "In May **2023**, **ChatGPT** was less than six months old.",
+    "In **2027**, I expect to see personal agents competing for the job of being yours.",
+    "By late November, the number of experiments logged per active experimenter had reached nearly three times its **2025** baseline."
    ],
-   "why": "Good background on how AI is changing design work.",
-   "tryIt": "Read the source and note one thing to test in your next project."
+   "why": "**Important:** AI assistants are quickly becoming part of design research and prototyping.",
+   "tryIt": "Run **one real task** (a flow, a copy edit, a prototype) and note what you had to fix.",
+   "long": [
+    "What happens when ubiquitous intelligence expands what we can experience, what we can create, and what we can imagine? Three and a half years later, **ChatGPT** helped me research, write, and edit this one. I developed the argument, chose the examples, and directed the illustrations, which ChatGPT generated.",
+    "I thought that warranted a mention at the beginning. On December 21, Anthropic published the results of an experiment in slowing down the development of artificial intelligence ⁠. For fourteen days, researchers could use a new frontier model for safety research, but its use in developing more capable models was restricted."
+   ]
   },
   {
    "date": "29 Dec",
@@ -90,13 +104,55 @@
     "agent",
     "prompt"
    ],
+   "priority": "high",
+   "points": [
+    "Every test passed, and that wasn’t enough Demystifying evals for AI agents , Anthropic (**2026**).",
+    "The **agent** is powerful, but I don’t let it be Improving instruction hierarchy in frontier LLMs , OpenAI (**2026**).",
+    "Mitigating **prompt** injection attacks with a layered defense strategy , Google (**2025**).",
+    "Private Marketplace Buyer **Agent** , live on Vercel (**2026**)."
+   ],
+   "why": "**Important:** **Figma** is where most of your files live, so changes here can alter your daily workflow.",
+   "tryIt": "Try it on a **copy of a real file** before using it on shared work.",
+   "long": [
+    "Two live AI demos, evals, and new respect for every teacher who ever planned a lesson for me When my last article went up in late October, I was three weeks into an AI learning plan that I planned to finish by Nov 22 so I could get my job applications out the door. It’s now the end of December. Ask any teacher or manager what happens to focus around the holidays, and you’ll understand why I’m not terribly upset about it.",
+    "If you’re new here: this summer I kept seeing the same AI skills in job posts and in the feeds of designers I follow. I wanted to transform myself into a senior product designer who wants to stop dreading AI and embrace it. So I compiled these resources, put them into **Claude**, and asked it to build me a personalized learning plan."
+   ]
+  },
+  {
+   "date": "29 Dec",
+   "source": "Smashing",
+   "title": "Manual Vs. Automated Accessibility Testing: Where Each One Failed Me",
+   "summary": "This article is a sponsored by TestMu AI Accessibility testing is the process of checking a digital platform, such as a mobile application,…",
+   "url": "https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/",
+   "keywords": [
+    "accessibility"
+   ],
    "priority": "medium",
    "points": [
-    "Two live AI demos, evals, and new respect for every teacher who ever planned a lesson for me When my last article went up in late October, I was three weeks…",
-    "It’s now the end of December."
+    "This article is a sponsored by TestMu AI **Accessibility** testing is the process of checking a digital platform, such as a mobile application, website, or other…",
+    "This article explores what each method can do, where each one falls short, and why using both together provides a more complete **accessibility** testing ."
    ],
-   "why": "Good background on how AI is changing design work.",
-   "tryIt": "Read the source and note one thing to test in your next project."
+   "why": "**Accessibility** problems multiply when AI output is shipped without review.",
+   "tryIt": "Run the result through a **contrast and keyboard check**.",
+   "long": []
+  },
+  {
+   "date": "28 Dec",
+   "source": "The Verge",
+   "title": "The year AI broke our faith in the written world",
+   "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers , in small literary journals you've never heard…",
+   "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+   "keywords": [
+    "generative"
+   ],
+   "priority": "medium",
+   "points": [
+    "At the center of it all is Pangram, an AI-detection startup founded in **2023**, whose mission is to \"rebuild trust amid the increase in **generative** AI content.\" A…",
+    "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers , in small literary journals you've never heard of, and magazines…"
+   ],
+   "why": "It shows how AI is changing design work.",
+   "tryIt": "Read the source and pick **one idea** to test in your next project.",
+   "long": []
   },
   {
    "date": "27 Dec",
@@ -111,8 +167,9 @@
    "points": [
     "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety."
    ],
-   "why": "Good background on how AI is changing design work.",
-   "tryIt": "Read the source and note one thing to test in your next project."
+   "why": "AI assistants are quickly becoming part of design research and prototyping.",
+   "tryIt": "Run **one real task** (a flow, a copy edit, a prototype) and note what you had to fix.",
+   "long": []
   },
   {
    "date": "27 Dec",
@@ -127,11 +184,12 @@
    ],
    "priority": "medium",
    "points": [
-    "Why even factually accurate AI-generated summaries can mislead product teams, and how to safeguard the reasoning behind their decisions.",
-    "A coherent synthesis can conceal the complexity of the evidence from which it was constructed."
+    "In a **2025** interview study with 21 **UX** researchers, product managers, and designers at a large global company, Heloisa Candello and colleagues identified…",
+    "PYX-Voice , a benchmark released in July **2026** by PYX Labs, a research lab sponsored by Perceptyx, evaluated seven frontier models across 84 employee feedback…"
    ],
-   "why": "Good background on how AI is changing design work.",
-   "tryIt": "Read the source and note one thing to test in your next project."
+   "why": "**Accessibility** problems multiply when AI output is shipped without review.",
+   "tryIt": "Run the result through a **contrast and keyboard check**.",
+   "long": []
   },
   {
    "date": "26 Dec",
@@ -146,8 +204,9 @@
    "points": [
     "After a year of cramming AI into everything, it gave us a feature people actually wanted."
    ],
-   "why": "Good background on how AI is changing design work.",
-   "tryIt": "Read the source and note one thing to test in your next project."
+   "why": "**Adobe** tools often sit in production workflows, so check what is stable and what is beta.",
+   "tryIt": "Test the new feature on **one asset** and compare it with your usual process.",
+   "long": []
   },
   {
    "date": "25 Dec",
@@ -162,11 +221,12 @@
    ],
    "priority": "medium",
    "points": [
-    "and why I had to learn to trust my stupid meat brain 2026 — harness engineering, spec driven development, persistence, agentic misalignment, connectors,…",
-    "And all of it landing as I was also going through some big changes, hanging up my individual contributor status as a product manager and becoming a…"
+    "and why I had to learn to trust my stupid meat brain **2026** — harness engineering, spec driven development, persistence, agentic misalignment, connectors,…",
+    "If you liked this A product manager’s 48 reflections on **2025** The Accountability Gap The Relevance Trap A product manager’s 24 reflections on 2026 was…"
    ],
-   "why": "Good background on how AI is changing design work.",
-   "tryIt": "Read the source and note one thing to test in your next project."
+   "why": "AI assistants are quickly becoming part of design research and prototyping.",
+   "tryIt": "Run **one real task** (a flow, a copy edit, a prototype) and note what you had to fix.",
+   "long": []
   },
   {
    "date": "25 Dec",
@@ -181,47 +241,38 @@
     "generative",
     "prototype"
    ],
-   "priority": "medium",
-   "points": [
-    "The tool gets you the competent version.",
-    "The hour that makes it good is the part nobody can download."
-   ],
-   "why": "Good background on how AI is changing design work.",
-   "tryIt": "Read the source and note one thing to test in your next project."
-  },
-  {
-   "date": "24 Dec",
-   "source": "TechCrunch",
-   "title": "Popular to-do app Things now works with ChatGPT and Claude",
-   "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-   "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-   "keywords": [
-    "Claude",
-    "ChatGPT"
-   ],
    "priority": "high",
    "points": [
-    "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things."
+    "He’s got the same models, can **prompt** them all day for free, get an outcome that sort of resembles what he’s looking to make, and he can have the same fights with **Claude** I can.",
+    "Takuma Kakehi traces the Bootstrap era, when by **2013** half the web had the same gray background, the same blue button, the same twelve-column grid, and “it looks like Bootstrap” became an insult.",
+    "Build it on what you can do with your own talent and how tools complement you, whether that’s **Figma** or **Claude**.",
+    "Your clients are building their own prototypes now."
    ],
-   "why": "Worth a look: it touches the AI tools or workflows designers use.",
-   "tryIt": "Read the source and note one thing to test in your next project."
+   "why": "**Important:** **Figma** is where most of your files live, so changes here can alter your daily workflow.",
+   "tryIt": "Try it on a **copy of a real file** before using it on shared work.",
+   "long": [
+    "The tool gets you the competent version. The hour that makes it good is the part nobody can download. Make them good, or get out of the way.",
+    "An inevitable question from a client finally came up recently. My client asked me why he would pay me when he has the same AI I do? After a little back and forth, he came to his own conclusion."
+   ]
   },
   {
-   "date": "24 Dec",
-   "source": "UX Collective",
-   "title": "Good enough for whom?",
-   "summary": "We usually measure enough against our own constraints. The people using the work measure it against what they had before. The old window…",
-   "url": "https://uxdesign.cc/good-enough-for-whom-bdfeab70dd3a?source=rss----138adf9c44c---4",
+   "date": "25 Dec",
+   "source": "NN/g",
+   "title": "Top 10 UX Videos of 2026",
+   "summary": "Summary: The videos published in 2026 that were most popular at launch These are the videos published in 2026 that were most popular with…",
+   "url": "https://www.nngroup.com/articles/top-videos-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
    "keywords": [
-    "UX"
+    "UX",
+    "UI"
    ],
    "priority": "medium",
    "points": [
-    "We usually measure enough against our own constraints.",
-    "The people using the work measure it against what they had before."
+    "Summary: The videos published in **2026** that were most popular at launch These are the videos published in 2026 that were most popular with our audience at…",
+    "Outcome-oriented design shifts how we approach **UX** in the AI era."
    ],
-   "why": "Good background on how AI is changing design work.",
-   "tryIt": "Read the source and note one thing to test in your next project."
+   "why": "It shows how AI is changing design work.",
+   "tryIt": "Read the source and pick **one idea** to test in your next project.",
+   "long": []
   }
  ]
 }
