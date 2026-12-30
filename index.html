@@ -8,7 +8,7 @@
 <link rel="icon" href="icon.svg">
 <link rel="apple-touch-icon" href="icon.svg">
 <meta name="theme-color" content="#3b2fd9">
-<meta name="claude:search" content="A tracker for AI design tool news with step-by-step learning paths. Read dated updates with sources, filter them, and tick off practice steps to follow your progress. Also a design AI news feed or learning roadmap.">
+<meta name="claude:search" content="A tracker for AI design tool news with videos, courses and learning resources. Read dated updates with sources, filter them, and browse new videos and courses. Also a design AI news feed or learning roadmap.">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&display=swap" rel="stylesheet">
 <style>
 :root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#eef0ff;--card:#fff;--ink:#17153b;--mute:#5a587a;--pop:#3b2fd9;--on:#fff;--hi:#ffd84d;color-scheme:light}
@@ -26,10 +26,8 @@ button[aria-pressed=true]{background:var(--pop);color:var(--on)}
 article,section.path{background:var(--card);border-radius:14px;padding:16px;margin-bottom:12px}
 a{color:var(--pop)}
 small{color:var(--mute)}
-progress{width:100%;height:10px;accent-color:var(--pop)}
 label{display:flex;gap:12px;padding:10px 0;cursor:pointer}
 input{width:22px;height:22px;flex:none;accent-color:var(--pop)}
-input:checked+span{text-decoration:line-through;color:var(--mute)}
 input.q,textarea{width:100%;height:auto;font:inherit;padding:10px;border-radius:10px;border:2px solid var(--pop);background:var(--card);color:var(--ink);margin:8px 0}
 .a{white-space:pre-wrap}
 button{min-height:44px;font-weight:500}
@@ -66,7 +64,7 @@ article>a,.path p a{display:inline-flex;align-items:center;min-height:44px}
 #fbox .filters button[aria-pressed=true]{background:var(--bg);font-weight:800}
 #fbox .filters button[aria-pressed=true]::after{content:'✓';color:var(--pop)}
 .kws{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0}.kw{min-height:0;padding:2px 12px;font-size:.8rem;border-width:1px}article.read{opacity:.6}.sv{float:right;min-height:32px;padding:2px 12px;font-size:.85rem}
-.vids{display:grid;gap:12px;margin:12px 0}.vid{display:flex;gap:12px;text-decoration:none;color:var(--ink);background:var(--bg);border-radius:12px;padding:8px;align-items:flex-start}.vid img{width:112px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none}.vid span{display:flex;flex-direction:column;gap:2px;min-width:0}.vid small{display:block}.crs{margin:12px 0;color:var(--ink)}.crs small{display:block;margin-top:2px}#vmore,#cmore{width:100%}
+.lchips{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}#lq{border-radius:99px;padding:8px 16px}.vids{display:grid;gap:12px;margin:12px 0}.vid{display:flex;gap:12px;text-decoration:none;color:var(--ink);background:var(--bg);border-radius:12px;padding:8px;align-items:flex-start}.vid img{width:112px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none}.vid span{display:flex;flex-direction:column;gap:2px;min-width:0}.vid small{display:block}.crs{margin:12px 0;color:var(--ink)}.crs small{display:block;margin-top:2px}#vmore,#cmore{width:100%}
 #pager{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0}#q{border-radius:99px;padding:8px 16px}
 </style>
 </head>
@@ -96,14 +94,7 @@ const news=[
 ['Dec','Adobe','Firefly adds experimental tools','Adobe Labs (beta) lets you try early features.','https://helpx.adobe.com/firefly/web/whats-new/new-features/whats-new.html'],
 ['18 Nov','Figma','Figma image tools give more options','Get several results from one prompt and compare them.','https://humbldesign.io/blog-posts/figma-ai-design'],
 ['10 Nov','Adobe','Adobe MAX brings AI assistants','New agents and tools across Firefly and Creative Cloud apps.','https://www.wasimshaikh.com/blog/adobe-max-2026-firefly-ai-assistant-partner-models-local-mcp']];
-const paths=[
-['Image generation','Midjourney or Nano Banana',['Write one prompt with subject, style, light and framing','Make 4 variations, changing only one thing each time','Edit part of an image without regenerating all of it','Build a 6-image moodboard in one consistent style']],
-['UI and prototypes','Figma agent or Claude Design',['Describe one app screen: user, goal and content','Ask for 3 layout options and note why one wins','Fix spacing, type and contrast yourself','Make it clickable and test it with one person']],
-['Brand graphics','Canva or Adobe Firefly',['Write a short brand brief: colors, type and tone','Generate a social post and edit every text layer','Resize it into 3 formats','Check usage rights before publishing anything']],
-['Figma basics','Figma',['Design one screen using frames and auto layout','Turn a button into a reusable component','Ask the Figma agent for another design direction','Make a clickable prototype in Figma Make or on the canvas']],
-['Adobe basics','Photoshop and Firefly',['Remove an object with Generative Fill','Change the lighting with Relight','Generate a background in Firefly','Compare your result with the original and fix the edges']]];
 const $=id=>document.getElementById(id);
-let done={};try{done=JSON.parse(localStorage.getItem('done'))||{}}catch(e){}
 const load=k=>{try{return new Set(JSON.parse(localStorage.getItem(k))||[])}catch(e){return new Set}};
 const store=(k,v)=>{try{localStorage.setItem(k,JSON.stringify([...v]))}catch(e){}};
 const newSeen=new Set,saved=load('saved'),read=load('read'),known=load('known'),isNew=new Set,alsoOf={};
@@ -158,16 +149,24 @@ if(t.classList.contains('kw')){filter=t.textContent;page=0;drawNews()}
 else if(t.classList.contains('sv')){const u=t.dataset.u;saved.has(u)?saved.delete(u):saved.add(u);store('saved',saved);drawNews()}
 else if(t.classList.contains('src')){const u=t.closest('article').querySelector('.sv').dataset.u;if(!read.has(u)){read.add(u);store('read',read);setTimeout(drawNews,300)}}};
 $('filters').onclick=e=>{if(e.target.tagName==='BUTTON'){filter=e.target.textContent;page=0;$('fbox').open=false;drawNews()}};
-$('learn').innerHTML='<div id="lnew"></div>'+paths.map((p,i)=>`<section class="path"><h2>${p[0]}</h2><p>Practice in ${p[1]}</p><progress id="p${i}" max="${p[2].length}" aria-label="${p[0]} progress"></progress>${p[2].map((s,j)=>`<label><input type="checkbox" data-k="${i}-${j}" ${done[i+'-'+j]?'checked':''}><span>${s}</span></label>`).join('')}</section>`).join('');
+const START={'Free courses':[['Google UX Design Certificate','grow.google/certificates/ux-design','Beginner path with portfolio projects'],['Figma Learn','help.figma.com','Official guides and tutorials'],['Interaction Design Foundation','interaction-design.org','Courses and open articles on UX'],['web.dev Learn','web.dev/learn','Free CSS, forms, accessibility and design courses'],['freeCodeCamp','freecodecamp.org','Free front-end and accessibility lessons for designers who code']],
+'Read and practice':[['Laws of UX','lawsofux.com','Psychology principles behind good interfaces'],['Refactoring UI','refactoringui.com','Practical visual design tips'],['Daily UI','dailyui.co','Daily design prompts for practice'],['Nielsen Norman Group','nngroup.com/articles','Research-backed UX articles'],['ADPList','adplist.org','Free mentorship from working designers']],
+'AI for designers':[['Adobe Firefly','firefly.adobe.com','Try image generation and editing'],['Claude','claude.ai','Ask for layout options and copy'],['Prompting Guide','promptingguide.ai','How to write better prompts'],['Figma AI','figma.com/ai','What AI can do inside Figma'],['Midjourney','midjourney.com','Explore image styles']]};
+let lf='all',lq='';
+$('learn').innerHTML='<div id="lbar"></div><div id="lnew"></div>';
 const u=x=>/^https:\/\//.test(x)?esc(x):'#';
 let lj=null,vShow=6,cShow=6;
-function drawLearn(){if(!lj)return;const v=lj.videos||[],c=lj.courses||[];
-$('lnew').innerHTML=(v.length?`<section class="path"><h2>New videos</h2><p>From UX/UI and design-tool channels, latest first.</p><div class="vids">${v.slice(0,vShow).map(x=>`<a class="vid" href="${u(x.url)}" target="_blank" rel="noopener">${x.thumb?`<img src="${u(x.thumb)}" alt="" loading="lazy">`:''}<span><b>${esc(x.title)}</b><small>${esc(x.channel)} · ${esc(x.date)}</small>${x.summary?`<small>${esc(x.summary)}</small>`:''}</span></a>`).join('')}</div>${vShow<v.length?'<button id="vmore" type="button">Show more videos</button>':''}</section>`:'')+
-(c.length?`<section class="path"><h2>New courses and guides</h2><p>Learning resources published recently.</p>${c.slice(0,cShow).map(x=>`<p class="crs"><span class="tag ${x.kind==='Course'?'hot':''}">${esc(x.kind)}</span> <small>${esc(x.date)}, ${esc(x.source)}</small><br><a href="${u(x.url)}" target="_blank" rel="noopener"><b>${esc(x.title)}</b></a>${x.summary?`<small>${esc(x.summary)}</small>`:''}</p>`).join('')}${cShow<c.length?'<button id="cmore" type="button">Show more</button>':''}</section>`:'')}
+function drawLearn(){const v=lj?lj.videos||[]:[],c=lj?lj.courses||[]:[],m=x=>!lq||(x.title+' '+(x.summary||'')+' '+(x.channel||x.source||'')).toLowerCase().includes(lq);
+const fv=v.filter(m),fc=c.filter(m),all=lf==='all';
+$('lbar').innerHTML=`<input id="lq" class="q" type="search" placeholder="Search videos and courses" aria-label="Search learning" value="${esc(lq)}"><p class="lchips">${[['all','All'],['start','Start here'],['videos','Videos ('+fv.length+')'],['courses','Courses and guides ('+fc.length+')']].map(([k,t])=>`<button data-l="${k}" aria-pressed="${lf===k}">${t}</button>`).join('')}</p>`;
+const start=(all||lf==='start')&&!lq?Object.entries(START).map(([g,l])=>`<section class="path"><h2>${g}</h2>${l.map(x=>`<p class="crs"><a href="https://${x[1]}" target="_blank" rel="noopener"><b>${x[0]}</b></a><small>${x[2]}</small></p>`).join('')}</section>`).join(''):'';
+const vid=(all||lf==='videos')&&fv.length?`<section class="path"><h2>New videos</h2><p>From UX/UI and design-tool channels, latest first.</p><div class="vids">${fv.slice(0,vShow).map(x=>`<a class="vid" href="${u(x.url)}" target="_blank" rel="noopener">${x.thumb?`<img src="${u(x.thumb)}" alt="" loading="lazy">`:''}<span><b>${esc(x.title)}</b><small>${esc(x.channel)} · ${esc(x.date)}</small>${x.summary?`<small>${esc(x.summary)}</small>`:''}</span></a>`).join('')}</div>${vShow<fv.length?'<button id="vmore" type="button">Show more videos</button>':''}</section>`:'';
+const crs=(all||lf==='courses')&&fc.length?`<section class="path"><h2>New courses and guides</h2><p>Learning resources published recently.</p>${fc.slice(0,cShow).map(x=>`<p class="crs"><span class="tag ${x.kind==='Course'?'hot':''}">${esc(x.kind)}</span> <small>${esc(x.date)}, ${esc(x.source)}</small><br><a href="${u(x.url)}" target="_blank" rel="noopener"><b>${esc(x.title)}</b></a>${x.summary?`<small>${esc(x.summary)}</small>`:''}</p>`).join('')}${cShow<fc.length?'<button id="cmore" type="button">Show more</button>':''}</section>`:'';
+$('lnew').innerHTML=(lf==='start'?start:vid+crs+start)||'<p>Nothing found.</p>'}
+$('learn').addEventListener('input',e=>{if(e.target.id==='lq'){lq=e.target.value.trim().toLowerCase();vShow=cShow=6;const p=e.target.selectionStart;drawLearn();const i=$('lq');i.focus();i.setSelectionRange(p,p)}});
+$('learn').addEventListener('click',e=>{const l=e.target.dataset.l;if(l){lf=l;drawLearn()}});
 $('learn').addEventListener('click',e=>{if(e.target.id==='vmore'){vShow+=6;drawLearn()}if(e.target.id==='cmore'){cShow+=6;drawLearn()}});
 fetch('learn.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(j=>{lj=j;drawLearn()}).catch(()=>{});
-function progress(){paths.forEach((p,i)=>$('p'+i).value=p[2].filter((_,j)=>done[i+'-'+j]).length)}
-$('learn').onchange=e=>{done[e.target.dataset.k]=e.target.checked;try{localStorage.setItem('done',JSON.stringify(done))}catch(x){}progress()};
 const sites={
 'Design news':[['It’s Nice That','itsnicethat.com'],['Creative Bloq','creativebloq.com'],['Creative Boom','creativeboom.com'],['Dezeen','dezeen.com'],['Designboom','designboom.com'],['Core77','core77.com'],['PRINT','printmag.com'],['Communication Arts','commarts.com'],['Brand New','underconsideration.com/brandnew'],['WE AND THE COLOR','weandthecolor.com'],['Fast Company Design','fastcompany.com/co-design']],
 'UX and web':[['Smashing Magazine','smashingmagazine.com'],['UX Collective','uxdesign.cc'],['Nielsen Norman Group','nngroup.com'],['UX Magazine','uxmag.com'],['Codrops','tympanus.net/codrops'],['Awwwards','awwwards.com'],['Muzli','muz.li']],
@@ -256,7 +255,7 @@ $('up').onclick=async()=>{const b=$('up');b.disabled=true;$('st').textContent='S
 try{const list=await ai.json(`Today is ${new Date().toDateString()}. Search the web for the most important news from the last few days for a UX/UI designer (AI design tools, Figma, Adobe). Use your own words. Reply with only a JSON array of up to 5 items: {"title","date":"like 29 Dec","summary","points":[2 strings],"priority":"high if it teaches a skill a UX/UI designer should learn such as design systems in Figma, medium if only good to know, low for business, money, stock or executive news","why","tryIt","url":"https source you found"}. Skip these: ${news.map(n=>n[2]).join('; ')}`,{webSearch:true,cache:false});const before=news.length;add(list);try{localStorage.setItem('day',new Date().toDateString())}catch(e){}saved=list.concat(saved).slice(0,30);try{localStorage.setItem('fresh',JSON.stringify(saved))}catch(e){}filter='All';drawNews();$('st').textContent=news.length>before?'Added '+(news.length-before)+' new stories.':'Nothing new found.'}catch(x){$('st').textContent='Could not get news. Please try again later.'}b.disabled=false};
 document.addEventListener('click',e=>{if(e.target.isConnected&&(e.target===$('fbox')||!$('fbox').contains(e.target)))$('fbox').open=false});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')$('fbox').open=false});
-drawNews();progress();
+drawNews();drawLearn();
 async function loadNews(){try{const r=await fetch('news.json',{cache:'no-cache'});if(!r.ok)return;const j=await r.json();const first=!known.size;j.items.forEach(x=>{if(!first&&!known.has(x.url)&&!newSeen.has(x.url))isNew.add(x.url);newSeen.add(x.url)});j.items.forEach(x=>known.add(x.url));store('known',known);add(j.items);kwList=(j.keywords||[]).map(esc);$('upd').textContent='News updated '+j.updated+'.';drawNews()}catch(e){}}
 $('refresh').onclick=async()=>{const b=$('refresh');b.disabled=true;$('st').textContent='Updating news. This can take a minute.';
 let fresh=false;try{fresh=(await fetch('update',{method:'POST'})).ok}catch(e){}
