@@ -20,8 +20,8 @@ FEEDS = {
     'Core77': 'https://www.core77.com/blog/rss.xml',
     'Webflow': 'https://webflow.com/blog/rss.xml',
 }
-DAYS = 7
-MAX_ITEMS = 12
+DAYS = 90
+MAX_ITEMS = 80
 AI = re.compile(r'\b(AI|artificial intelligence|generative|agent|LLM|GPT|Claude|Gemini|Firefly|Midjourney|copilot|prompt)\b', re.I)
 HIGH = re.compile(r'\b(Figma|agent|Claude|prototyp\w*|design system|launch\w*|release\w*)\b', re.I)
 KEYWORDS = json.loads(Path(__file__).with_name('keywords.json').read_text())['keywords']
