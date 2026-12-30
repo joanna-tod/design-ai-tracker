@@ -72,11 +72,12 @@ section.path{box-shadow:0 1px 0 #0001,0 6px 18px #0000000d}section.path.free{bor
 .vid{transition:transform .15s}.vid:active{transform:scale(.98)}
 @media(hover:hover){.vid:hover{transform:translateY(-2px)}article:hover{box-shadow:0 6px 18px #0000001f}}
 .vw{position:relative}.vw .vid{margin-bottom:0}.ls{min-height:32px;padding:2px 12px;font-size:.85rem;margin-top:6px}.vw .ls{margin-top:4px}#digest ol{padding-left:20px;margin:6px 0}#digest li{margin-bottom:8px}
+#th{position:absolute;top:16px;right:16px;min-height:40px;width:40px;padding:0;border-radius:50%;font-size:1.2rem}main{position:relative}#top{position:fixed;right:16px;bottom:calc(env(safe-area-inset-bottom,0px) + 16px);width:44px;padding:0;border-radius:50%;background:var(--pop);color:var(--on);z-index:6;box-shadow:0 4px 14px #0005}
 </style>
 </head>
 <body>
 <main>
-<h1>Design AI tracker</h1>
+<button id="th" type="button" aria-label="Switch light or dark theme">◐</button><h1>Design AI tracker</h1>
 <p id="upd">News checked on 29 December 2026.</p>
 <nav>
 <button id="bn" aria-pressed="true">News</button>
@@ -86,7 +87,7 @@ section.path{box-shadow:0 1px 0 #0001,0 6px 18px #0000000d}section.path.free{bor
 <div id="news"><button id="refresh" type="button">Update news</button><button id="up" hidden>Get today’s news</button><p id="st" role="status"></p><details id="fbox"><summary id="fsum">Filter: All</summary><div class="filters" id="filters"></div></details><div style="height:12px"></div><input id="q" class="q" type="search" placeholder="Search or pick a keyword" aria-label="Search news"><div id="digest"></div><div id="list"></div><div id="pager"></div></div>
 <div id="learn" hidden></div>
 <div id="sites" hidden></div>
-</main>
+</main><button id="top" type="button" aria-label="Back to top" hidden>↑</button>
 <script>
 const news=[
 ['16 Dec','Figma','Figma’s agent comes to Slack','Mention @Figma in a thread to act on team feedback.','https://releases.fru.dev/releases/figma-2026-12-15-figjam-specs-and-slides-now-in-chatgpt'],
@@ -261,7 +262,10 @@ Object.assign(more,{
 'Health and fintech UX':'Healthcare UX|healthcareux.com,NHS Digital Service Manual|service-manual.nhs.uk,Mayo Clinic Design|mayoclinic.org,Fintech Design|fintechdesign.com,Monzo Design|monzo.com/blog,Wise Blog|wise.com/gb/blog,Revolut Design|revolut.com/news,Plaid Design|plaid.com/blog,Fintech Gallery|fintechgallery.com'});
 for(const g in more)sites[g]=more[g].split(',').map(x=>x.split('|'));
 $('sites').innerHTML=Object.entries(sites).map(([g,l])=>`<section class="path"><h2>${g}</h2>${l.map(s=>`<p><a href="https://${s[1]}" target="_blank" rel="noopener">${s[0]}</a></p>`).join('')}</section>`).join('');
-function tab(t){[['news','bn'],['learn','bl'],['sites','bs']].forEach(([v,b])=>{$(v).hidden=v!==t;$(b).setAttribute('aria-pressed',v===t)})}
+function tab(t){try{localStorage.setItem('tab',t)}catch(e){}[['news','bn'],['learn','bl'],['sites','bs']].forEach(([v,b])=>{$(v).hidden=v!==t;$(b).setAttribute('aria-pressed',v===t)})}
+$('th').onclick=()=>{const d=document.documentElement,dark=d.dataset.theme?d.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;d.dataset.theme=dark?'light':'dark';try{localStorage.setItem('theme',d.dataset.theme)}catch(e){}};
+try{const th=localStorage.getItem('theme');if(th)document.documentElement.dataset.theme=th;const t0=localStorage.getItem('tab');if(t0&&$(t0))tab(t0)}catch(e){}
+addEventListener('scroll',()=>{$('top').hidden=scrollY<800},{passive:true});$('top').onclick=()=>scrollTo({top:0,behavior:'smooth'});
 $('bn').onclick=()=>tab('news');$('bl').onclick=()=>tab('learn');$('bs').onclick=()=>tab('sites');
 let ai=null;const kws={};
 const bd=t=>t.replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');
