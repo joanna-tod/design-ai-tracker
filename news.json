@@ -430,11 +430,6 @@
      "url": "https://www.ghacks.net/2026/12/23/photoshop-lightroom-turn-off-generative-ai/"
     },
     {
-     "source": "MacRumors",
-     "title": "Photoshop and Lightroom Now Let You Disable Generative AI",
-     "url": "https://www.macrumors.com/2026/12/16/adobe-disable-generative-ai/"
-    },
-    {
      "source": "PetaPixel",
      "title": "Adobe Adds Generative AI Kill Switch to Lightroom and Photoshop",
      "url": "https://petapixel.com/2026/12/16/adobe-adds-generative-ai-kill-switch-to-lightroom-and-photoshop/"
@@ -442,7 +437,7 @@
     {
      "source": "Inc.com",
      "title": "Adobe Faced Intense Backlash for Forcing AI Into Photoshop. Now You Can Turn It Off",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPS1Noc01kRzhLTUZvN3BReTlkQXUxZEZmZUZzM04weFk4ZnRFRzBvSGpzT0VXak4xZUgyUGsyVkZZYVBqOHAzUmhnMWl5V2FrclhxYUw0MWJKSk5Oek05UXduX0xmYXkzQ0dkd1V0ajIwSlBwVjhzSGtpUjB4NkpPU3ZrVkhiYmlnb2ZqRGxwNHhGMm9qUjM0SkxKQnBmcFdyVS03V3VqVW1JaFd2Ql9YSDh3LWIxd09TYm1sdGR4dw?oc=5"
+     "url": "https://www.inc.com/jason-aten/adobe-faced-intense-backlash-for-forcing-ai-into-photoshop-now-you-can-turn-it-off/91457107"
     },
     {
      "source": "Gizmodo",
@@ -453,6 +448,11 @@
      "source": "PCMag",
      "title": "Adobe Photoshop, Lightroom Get AI Toggle: Here’s How to Turn AI Off",
      "url": "https://www.pcmag.com/news/adobe-photoshop-lightroom-get-ai-toggle-heres-how-to-turn-ai-off"
+    },
+    {
+     "source": "MacRumors",
+     "title": "Photoshop and Lightroom Now Let You Disable Generative AI",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9xOURZY1pLRnRrOU9qenlQYWowWGY3OGh1QjFhb3EwTWdXUC1qMy1vX2lfaGc1RFJnekw2T1VxbDlYT1NidVlIcS1YSGxzY1FZXzBWazJHd3N2eU5Ua1lvaU1LaVBOQWRLQUxJLWxNV3dRMGM?oc=5"
     }
    ]
   },
@@ -574,6 +574,34 @@
    ]
   },
   {
+   "date": "19 Dec",
+   "source": "Canva",
+   "title": "Canva AI Features: Capabilities, Pricing, and What G2 Users Say",
+   "summary": "Your buyers are comparing you right now – see where you stand. Learn about our contributor guidelines, process, and timeline.",
+   "url": "https://learn.g2.com/canva-ai-features",
+   "keywords": [
+    "Canva"
+   ],
+   "priority": "medium",
+   "points": [
+    "**Canva** also earns 93% for both Customization and Image Quality in G2’s Winter **2027** Grid® Report for AI Image Generators.",
+    "I evaluated **Canva**’s AI features using 540 AI-related G2 reviews from December **2025** to December 2026, G2’s Winter 2027 Grid® Reports, and Canva’s official documentation."
+   ],
+   "why": "It shows how AI is changing design work.",
+   "tryIt": "Read the source and pick **one idea** to test in your next project.",
+   "long": [
+    "**Canva** AI helps users create designs, draft copy, generate images, and edit visuals without leaving Canva. This guide covers Canva’s AI features, common workflows, pricing, and when upgrading makes sense. I used the Grid Reports to benchmark feature satisfaction and Canva’s documentation to verify access, pricing, usage limits, and controls.",
+    "**Canva**’s core AI features include Magic Design, AI presentations, Magic Write, Magic Media, Dream Lab, Background Remover, Magic Eraser, Magic Edit, Magic Expand, Magic Resize, and Magic Switch. Together, they help users start, refine, and adapt creative assets. Magic Design turns a brief into an editable first layout."
+   ],
+   "also": [
+    {
+     "source": "PetaPixel",
+     "title": "Canva Now Lets Users Turn Off Generative AI Features",
+     "url": "https://petapixel.com/2026/11/19/canva-now-lets-users-turn-off-generative-ai-features/"
+    }
+   ]
+  },
+  {
    "date": "17 Dec",
    "source": "Smashing",
    "title": "The Accessibility Debt Of Vibe Coding",
@@ -677,6 +705,35 @@
     "It might be a tiny, little checkbox, but it sends a massive signal to the creatives who built **Adobe**’s reputation in the first place. The direction Adobe has taken in the last decade absolutely baffles me. Somewhere along the way, the company that built its name (and share price) on creative professionals – the designers, photographers, illustrators and retouchers of the world – started favouring content creators instead.",
     "Its original core audience was left wondering whether anyone at **Adobe** was still listening to them or acknowledging what they actually needed. When I came back from Adobe MAX in Miami last month (Adobe hosted me there, for full transparency) and asked our community what scares them about the future , the frustration was clear. For Adobe, being told to stay away by one of the world’s most respected media brands was quite the blow .",
     "Sure, one might argue that they should’ve done this in the first place... An off switch, at long last From today (yes, really), you can turn off every **generative** AI feature in **Photoshop** (that’s desktop and web) and Lightroom (desktop, Classic and web). That covers tools like Generative Fill and Generative Expand in Photoshop, and Generative Remove in Lightroom."
+   ]
+  },
+  {
+   "date": "16 Dec",
+   "source": "Adobe",
+   "title": "Adobe Photoshop Now Has An AI Killswitch For Those Who Just Don't Want It",
+   "summary": "This toggle is also coming to Illustrator, InDesign, Premiere and After Effects.",
+   "url": "https://www.engadget.com/2348144/adobe-photoshop-has-an-ai-killswitch/",
+   "keywords": [
+    "Adobe",
+    "Photoshop"
+   ],
+   "priority": "medium",
+   "points": [
+    "People will have to update to **Photoshop** 28.1, Lightroom Classic 16.1 and Lightroom 10.1 to gain access.",
+    "**Adobe** **Photoshop** is getting a new toggle that should please creatives who hate dealing with AI, according to a report by TechCrunch ."
+   ],
+   "why": "**Adobe** tools often sit in production workflows, so check what is stable and what is beta.",
+   "tryIt": "Test the new feature on **one asset** and compare it with your usual process.",
+   "long": [
+    "It's rolling out now, so look for \"Enable generative AI features\" in the settings menu and unselect it to turn off all of those tools. However, traditional machine learning tools that don't rely on generative AI will still be available after hitting that toggle. The same toggle is also currently rolling out to the photo-editing app Lightroom.",
+    "It'll be available for **Photoshop** users on the web and desktop, in addition to Lightroom Classic and Lightroom users. The company has announced plans to bring the AI killswitch to Illustrator, InDesign, Premiere and After Effects in the future. **Adobe** is going even further to distinguish its traditional features from newer AI tools."
+   ],
+   "also": [
+    {
+     "source": "Notebookcheck",
+     "title": "Adobe Photoshop now has an AI off switch",
+     "url": "https://www.notebookcheck.net/Adobe-Photoshop-now-has-an-AI-off-switch.1480934.0.html"
+    }
    ]
   },
   {
@@ -810,6 +867,11 @@
    ],
    "also": [
     {
+     "source": "TechRadar",
+     "title": "Canva launches end-to-end Cora AI as a successor to Canva AI 2.0, and it's 95% cheaper to run",
+     "url": "https://www.techradar.com/pro/canva-launches-end-to-end-cora-ai-as-a-successor-to-canva-ai-2-0-and-its-95-percent-cheaper-to-run"
+    },
+    {
      "source": "Small Business Trends",
      "title": "Canva Launches Advanced AI Model Craft for Enhanced Image Generation",
      "url": "https://smallbiztrends.com/canva-launches-advanced-ai-model-craft-for-enhanced-image-generation/"
@@ -859,44 +921,6 @@
    ]
   },
   {
-   "date": "8 Dec",
-   "source": "Canva",
-   "title": "Canva launches Cora, a conversational AI that orchestrates end-to-end visual design projects",
-   "summary": "Canva today launches Cora , the intelligent agent at the heart of its reimagined AI strategy.",
-   "url": "https://diginomica.com/canva-launches-cora-conversational-ai-orchestrates-end-end-visual-design-projects",
-   "keywords": [
-    "Canva"
-   ],
-   "priority": "medium",
-   "points": [
-    "As a result, Cora generates designs at up to **16x** lower cost than frontier models, he adds.",
-    "**Canva** today launches Cora , the intelligent agent at the heart of its reimagined AI strategy."
-   ],
-   "why": "It shows how AI is changing design work.",
-   "tryIt": "Read the source and pick **one idea** to test in your next project.",
-   "long": [
-    "The refresh is a big step forward from the AI capabilities launched and then put on hold earlier this year, after demand outstripped what the vendor could afford to deliver at the time. Cora provides a conversational agent experience, similar to ChatGPT or Claude, combined with a deep knowledge of visual design and all of the capabilities of **Canva**'s suite of creative tools. Some of the components behind Cora are enhancements to the AI capabilities launched earlier this year, but the breakthrough came just last month, according to co-Founder and CEO Melanie Perkins, when Canva shipped a new set of editing APIs and an updated harness for Canva Code, which creates working code from plain-language prompts.",
-    "We believe you shouldn't have to be a master prompt engineer to be able to create a design, and so with Cora, you can just say what you need, and it takes care of the rest. To help users create professional-looking designs that are a cut above what they can typically produce with generic foundation model agents such as ChatGPT, Claude and Gemini, Cora offers a vast library of design templates they can pick as a starting point. Where designs have been created by people within the **Canva** ecosystem, the platform includes a mechanism for compensating those original creators for their work."
-   ],
-   "also": [
-    {
-     "source": "TechRadar",
-     "title": "Canva launches end-to-end Cora AI as a successor to Canva AI 2.0, and it's 95% cheaper to run",
-     "url": "https://www.techradar.com/pro/canva-launches-end-to-end-cora-ai-as-a-successor-to-canva-ai-2-0-and-its-95-percent-cheaper-to-run"
-    },
-    {
-     "source": "The Mac Observer",
-     "title": "Canva Launches Cora, a New AI Design Agent That Can Build Entire Projects",
-     "url": "https://www.macobserver.com/news/canva-launches-cora-a-new-ai-design-agent-that-can-build-entire-projects/"
-    },
-    {
-     "source": "YourStory.com",
-     "title": "Canva launches Cora, an AI agent that can design almost anything",
-     "url": "https://yourstory.com/ai-story/canva-launches-cora-an-ai-agent-that-can-design-almost-anything-"
-    }
-   ]
-  },
-  {
    "date": "9 Dec",
    "source": "Canva",
    "title": "Canva unveils AI design agent Cora as AI users surpass 80 million",
@@ -934,9 +958,19 @@
      "url": "https://www.digitaltrends.com/computing/canvas-new-cora-ai-agent-can-create-edit-and-manage-entire-design-projects-for-you/"
     },
     {
+     "source": "The Mac Observer",
+     "title": "Canva Launches Cora, a New AI Design Agent That Can Build Entire Projects",
+     "url": "https://www.macobserver.com/news/canva-launches-cora-a-new-ai-design-agent-that-can-build-entire-projects/"
+    },
+    {
      "source": "AFP.com",
      "title": "Canva Unveils Cora: A Breakthrough in Creative AI",
      "url": "https://www.afp.com/en/external-communications/canva-unveils-cora-breakthrough-creative-ai"
+    },
+    {
+     "source": "YourStory.com",
+     "title": "Canva launches Cora, an AI agent that can design almost anything",
+     "url": "https://yourstory.com/ai-story/canva-launches-cora-an-ai-agent-that-can-design-almost-anything-"
     },
     {
      "source": "Business Wire",
@@ -946,7 +980,7 @@
     {
      "source": "MLQ.ai",
      "title": "Canva launches Cora, an AI design agent it says runs at 90% lower cost",
-     "url": "https://mlq.ai/news/canva-launches-cora-a-unified-ai-design-agent-built-to-run-at-over-90-lower-cost-after-pausing-canva-ai-20/"
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTDJ2LUVsT3J6dHJ2ZkRBakhnUzQxWUhOTlNVQXQ3RS1HMmNMYWhEMmgyR2t2dW1PT1c3UERYaEl5a0lIVFQ1dVN1anNJQ1IwUzN4Z1k4UllBQ25yVk5LLWlraXgzNkxDX3JUMEYzSlZxY0l4OUhpMDcwRUZLRWxFS3hCRXd4d0t3cTZ1dkk1MlVoazF4cDZsU0x1dHd6ZndhMlZjUnNJdV9ZMmpkM1Bzb3N5QlB0ampEdFNRZ1ZoVlpvX29GUkE?oc=5"
     }
    ]
   },
@@ -1208,35 +1242,40 @@
    ]
   },
   {
-   "date": "27 Nov",
-   "source": "Adobe",
-   "title": "Avoid Photoshop 2027: New York Times Tells Photographers, Over AI Metadata",
-   "summary": "The New York Times has told its contributing photographers to stop using the newest version of Adobe Photoshop on assignment.",
-   "url": "https://techaeris.com/2026/11/27/avoid-photoshop-2027-new-york-times-tells/",
+   "date": "24 Nov",
+   "source": "Canva",
+   "title": "Canva opens its design tools to AI agents and outside developers",
+   "summary": "New APIs, service accounts, and access to its Craft image model let companies build Canva into their own products.",
+   "url": "https://thenextweb.com/news/canva-mcp-ai-agents-developers",
    "keywords": [
-    "Photoshop"
+    "Canva"
    ],
    "priority": "medium",
    "points": [
-    "An email sent to freelancers says certain functions in **Photoshop** 2027 use generative AI “in ways that may not be apparent to users of the software,” and that using them…",
-    "“At this time, we are requiring that all contributing photographers avoid using Adobe **Photoshop** 2027 (release 28.0.0 and subsequent updates) when working on assignment…"
+    "Those who come in through an AI assistant are **2.5** times more likely to use its AI tools.",
+    "New APIs, service accounts, and access to its Craft image model let companies build **Canva** into their own products."
    ],
-   "why": "Adobe tools often sit in production workflows, so check what is stable and what is beta.",
-   "tryIt": "Test the new feature on **one asset** and compare it with your usual process.",
+   "why": "Agents act on your files for you, so agree what they may change and who reviews it.",
+   "tryIt": "Give an agent **one small, reversible task** and review every change.",
    "long": [
-    "Graham James, a Times spokesperson, gave a longer version to PetaPixel: “It has come to our attention that certain functions in Adobe **Photoshop** 2027 utilize generative AI in ways that may not be apparent to users of the software.”. Adobe did not respond to requests for comment from The Verge or PetaPixel before publication. The November update is the one the email points to, and it shipped as Photoshop 2027.",
-    "Tools that predate this release can call on generative AI too, including Remove, Generative Fill, Generative Expand, and parts of Adobe Camera Raw. Camera Raw’s Remove panel has a checkbox for generative AI, and it is not clear from Adobe’s documentation whether that checkbox also covers the tools below it. Adobe began rolling out C2PA content credentials across its apps in August."
+    "**Canva** is opening its design tools to AI agents and to developers building other products. The company has made its MCP server generally available with no waitlist, and added new APIs so Canva can run inside other software rather than only in its own apps. Canva’s server, built on it, already powers millions of design tasks inside assistants such as ChatGPT , Claude, and Gemini.",
+    "**Canva** becomes the design layer inside Claude with new Anthropic partnership. Moreover, Canva says nearly 500,000 people have signed up through MCP since October, and that usage grew 93% in a month. Agents can now generate editable designs, images, and video, remove backgrounds, turn flat images into layered files, and resize and export the finished work."
    ],
    "also": [
     {
-     "source": "The Verge",
-     "title": "The New York Times warns photographers not to update Photoshop over AI features",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features"
+     "source": "Capital Brief",
+     "title": "Canva opens AI tools to developers in platform push",
+     "url": "https://www.capitalbrief.com/briefing/canva-opens-ai-tools-to-developers-in-platform-push-cae13933-6ca2-45c8-afaa-2525e6f61402/"
     },
     {
-     "source": "Startup Fortune",
-     "title": "The New York Times bars Photoshop 2027 from assignments over unclear AI use",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMHoyY25XSjFCMTNydERiWGl5TXFaVUZGY2JRcjV1ZUUtcTJQQzBDNHdIQnZ3dU14am95WXNkaXNSSk1oUGY1amIyTE5tU1hSaVZCMnBBUm9Ec1FibzBBUVFsYUVqVWtKajBNd2c5dlBuVnB4NU1abG83bmUzM3RGaWNmRVFPbjFodG1IaGFRMHBaeDBfbXZRM0lPNkJqbGNONmkxZ29R?oc=5"
+     "source": "Dealroom",
+     "title": "Canva opens its design engine to every AI agent",
+     "url": "https://app.dealroom.co/news/note/canva-opens-its-design-engine-to-every-ai-agent"
+    },
+    {
+     "source": "Dataconomy",
+     "title": "Canva Opens Design Tools To AI Agents And Developers",
+     "url": "https://dataconomy.com/2026/11/25/canva-opens-design-tools-to-ai-agents-and-developers/"
     }
    ]
   },
@@ -1271,39 +1310,6 @@
      "source": "Boing Boing",
      "title": "New York Times bans Adobe Photoshop 2027 over AI tool use and metadata disclosures",
      "url": "https://boingboing.net/2026/11/25/new-york-times-bans-adobe-photoshop-2027-over-ai-tool-use-and-metadata-disclosures.html"
-    }
-   ]
-  },
-  {
-   "date": "24 Nov",
-   "source": "Canva",
-   "title": "Canva opens AI tools to developers in platform push",
-   "summary": "The news: Canva has expanded access to its AI models and design tools, allowing developers to build its technology into their own products and pay for usage.",
-   "url": "https://www.capitalbrief.com/briefing/canva-opens-ai-tools-to-developers-in-platform-push-cae13933-6ca2-45c8-afaa-2525e6f61402/",
-   "keywords": [
-    "Canva"
-   ],
-   "priority": "medium",
-   "points": [
-    "The news: **Canva** has expanded access to its AI models and design tools, allowing developers to build its technology into their own products and pay for usage.",
-    "The context: **Canva** is expanding two ways for developers to use its technology."
-   ],
-   "why": "It shows how AI is changing design work.",
-   "tryIt": "Read the source and pick **one idea** to test in your next project.",
-   "long": [
-    "The first is Model Context Protocol (MCP), an open standard that allows AI assistants to connect to outside software and use its tools. **Canva** already supports design tasks through ChatGPT, Claude and Gemini, and has removed the approval process for developers wanting to connect their own AI applications. The second is through application programming interfaces (APIs), which allow developers to incorporate Canva’s technology directly into their own software.",
-    "Developers can also access **Canva**’s homegrown Craft image generation model. Through service accounts, eligible businesses can use these APIs without requiring every customer to have a Canva account. This allows companies to offer Canva-powered design features within their own products."
-   ],
-   "also": [
-    {
-     "source": "The Next Web",
-     "title": "Canva opens its design tools to AI agents and outside developers",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xamJLQmRIeV83X1kzdVRPS3UtNW1jdGJaazN4OGlQTFJyNjk1S0VMRzhpQUNRc0V4ZnlyZF9xTFloNm4wOHVsQlNIQ3UxTGNMSU5tZ3RXM2RSQnFrWHFBaDZvT004TEl4OVE?oc=5"
-    },
-    {
-     "source": "Dataconomy",
-     "title": "Canva Opens Design Tools To AI Agents And Developers",
-     "url": "https://dataconomy.com/2026/11/25/canva-opens-design-tools-to-ai-agents-and-developers/"
     }
    ]
   },
@@ -1374,40 +1380,6 @@
    ]
   },
   {
-   "date": "19 Nov",
-   "source": "Canva",
-   "title": "Canva adds a switch that turns off most of its generative AI tools",
-   "summary": "Free and Pro users get the master toggle under Profile, Settings, Permissions, while Magic Write, Dream Lab and Canva Code go dark.",
-   "url": "https://startupfortune.com/canva-adds-a-switch-that-turns-off-most-of-its-generative-ai-tools/",
-   "keywords": [
-    "Canva",
-    "generative"
-   ],
-   "priority": "medium",
-   "points": [
-    "**Canva** announced on Thursday, November 19, two new controls for Free and Pro users: a master toggle that hides its **generative** AI features across the app.",
-    "**Canva** built both controls 'after listening to our community, with many telling us they wanted a simple way to switch off **generative** AI.' The company also said it will…"
-   ],
-   "why": "It shows how AI is changing design work.",
-   "tryIt": "Read the source and pick **one idea** to test in your next project.",
-   "long": [
-    "Background Remover and Magic Grab stay active, and **Canva** didn't say how many users it expects to opt out. Canva has built its brand on AI design tools, and it now lets you hide them. If you use it for work, check what the switch actually removes before you tell your team it's gone.",
-    "The master switch sits under Profile, then Settings, then Permissions, labelled 'Enable **generative** AI features.' Turn it off and the tools disappear from the editor. That includes Magic Write, Magic Design, Magic Layers, Magic Edit, Dream Lab, **Canva** Code and AI Shapes, per the list 9to5Mac and other outlets compiled from Canva's announcement. Background Remover and Magic Grab, the tool that lets you pick an object in a photo and move it, keep working."
-   ],
-   "also": [
-    {
-     "source": "The Verge",
-     "title": "Canva adds an AI ‘off’ button",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1037126/canva-ai-features-off-button"
-    },
-    {
-     "source": "Fast Company",
-     "title": "Canva added an AI ‘kill switch’ to its tools",
-     "url": "https://www.fastcompany.com/91645826/canva-added-an-ai-kill-switch-to-its-tools"
-    }
-   ]
-  },
-  {
    "date": "6 Oct",
    "source": "Figma",
    "title": "Workflow lab: Staying in the flow with Figma’s agent",
@@ -1442,6 +1414,39 @@
      "source": "Figma",
      "title": "Workflow lab: Turning context into a plan with Specs and the Figma agent",
      "url": "https://www.figma.com/blog/workflow-lab-specs-and-the-figma-agent/"
+    }
+   ]
+  },
+  {
+   "date": "19 Nov",
+   "source": "Canva",
+   "title": "Canva Launches AI 'Off' Button Amid User Control Debate",
+   "summary": "Design platform adds toggle to disable generative AI features while keeping traditional tools. Canva just gave its 190 million users something tech companies rarely offer: the power to opt out of AI.",
+   "url": "https://www.techbuzz.ai/articles/canva-launches-ai-off-button-amid-user-control-debate",
+   "keywords": [
+    "Canva"
+   ],
+   "priority": "medium",
+   "points": [
+    "**Canva** just gave its 190 million users something tech companies rarely offer: the power to opt out of AI.",
+    "The move comes as creators increasingly push back against mandatory AI integration, though **Canva**'s keeping some AI features running regardless of what users choose."
+   ],
+   "why": "It shows how AI is changing design work.",
+   "tryIt": "Read the source and pick **one idea** to test in your next project.",
+   "long": [
+    "**Canva** is drawing a line in the sand on AI, but it's not quite where you'd expect. The design platform announced today it's letting users flip a switch to turn off its generative AI features, a rare concession in an industry that's been racing to cram AI into every corner of the user experience. The toggle disables what Canva calls its generative tools - the features that create new content from scratch.",
+    "For designers who've felt overwhelmed by AI suggestions or simply prefer traditional tools, it's a welcome escape hatch. The company's background remover and Magic Grab tool - which lets you pluck objects from images and reposition them - stay on regardless of your toggle preference. Just three weeks ago, **Canva** cut 22% of its workforce in what CEO Melanie Perkins called a company \"refound.\" That restructuring axed 1,271 jobs as Canva repositioned itself for what it sees as the next phase of design software."
+   ],
+   "also": [
+    {
+     "source": "Startup Daily",
+     "title": "Canva brings in AI f-off button for users",
+     "url": "https://www.startupdaily.net/topic/business/canva-brings-in-ai-f-off-button-for-users/"
+    },
+    {
+     "source": "The Verge",
+     "title": "Canva adds an AI ‘off’ button",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcE4xZV9mX2VDUGs5LVlMbWtKRjVocGl0NlJzaXhKTlJJLXdfeHlVQnN1MXBsRXdvZldTTnRwc0FCLUVfQ3Vra0ZGZ0hMbWRyQXdQY0JPdmk4N05hVTVZSmtaYkRSQm1LZnU1a0k0UVM4ZFBTN3JXSXY0NHBENXphaTdrWjE2U3lfeV9kQ0QzTXFyZw?oc=5"
     }
    ]
   },
@@ -1596,40 +1601,6 @@
    ]
   },
   {
-   "date": "12 Nov",
-   "source": "Adobe",
-   "title": "Adobe Firefly Expands as the AI Creative Studio, Bringing Adobe’s Trusted Creative Tools to Every Creator",
-   "summary": "Adobe Expands Creative Agent Across Creative Cloud and Firefly, Previews Local MCP Integrations, and Adds Always-On Agents, Firefly Design, Firefly Builder, and More Third-Party Models.",
-   "url": "https://futurumgroup.com/insights/adobe-firefly-expands-as-the-ai-creative-studio-bringing-adobes-trusted-creative-tools-to-every-creator/",
-   "keywords": [
-    "Adobe",
-    "Firefly"
-   ],
-   "priority": "medium",
-   "points": [
-    "The News: On November 10, **2026**, at **Adobe** MAX in Miami Beach, Adobe expanded Adobe Creative Agent across Creative Cloud and Adobe **Firefly**.",
-    "Recent model additions include Dreamina Seedance **2.5**, Kling 4.0, GPT Image 2.6 Sunburst, GPT Image 2.6 Flare, and Nano Banana 2.1."
-   ],
-   "why": "**Adobe** tools often sit in production workflows, so check what is stable and what is beta.",
-   "tryIt": "Test the new feature on **one asset** and compare it with your usual process.",
-   "long": [
-    "**Adobe** expanded Adobe Creative Agent across Creative Cloud and **Firefly** and previewed local MCP integrations that let third-party agents edit native Photoshop, Illustrator, Premiere, and After Effects files. Adobe is positioning its applications and file formats as the place any agent does creative work, which raises the bar for its own agent. Creative Agent powers Firefly AI Assistant (beta), which adds customization for reusable formats, colors, brand guidelines, characters, and products; Plan Mode, which lets users review and approve a plan before the agent starts; and a Model Selector.",
-    "Creative Agent is now available in **Firefly** Boards, and AI Assistants (beta) are available in Premiere, Illustrator, InDesign, After Effects, Frame.io, and the Photoshop beta app. **Adobe** also previewed local MCP integrations that let creators direct a third-party agent to edit native Photoshop, Illustrator, Premiere, and After Effects files, with layers, sequences, and compositions kept editable. New Firefly capabilities include always-on agents (preview) that handle recurring tasks such as organizing incoming assets, checking quality, and preparing content for different channels in the background."
-   ],
-   "also": [
-    {
-     "source": "Adobe Newsroom",
-     "title": "Adobe Firefly Expands as the AI Creative Studio, Bringing Adobe’s Trusted Creative Tools to Every Creator",
-     "url": "https://news.adobe.com/news/2026/11/adobe-firefly-expands"
-    },
-    {
-     "source": "WeRSM",
-     "title": "Adobe Firefly Becomes An AI Creative Studio With Agents",
-     "url": "https://wersm.com/adobe-firefly-ai-creative-studio-agents/"
-    }
-   ]
-  },
-  {
    "date": "10 Nov",
    "source": "Adobe",
    "title": "Adobe unveils new AI tools for Photoshop, Premiere, and more, with MCP support coming in 2027",
@@ -1660,6 +1631,39 @@
      "source": "Creative Bloq",
      "title": "Adobe unveils Photoshop 2027 with a host of new AI features",
      "url": "https://www.creativebloq.com/news/adobe-unveils-photoshop-2027-with-a-host-of-new-ai-features"
+    }
+   ]
+  },
+  {
+   "date": "10 Nov",
+   "source": "Adobe",
+   "title": "Adobe enhances Photoshop, Premiere, and Firefly with new AI features",
+   "summary": "Adobe announced a wide range of new artificial intelligence-powered features across its creative applications, including Photoshop, Premiere, Illustrator, and InDesign.",
+   "url": "https://entarabi.com/en/2026/11/adobe-enhances-photoshop-premiere-and-firefly-with-new-ai-features/",
+   "keywords": [
+    "Adobe",
+    "Firefly",
+    "Photoshop"
+   ],
+   "priority": "high",
+   "points": [
+    "**Adobe** announced a wide range of new artificial intelligence-powered features across its creative applications, including **Photoshop**, Premiere, Illustrator, and InDesign, during the Adobe MAX conference held in Miami, USA.",
+    "**Adobe** revealed the expansion of its creative platform Adobe **Firefly** capabilities through the launch of a new tool named Builder, an AI-powered design prototyping tool.",
+    "These additions complement previous steps taken by **Adobe** to integrate artificial intelligence assistants into **Photoshop**, Express, Premiere, and Illustrator applications.",
+    "She added that **Adobe** currently offers a set of connection points and functions across Illustrator, **Photoshop**, After Effects, and Premiere, with plans to develop them based on how customers use them and their feedback."
+   ],
+   "why": "**Important:** **Adobe** tools often sit in production workflows, so check what is stable and what is beta.",
+   "tryIt": "Test the new feature on **one asset** and compare it with your usual process.",
+   "long": [
+    "The updates include advanced tools for image and video editing, and design prototyping, alongside the launch of the Model Context Protocol (MCP), which allows AI assistants such as ChatGPT, Claude, and Gemini to access more of **Adobe** applications’ functionalities. The tool is currently available in a private beta phase, allowing users to turn their ideas into preliminary designs that can be used to present concepts and creative projects. With this step, Adobe enters a field where design tools like Figma compete, especially with the increasing reliance on artificial intelligence to accelerate design processes and interactive model development.",
+    "The updates also included adding a new tool within **Firefly** that allows the generation and assembly of videos using multiple elements, such as recorded clips, images, and sound effects. The feature aims to simplify the video production process by enabling users to integrate visual and audio content within an AI-backed editing experience. **Adobe** is also working on developing its smart assistant to be more proactive and continuous in operation, enabling it to understand project contexts and provide assistance while executing various tasks.",
+    "**Adobe** continued integrating artificial intelligence into its professional applications with announcements of updates aimed at improving image and video editing efficiency. **Photoshop** received a new feature for relighting images, along with controls allowing the adjustment of visual styles generated using text prompts. One of the most prominent announcements at the Adobe MAX conference was the disclosure of a local MCP protocol, enabling third-party AI applications and assistants to interact with more Adobe Creative Cloud software functions."
+   ],
+   "also": [
+    {
+     "source": "PYMNTS.com",
+     "title": "Adobe Opens Photoshop and Premiere to Third-Party AI Agents",
+     "url": "https://www.pymnts.com/news/artificial-intelligence/2026/adobe-opens-photoshop-and-premiere-to-third-party-ai-agents/"
     }
    ]
   },
