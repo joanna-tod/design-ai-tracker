@@ -62,7 +62,8 @@ PROMPT = '''You write for a UX/UI designer who wants to stay current on AI in de
 Using ONLY the article text given (never invent facts), reply with a JSON object:
 {"relevant": true/false (is it genuinely useful for a UX/UI designer? false for general tech or business news),
  "importance": "high" or "medium" (high = changes how designers work, new feature/tool, or important research),
- "summary": one plain sentence, max 140 characters,
+ "headline": a clear, factual headline for the article in plain language, max 75 characters, no clickbait,
+ "summary": one or two complete sentences, max 200 characters, that add something beyond the headline,
  "points": 3 short key points for high importance, 2 otherwise,
  "why": one or two sentences on why it matters to a UX/UI designer,
  "tryIt": one concrete action to try this week,
@@ -132,6 +133,43 @@ def bold(text, terms):
     return NUM.sub(lambda m: m.group(0) if '*' in text[max(0, m.start() - 2):m.start()] else '**' + m.group(0) + '**', text, count=1)
 
 
+def fit(text, limit):
+    # Shorten at a clause boundary so text never ends in a dangling fragment.
+    if len(text) <= limit:
+        return text
+    cut = max(text.rfind(m, 0, limit) for m in (', ', ' – ', ' — ', '; ', ': '))
+    out = text[:cut].rstrip(',;:–— ') + '.' if cut > limit * 0.5 else text[:limit].rsplit(' ', 1)[0].rstrip(',;:–— ') + '…'
+    if out.count('(') > out.count(')'):
+        out = out[:out.rfind('(')].rstrip(' ,;:–—') + '.'
+    return out
+
+
+def clean_title(t):
+    t = re.sub(r'\s+[|–—-]\s+[^|–—-]{2,40}$', '', t) if re.search(r'\s[|–—]\s', t) else t
+    return t.strip()
+
+
+def smart_summary(sents, title, limit=200):
+    # One or two complete sentences that add something beyond the headline.
+    tt = tokens(title)
+    good = []
+    for x in sents:
+        x = re.sub(r'^(Summary|TL;DR|Overview):\s*', '', x)
+        xt = tokens(x)
+        if len(x) < 35 or not x[0].isupper() or x.count('(') != x.count(')') or x.count('“') != x.count('”') or (xt and len(xt & tt) / len(xt | tt) > 0.6):
+            continue
+        good.append(x)
+    if not good:
+        return ''
+    out = good[0]
+    if len(out) > limit:
+        return fit(out, limit)
+    for x in good[1:2]:
+        if len(out) + 1 + len(x) <= limit:
+            out += ' ' + x
+    return out
+
+
 def sentences(t):
     return [s.strip() for s in re.split(r'(?<=[.!?])\s+', t) if 25 < len(s.strip()) < 400 and not JUNK.search(s)]
 
@@ -158,13 +196,18 @@ def group(items):
         for k, o in enumerate(out):
             u = t | toks[k]
             if u and len(t & toks[k]) / len(u) >= (0.3 if it['source'] == o['source'] else 0.5):
-                o.setdefault('also', []).append({'source': it['source'], 'title': it['title'], 'url': it['url']})
+                o.setdefault('also', []).append({'source': it.get('publisher') or it['source'], 'title': it['title'], 'url': it['url']})
                 o['ts'] = max(o['ts'], it['ts'])
                 o['rel'] += 1
                 break
         else:
             out.append(it)
             toks.append(t)
+    for o in out:
+        if o['gnews']:
+            pubs = [o['publisher']] + [a['source'] for a in o.get('also', [])]
+            pubs = list(dict.fromkeys(p for p in pubs if p))
+            o['summary'] = 'Covered by ' + ', '.join(pubs[:3]) + (f' and {len(pubs) - 3} more' if len(pubs) > 3 else '') + '.' if pubs else o['title']
     # News-search sources are noisy: keep only each query's best stories (most covered, then most relevant).
     best = {}
     for o in out:
@@ -205,7 +248,7 @@ def apply_ai(items):
             if res.get('relevant') is False:
                 continue
             high = res.get('importance') == 'high'
-            it.update(priority='high' if high else 'medium', summary=str(res.get('summary') or it['summary'])[:160],
+            it.update(priority='high' if high else 'medium', title=str(res.get('headline') or it['title'])[:90], summary=fit(str(res.get('summary') or it['summary']), 200),
                       points=[str(x) for x in res['points']][:4], why=('**Important:** ' if high else '') + str(res['why']),
                       tryIt=str(res['tryIt']), long=[str(x) for x in (res.get('long') or [])][:2] if high else [], ai=True)
         out.append(it)
@@ -235,7 +278,7 @@ def main():
                         raise
             for title, link, pub, desc in entries(xml):
                 d = parse_date(pub or '')
-                title, text = clean(title), clean(desc)
+                title, text = clean_title(clean(title)), clean(desc)
                 publisher = ''
                 if gnews:
                     title, _, publisher = title.rpartition(' - ')
@@ -259,10 +302,10 @@ def main():
                 why, tryit = advice(blob)
                 items.append({
                     'date': f'{d.day} {d.strftime("%b")}', 'ts': d.timestamp(), 'source': source,
-                    'title': title, 'summary': clean(text, 140) or (f'Via {publisher}.' if publisher else title), 'url': link,
+                    'title': title, 'summary': smart_summary(sentences(text), title), 'publisher': publisher, 'url': link,
                     'rel': rel, 'size': len(text), '_text': text[:4000], 'gnews': gnews,
                     'keywords': matched[:5], 'priority': 'high' if high else 'medium',
-                    'points': [bold(clean(p, 220 if high else 160), matched) for p in pts],
+                    'points': [bold(fit(p, 220 if high else 170), matched) for p in pts],
                     'why': ('**Important:** ' if high else '') + bold(why, matched),
                     'tryIt': tryit,
                     'long': [bold(' '.join(longer[i:i + 3]), matched) for i in range(0, len(longer), 3)],
@@ -273,7 +316,7 @@ def main():
     items.sort(key=lambda i: -i['ts'])
     items = apply_ai(items[:MAX_ITEMS])
     for i in items:
-        for k in ('ts', 'rel', 'size', 'gnews', '_text'):
+        for k in ('ts', 'rel', 'size', 'gnews', '_text', 'publisher'):
             del i[k]
     out = {'updated': datetime.now().strftime('%-d %B %Y'), 'keywords': KEYWORDS, 'items': items[:MAX_ITEMS]}
     Path(__file__).with_name('news.json').write_text(json.dumps(out, ensure_ascii=False, indent=1))
