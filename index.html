@@ -65,7 +65,7 @@ article>a,.path p a{display:inline-flex;align-items:center;min-height:44px}
 #fbox .filters button:hover{background:var(--bg)}
 #fbox .filters button[aria-pressed=true]{background:var(--bg);font-weight:800}
 #fbox .filters button[aria-pressed=true]::after{content:'✓';color:var(--pop)}
-.kws{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0}.kw{min-height:0;padding:2px 12px;font-size:.8rem;border-width:1px}#kwbar{margin:0 0 12px}#q{border-radius:99px;padding:8px 16px}
+.kws{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0}.kw{min-height:0;padding:2px 12px;font-size:.8rem;border-width:1px}#pager{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0}#q{border-radius:99px;padding:8px 16px}
 </style>
 </head>
 <body>
@@ -77,7 +77,7 @@ article>a,.path p a{display:inline-flex;align-items:center;min-height:44px}
 <button id="bl" aria-pressed="false">Learn</button>
 <button id="bs" aria-pressed="false">Sites</button>
 </nav>
-<div id="news"><button id="refresh" type="button">Update news</button><button id="up" hidden>Get today’s news</button><p id="st" role="status"></p><details id="fbox"><summary id="fsum">Filter: All</summary><div class="filters" id="filters"></div></details><div style="height:12px"></div><input id="q" class="q" type="search" placeholder="Search or pick a keyword" aria-label="Search news"><div id="list"></div></div>
+<div id="news"><button id="refresh" type="button">Update news</button><button id="up" hidden>Get today’s news</button><p id="st" role="status"></p><details id="fbox"><summary id="fsum">Filter: All</summary><div class="filters" id="filters"></div></details><div style="height:12px"></div><input id="q" class="q" type="search" placeholder="Search or pick a keyword" aria-label="Search news"><div id="list"></div><div id="pager"></div></div>
 <div id="learn" hidden></div>
 <div id="sites" hidden></div>
 </main>
@@ -102,7 +102,7 @@ const paths=[
 ['Adobe basics','Photoshop and Firefly',['Remove an object with Generative Fill','Change the lighting with Relight','Generate a background in Firefly','Compare your result with the original and fix the edges']]];
 const $=id=>document.getElementById(id);
 let done={};try{done=JSON.parse(localStorage.getItem('done'))||{}}catch(e){}
-let filter='All',query='',kwList=[];
+let filter='All',query='',kwList=[],page=0;const PER=16;
 const level=n=>({high:'Learn',medium:'Good to know',low:'Skip'})[ux[n[2]][0]]||'Good to know';
 const long={
 'Figma’s agent comes to Slack':['Teams often discuss design changes in chat and then copy them into Figma by hand. Now you can mention @Figma in a thread and ask it to act on that feedback.','For UX work, the risk is that casual comments become changes too quickly. Decide what counts as approved feedback, work on a copy or branch, and check the result against your user research.'],
@@ -140,11 +140,16 @@ function when(d){const p=d.match(/(\d*)\s*([A-Z][a-z]{2})/);if(!p)return 0;const
 function drawNews(){news.sort((a,b)=>when(b[0])-when(a[0]));
 $('fsum').textContent='Filter: '+new DOMParser().parseFromString(filter,'text/html').body.textContent;
 $('filters').innerHTML=[['How important',['All','Learn','Good to know','Skip']],['Keyword',kwList],['Topic',[...new Set(news.map(n=>n[1]))]]].map(([h,l])=>`<p class="mh">${h}</p>`+l.map(f=>`<button aria-pressed="${f===filter}">${f}</button>`).join('')).join('');
-$('list').innerHTML=news.filter(n=>(filter==='All'||n[1]===filter||level(n)===filter||(kws[n[2]]||[]).includes(filter))&&(!query||(n[2]+' '+n[3]+' '+(kws[n[2]]||[]).join(' ')).toLowerCase().includes(query))).map(n=>`<article><span class="tag ${ux[n[2]][0]==='high'?'hot':''}">${level(n)}</span> <small>${n[0]}, ${n[1]}</small><h2>${n[2]}</h2><p>${n[3]}</p>${(kws[n[2]]||[]).length?`<p class="kws">${kws[n[2]].map(k=>`<button class="kw">${k}</button>`).join('')}</p>`:''}<details><summary>Key points for UX/UI</summary><ul>${points[n[2]].map(k=>`<li>${bd(k)}</li>`).join('')}</ul><p><b>Why:</b> ${bd(ux[n[2]][1])}</p><p><b>Try this:</b> ${bd(ux[n[2]][2])}</p></details>${long[n[2]]?`<details><summary>Read more</summary>${long[n[2]].map(t=>`<p>${bd(t)}</p>`).join('')}</details>`:''}${ai?`<details><summary>Ask AI about this</summary><form data-i="${news.indexOf(n)}"><input class="q" aria-label="Your question" placeholder="How does this affect my work?" required><button>Ask</button><p class="a" role="status"></p></form></details>`:''}<a href="${n[4]}" target="_blank" rel="noopener">Read source</a></article>`).join('');
+const shown=news.filter(n=>(filter==='All'||n[1]===filter||level(n)===filter||(kws[n[2]]||[]).includes(filter))&&(!query||(n[2]+' '+n[3]+' '+(kws[n[2]]||[]).join(' ')).toLowerCase().includes(query)));
+const card=n=>`<article><span class="tag ${ux[n[2]][0]==='high'?'hot':''}">${level(n)}</span> <small>${n[0]}, ${n[1]}</small><h2>${n[2]}</h2><p>${n[3]}</p>${(kws[n[2]]||[]).length?`<p class="kws">${kws[n[2]].map(k=>`<button class="kw">${k}</button>`).join('')}</p>`:''}<details><summary>Key points for UX/UI</summary><ul>${points[n[2]].map(k=>`<li>${bd(k)}</li>`).join('')}</ul><p><b>Why:</b> ${bd(ux[n[2]][1])}</p><p><b>Try this:</b> ${bd(ux[n[2]][2])}</p></details>${long[n[2]]?`<details><summary>Read more</summary>${long[n[2]].map(t=>`<p>${bd(t)}</p>`).join('')}</details>`:''}${ai?`<details><summary>Ask AI about this</summary><form data-i="${news.indexOf(n)}"><input class="q" aria-label="Your question" placeholder="How does this affect my work?" required><button>Ask</button><p class="a" role="status"></p></form></details>`:''}<a href="${n[4]}" target="_blank" rel="noopener">Read source</a></article>`;
+const pages=Math.max(1,Math.ceil(shown.length/PER));page=Math.min(page,pages-1);
+$('list').innerHTML=shown.slice(page*PER,(page+1)*PER).map(card).join('');
+$('pager').innerHTML=pages>1?`<button id="pv" ${page?'':'disabled'}>Previous</button><span>Page ${page+1} of ${pages}</span><button id="nx" ${page<pages-1?'':'disabled'}>Next</button>`:'';
 }
-$('q').oninput=e=>{query=e.target.value.trim().toLowerCase();drawNews()};
-$('list').onclick=e=>{if(e.target.classList.contains('kw')){filter=e.target.textContent;drawNews()}};
-$('filters').onclick=e=>{if(e.target.tagName==='BUTTON'){filter=e.target.textContent;$('fbox').open=false;drawNews()}};
+$('q').oninput=e=>{query=e.target.value.trim().toLowerCase();page=0;drawNews()};
+$('pager').onclick=e=>{const b=e.target.closest('button');if(!b)return;page+=b.id==='nx'?1:-1;drawNews();$('q').scrollIntoView()};
+$('list').onclick=e=>{if(e.target.classList.contains('kw')){filter=e.target.textContent;page=0;drawNews()}};
+$('filters').onclick=e=>{if(e.target.tagName==='BUTTON'){filter=e.target.textContent;page=0;$('fbox').open=false;drawNews()}};
 $('learn').innerHTML=paths.map((p,i)=>`<section class="path"><h2>${p[0]}</h2><p>Practice in ${p[1]}</p><progress id="p${i}" max="${p[2].length}" aria-label="${p[0]} progress"></progress>${p[2].map((s,j)=>`<label><input type="checkbox" data-k="${i}-${j}" ${done[i+'-'+j]?'checked':''}><span>${s}</span></label>`).join('')}</section>`).join('');
 function progress(){paths.forEach((p,i)=>$('p'+i).value=p[2].filter((_,j)=>done[i+'-'+j]).length)}
 $('learn').onchange=e=>{done[e.target.dataset.k]=e.target.checked;try{localStorage.setItem('done',JSON.stringify(done))}catch(x){}progress()};
