@@ -100,12 +100,19 @@ def courses(cutoff):
         except Exception as ex:
             print(f'skip {source}: {ex}', file=sys.stderr)
     out.sort(key=lambda c: -c['ts'])
-    return out[:30]
+    return out
 
 
 def main():
     cutoff = datetime.now(timezone.utc) - timedelta(days=DAYS)
     v, c = videos(cutoff), courses(cutoff)
+    for x in c:
+        if not x['summary']:
+            real = un.gdecode(x['url']) if 'news.google.com' in x['url'] else x['url']
+            if real:
+                x['url'] = real
+                x['summary'] = un.meta_desc(real)
+    v, c = [x for x in v if x['summary']], [x for x in c if x['summary']][:30]
     for x in v + c:
         del x['ts']
     Path(__file__).with_name('learn.json').write_text(json.dumps({'updated': datetime.now().strftime('%-d %B %Y'), 'videos': v, 'courses': c}, ensure_ascii=False, indent=1))

@@ -205,11 +205,6 @@ def group(items):
         else:
             out.append(it)
             toks.append(t)
-    for o in out:
-        if o['gnews']:
-            pubs = [o['publisher']] + [a['source'] for a in o.get('also', [])]
-            pubs = list(dict.fromkeys(p for p in pubs if p))
-            o['summary'] = 'Covered by ' + ', '.join(pubs[:3]) + (f' and {len(pubs) - 3} more' if len(pubs) > 3 else '') + '.' if pubs else o['title']
     # News-search sources are noisy: keep only each query's best stories (most covered, then most relevant).
     best = {}
     for o in out:
@@ -217,6 +212,44 @@ def group(items):
             best.setdefault(o['source'], []).append(o)
     drop = {id(o) for lst in best.values() for o in sorted(lst, key=lambda o: (-len(o.get('also', [])), -o['rel'], -o['ts']))[PER_SEARCH:]}
     return [o for o in out if id(o) not in drop]
+
+
+GUA={'User-Agent':'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/120 Safari/537.36'}
+def gdecode(url):
+    try:
+        return _gdecode(url)
+    except Exception:
+        return ''
+
+
+def _gdecode(url):
+    gid=urllib.parse.urlparse(url).path.rsplit('/',1)[-1]
+    page=urllib.request.urlopen(urllib.request.Request(f'https://news.google.com/rss/articles/{gid}',headers=GUA),timeout=20).read().decode('utf8','ignore')
+    sg=re.search(r'data-n-a-sg="([^"]+)"',page);ts=re.search(r'data-n-a-ts="([^"]+)"',page)
+    if not(sg and ts):return ''
+    inner=json.dumps(["garturlreq",[["X","X",["X","X"],None,None,1,1,"US:en",None,1,None,None,None,None,None,0,1],"X","X",1,[1,1,1],1,1,None,0,0,None,0],gid,ts.group(1),sg.group(1)])
+    body=urllib.parse.urlencode({'f.req':json.dumps([[["Fbv4je",inner,None,"generic"]]])}).encode()
+    r=urllib.request.Request('https://news.google.com/_/DotsSplashUi/data/batchexecute',data=body,headers={**GUA,'Content-Type':'application/x-www-form-urlencoded;charset=UTF-8'})
+    t=urllib.request.urlopen(r,timeout=20).read().decode('utf8','ignore')
+    m=re.search(r'garturlres\\",\\"(https?:[^"\\]+)',t)
+    return m.group(1).replace('\\u0026','&') if m else ''
+
+
+def meta_desc(url):
+    # Fallback summary: the page's own description tag.
+    try:
+        req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 DesignAITracker/1.0'})
+        page = urllib.request.urlopen(req, timeout=15).read(400000).decode('utf-8', 'ignore')
+        for m in re.finditer(r'<meta\b[^>]*>', page, re.I):
+            tag = m.group(0)
+            if re.search(r'(?:name|property)=["\'](?:og:|twitter:)?description["\']', tag, re.I):
+                c = re.search(r'content=(?:"([^"]*)"|\'([^\']*)\')', tag, re.I)
+                d = clean(c.group(1) or c.group(2)) if c else ''
+                if len(d) >= 40:
+                    return fit(d, 200)
+    except Exception:
+        pass
+    return ''
 
 
 def fetch_article(url, cache):
@@ -329,8 +362,16 @@ def main():
                 rel = relevance(title, text)
                 if not (AI.search(blob) and matched) or rel < (6 if source in GENERAL_SOURCES else 3):
                     continue
+                resolved = not gnews
+                if gnews:
+                    time.sleep(1)
+                    real = gdecode(link)
+                    if real:
+                        if real in seen:
+                            continue
+                        link, resolved = real, True
                 seen.add(link)
-                if not gnews and len(text) < 1500:
+                if resolved and len(text) < 1500:
                     text = fetch_article(link, art_cache) or text
                 sents = sentences(text)
                 score = sum(len(KW_RE[k].findall(blob)) > 2 or bool(KW_RE[k].search(title)) for k in matched) + 2 * bool(HIGH.search(title)) + len(matched)
@@ -356,6 +397,10 @@ def main():
     ARTICLE_FILE.write_text(json.dumps({u: t for u, t in art_cache.items() if u in live}, ensure_ascii=False))
     items = group(items)
     items.sort(key=lambda i: -i['ts'])
+    for i in items:
+        if not i['summary']:
+            i['summary'] = meta_desc(i['url'])
+    items = [i for i in items if i['summary']]
     items = apply_ai(items[:MAX_ITEMS])
     for i in items:
         for k in ('ts', 'rel', 'size', 'gnews', '_text', 'publisher'):
