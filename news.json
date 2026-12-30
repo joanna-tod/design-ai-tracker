@@ -1,0 +1,227 @@
+{
+ "updated": "30 December 2026",
+ "keywords": [
+  "Figma",
+  "Adobe",
+  "Firefly",
+  "Photoshop",
+  "Canva",
+  "Framer",
+  "Webflow",
+  "Midjourney",
+  "Claude",
+  "ChatGPT",
+  "Gemini",
+  "Copilot",
+  "agent",
+  "prompt",
+  "generative",
+  "prototype",
+  "design system",
+  "UX",
+  "UI",
+  "accessibility"
+ ],
+ "items": [
+  {
+   "date": "29 Dec",
+   "source": "The Verge",
+   "title": "Claude’s office suite is a logical step toward workplace slopification",
+   "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not…",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+   "keywords": [
+    "Claude"
+   ],
+   "priority": "high",
+   "points": [
+    "Claude's version of Google Docs makes perfect sense.",
+    "If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the…"
+   ],
+   "why": "Worth a look: it touches the AI tools or workflows designers use.",
+   "tryIt": "Read the source and note one thing to test in your next project."
+  },
+  {
+   "date": "29 Dec",
+   "source": "The Verge",
+   "title": "Anthropic removes Claude feature that silently scanned your devices",
+   "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users'…",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+   "keywords": [
+    "Claude"
+   ],
+   "priority": "high",
+   "points": [
+    "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following…"
+   ],
+   "why": "Worth a look: it touches the AI tools or workflows designers use.",
+   "tryIt": "Read the source and note one thing to test in your next project."
+  },
+  {
+   "date": "29 Dec",
+   "source": "UX Collective",
+   "title": "Decoding the future: The evolution of human experience",
+   "summary": "What happens when ubiquitous intelligence expands what we can experience, what we can create, and what we can imagine? A Few Beats Ahead ·…",
+   "url": "https://uxdesign.cc/decoding-the-future-the-evolution-of-human-experience-8f37310356b5?source=rss----138adf9c44c---4",
+   "keywords": [
+    "Midjourney",
+    "Claude",
+    "ChatGPT",
+    "Gemini",
+    "agent"
+   ],
+   "priority": "medium",
+   "points": [
+    "What happens when ubiquitous intelligence expands what we can experience, what we can create, and what we can imagine?",
+    "A Few Beats Ahead · kobewan × OpenAI, AI-generated, 2026 At the end of the first Decoding the Future , I mentioned that I’d been experimenting with ChatGPT as…"
+   ],
+   "why": "Good background on how AI is changing design work.",
+   "tryIt": "Read the source and note one thing to test in your next project."
+  },
+  {
+   "date": "29 Dec",
+   "source": "UX Collective",
+   "title": "I wrote my own AI syllabus. Here’s what the second half taught me.",
+   "summary": "Two live AI demos, evals, and new respect for every teacher who ever planned a lesson for me When my last article went up in late October,…",
+   "url": "https://uxdesign.cc/i-wrote-my-own-ai-syllabus-heres-what-the-second-half-taught-me-a07173be3b2d?source=rss----138adf9c44c---4",
+   "keywords": [
+    "Figma",
+    "Claude",
+    "Gemini",
+    "agent",
+    "prompt"
+   ],
+   "priority": "medium",
+   "points": [
+    "Two live AI demos, evals, and new respect for every teacher who ever planned a lesson for me When my last article went up in late October, I was three weeks…",
+    "It’s now the end of December."
+   ],
+   "why": "Good background on how AI is changing design work.",
+   "tryIt": "Read the source and note one thing to test in your next project."
+  },
+  {
+   "date": "27 Dec",
+   "source": "TechCrunch",
+   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+   "keywords": [
+    "Gemini"
+   ],
+   "priority": "medium",
+   "points": [
+    "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety."
+   ],
+   "why": "Good background on how AI is changing design work.",
+   "tryIt": "Read the source and note one thing to test in your next project."
+  },
+  {
+   "date": "27 Dec",
+   "source": "UX Collective",
+   "title": "The danger of delegating UX research synthesis to AI",
+   "summary": "Why even factually accurate AI-generated summaries can mislead product teams, and how to safeguard the reasoning behind their decisions. A…",
+   "url": "https://uxdesign.cc/the-danger-of-delegating-ux-research-synthesis-to-ai-d743f4f0b51e?source=rss----138adf9c44c---4",
+   "keywords": [
+    "generative",
+    "UX",
+    "accessibility"
+   ],
+   "priority": "medium",
+   "points": [
+    "Why even factually accurate AI-generated summaries can mislead product teams, and how to safeguard the reasoning behind their decisions.",
+    "A coherent synthesis can conceal the complexity of the evidence from which it was constructed."
+   ],
+   "why": "Good background on how AI is changing design work.",
+   "tryIt": "Read the source and note one thing to test in your next project."
+  },
+  {
+   "date": "26 Dec",
+   "source": "Creative Bloq",
+   "title": "Adobe spent the year upsetting creatives... but finally I think they've got it right",
+   "summary": "After a year of cramming AI into everything, it gave us a feature people actually wanted.",
+   "url": "https://www.creativebloq.com/features/adobe-spent-the-year-upsetting-creatives-but-finally-i-think-theyve-got-it-right",
+   "keywords": [
+    "Adobe"
+   ],
+   "priority": "medium",
+   "points": [
+    "After a year of cramming AI into everything, it gave us a feature people actually wanted."
+   ],
+   "why": "Good background on how AI is changing design work.",
+   "tryIt": "Read the source and note one thing to test in your next project."
+  },
+  {
+   "date": "25 Dec",
+   "source": "UX Collective",
+   "title": "A product manager’s 24 reflections on 2026",
+   "summary": "and why I had to learn to trust my stupid meat brain 2026 — harness engineering, spec driven development, persistence, agentic…",
+   "url": "https://uxdesign.cc/a-product-managers-24-reflections-on-2026-7f9a01c1eadd?source=rss----138adf9c44c---4",
+   "keywords": [
+    "Claude",
+    "agent",
+    "UX"
+   ],
+   "priority": "medium",
+   "points": [
+    "and why I had to learn to trust my stupid meat brain 2026 — harness engineering, spec driven development, persistence, agentic misalignment, connectors,…",
+    "And all of it landing as I was also going through some big changes, hanging up my individual contributor status as a product manager and becoming a…"
+   ],
+   "why": "Good background on how AI is changing design work.",
+   "tryIt": "Read the source and note one thing to test in your next project."
+  },
+  {
+   "date": "25 Dec",
+   "source": "UX Collective",
+   "title": "Human-led is a losing brand",
+   "summary": "The tool gets you the competent version. The hour that makes it good is the part nobody can download. Your clients are building their own…",
+   "url": "https://uxdesign.cc/human-led-is-a-losing-brand-85f27e10cbf8?source=rss----138adf9c44c---4",
+   "keywords": [
+    "Figma",
+    "Claude",
+    "prompt",
+    "generative",
+    "prototype"
+   ],
+   "priority": "medium",
+   "points": [
+    "The tool gets you the competent version.",
+    "The hour that makes it good is the part nobody can download."
+   ],
+   "why": "Good background on how AI is changing design work.",
+   "tryIt": "Read the source and note one thing to test in your next project."
+  },
+  {
+   "date": "24 Dec",
+   "source": "TechCrunch",
+   "title": "Popular to-do app Things now works with ChatGPT and Claude",
+   "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+   "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+   "keywords": [
+    "Claude",
+    "ChatGPT"
+   ],
+   "priority": "high",
+   "points": [
+    "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things."
+   ],
+   "why": "Worth a look: it touches the AI tools or workflows designers use.",
+   "tryIt": "Read the source and note one thing to test in your next project."
+  },
+  {
+   "date": "24 Dec",
+   "source": "UX Collective",
+   "title": "Good enough for whom?",
+   "summary": "We usually measure enough against our own constraints. The people using the work measure it against what they had before. The old window…",
+   "url": "https://uxdesign.cc/good-enough-for-whom-bdfeab70dd3a?source=rss----138adf9c44c---4",
+   "keywords": [
+    "UX"
+   ],
+   "priority": "medium",
+   "points": [
+    "We usually measure enough against our own constraints.",
+    "The people using the work measure it against what they had before."
+   ],
+   "why": "Good background on how AI is changing design work.",
+   "tryIt": "Read the source and note one thing to test in your next project."
+  }
+ ]
+}

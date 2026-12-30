@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Design AI tracker</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg">
+<link rel="apple-touch-icon" href="icon.svg">
+<meta name="theme-color" content="#3b2fd9">
+<meta name="claude:search" content="A tracker for AI design tool news with step-by-step learning paths. Read dated updates with sources, filter them, and tick off practice steps to follow your progress. Also a design AI news feed or learning roadmap.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#eef0ff;--card:#fff;--ink:#17153b;--mute:#5a587a;--pop:#3b2fd9;--on:#fff;--hi:#ffd84d;color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#13122b;--card:#1f1d40;--ink:#f0efff;--mute:#b1afd3;--pop:#a9a2ff;--on:#13122b;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#13122b;--card:#1f1d40;--ink:#f0efff;--mute:#b1afd3;--pop:#a9a2ff;--on:#13122b;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 'Bricolage Grotesque',system-ui,sans-serif}
+main{max-width:640px;margin:auto;padding:24px 16px 48px}
+h1{font-size:2.6rem;line-height:1;margin:0 0 8px;font-weight:800}
+h2{font-size:1.15rem;margin:0 0 4px}
+p{margin:4px 0;color:var(--mute)}
+nav,.filters{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0 12px}
+button{font:inherit;border:2px solid var(--pop);background:none;color:var(--ink);border-radius:99px;padding:6px 16px;cursor:pointer}
+button[aria-pressed=true]{background:var(--pop);color:var(--on)}
+article,section.path{background:var(--card);border-radius:14px;padding:16px;margin-bottom:12px}
+a{color:var(--pop)}
+small{color:var(--mute)}
+progress{width:100%;height:10px;accent-color:var(--pop)}
+label{display:flex;gap:12px;padding:10px 0;cursor:pointer}
+input{width:22px;height:22px;flex:none;accent-color:var(--pop)}
+input:checked+span{text-decoration:line-through;color:var(--mute)}
+input.q,textarea{width:100%;height:auto;font:inherit;padding:10px;border-radius:10px;border:2px solid var(--pop);background:var(--card);color:var(--ink);margin:8px 0}
+.a{white-space:pre-wrap}
+button{min-height:44px;font-weight:500}
+button:active{transform:scale(.97)}
+button:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--pop);outline-offset:3px}
+button:disabled{opacity:.5;cursor:wait}
+nav{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;padding:4px;background:var(--card);border-radius:14px;position:sticky;top:calc(env(safe-area-inset-top,0px) + 4px);z-index:2}
+nav button{border:0;border-radius:10px}
+.filters button{border-width:1px;padding:4px 18px}
+.filters button[aria-pressed=true]::before{content:'✓ '}
+#up,form button{width:100%;background:var(--pop);color:var(--on);border-radius:12px}
+summary{min-height:44px;display:flex;align-items:center;justify-content:space-between;margin-top:8px;padding:8px 14px;border-radius:10px;background:var(--bg);cursor:pointer;font-weight:500;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:'+';font-size:1.4rem;color:var(--pop)}
+details[open]>summary::after{content:'−'}
+article>a,.path p a{display:inline-flex;align-items:center;min-height:44px}
+.tag{display:inline-block;border:1px solid var(--mute);border-radius:6px;padding:2px 8px;font-size:.85rem;margin-bottom:6px}
+.tag.hot{background:var(--hi);border-color:var(--hi);color:#17153b;font-weight:800}
+#fbox>summary{background:var(--card)}
+#fbox{position:relative}
+#fbox .filters{position:absolute;top:100%;left:0;right:0;z-index:5;flex-direction:column;flex-wrap:nowrap;gap:2px;max-height:50vh;overflow-y:auto;margin:6px 0 0;padding:6px;background:var(--card);border:1px solid var(--mute);border-radius:12px;box-shadow:0 8px 24px #0005}
+#fbox:not([open]) .filters{display:none}
+#fbox .filters button{border:0;border-radius:8px;text-align:left;flex:none}
+#fbox[open]::before{content:'';position:fixed;inset:0;z-index:3;background:#0007}
+#fbox>summary{position:relative;z-index:4;border:2px solid var(--pop);border-radius:12px;padding:8px 16px}
+#fbox>summary::after,#fbox[open]>summary::after{content:'';width:8px;height:8px;border:solid var(--pop);border-width:0 2px 2px 0;transform:rotate(45deg)}
+#fbox[open]>summary::after{transform:rotate(225deg)}
+#fbox .filters{border:0;border-radius:16px;padding:8px;max-height:60vh;box-shadow:0 16px 40px #0007}
+#fbox .mh{margin:8px 12px 2px;font-size:.85rem}
+#fbox .mh~.mh{border-top:1px solid #8886;padding-top:10px}
+#fbox .filters button{display:flex;justify-content:space-between;align-items:center;color:var(--ink);background:none;padding:8px 12px}
+#fbox .filters button::before{content:none}
+#fbox .filters button:hover{background:var(--bg)}
+#fbox .filters button[aria-pressed=true]{background:var(--bg);font-weight:800}
+#fbox .filters button[aria-pressed=true]::after{content:'✓';color:var(--pop)}
+.kws{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0}.kw{min-height:0;padding:2px 12px;font-size:.8rem;border-width:1px}#kwbar{margin:0 0 12px}#q{border-radius:99px;padding:8px 16px}
+</style>
+</head>
+<body>
+<main>
+<h1>Design AI tracker</h1>
+<p id="upd">News checked on 29 December 2026.</p>
+<nav>
+<button id="bn" aria-pressed="true">News</button>
+<button id="bl" aria-pressed="false">Learn</button>
+<button id="bs" aria-pressed="false">Sites</button>
+</nav>
+<div id="news"><button id="up" hidden>Get today’s news</button><p id="st" role="status"></p><details id="fbox"><summary id="fsum">Filter: All</summary><div class="filters" id="filters"></div></details><div style="height:12px"></div><input id="q" class="q" type="search" placeholder="Search or pick a keyword" aria-label="Search news"><div id="kwbar" class="filters"></div><div id="list"></div></div>
+<div id="learn" hidden></div>
+<div id="sites" hidden></div>
+</main>
+<script>
+const news=[
+['16 Dec','Figma','Figma’s agent comes to Slack','Mention @Figma in a thread to act on team feedback.','https://releases.fru.dev/releases/figma-2026-12-15-figjam-specs-and-slides-now-in-chatgpt'],
+['16 Dec','Adobe','Adobe adds an AI off switch','Photoshop and Lightroom users can turn off all generative AI features.','https://weandthecolor.com/the-year-in-review-the-biggest-design-news-in-2026/214007'],
+['15 Dec','Figma','Figma agent gets December upgrades','More control over how the agent works on your canvas.','https://humbldesign.io/blog/figma-ai-design'],
+['15 Dec','Figma','Figma canvases work inside ChatGPT','Teams can work with FigJam, Specs and Slides there.','https://releases.fru.dev/releases/figma-2026-12-15-figjam-specs-and-slides-now-in-chatgpt'],
+['14 Dec','UI','Claude Design moves into Claude','You can now start a design in a normal Claude conversation.','https://arrow-ai.us/blog/ai-news-december-2026/'],
+['9 Dec','Images','Midjourney version 9 is the default','Worth rerunning your favorite prompts to compare results.','https://dtailstudio.com/blog/best-ai-tools-designers-december-2026'],
+['8 Dec','Images','Google launches Nano Banana 3','A new image model focused on precise creation and editing.','https://medium.com/@davidakpovi/ai-news-week-of-december-7-13-2026-d85cc48077c8'],
+['8 Dec','Graphics','Canva launches Cora','A creative assistant that builds designs with editable text, images and colors.','https://medium.com/@davidakpovi/ai-news-week-of-december-7-13-2026-d85cc48077c8'],
+['Dec','Adobe','Firefly adds experimental tools','Adobe Labs (beta) lets you try early features.','https://helpx.adobe.com/firefly/web/whats-new/new-features/whats-new.html'],
+['18 Nov','Figma','Figma image tools give more options','Get several results from one prompt and compare them.','https://humbldesign.io/blog-posts/figma-ai-design'],
+['10 Nov','Adobe','Adobe MAX brings AI assistants','New agents and tools across Firefly and Creative Cloud apps.','https://www.wasimshaikh.com/blog/adobe-max-2026-firefly-ai-assistant-partner-models-local-mcp']];
+const paths=[
+['Image generation','Midjourney or Nano Banana',['Write one prompt with subject, style, light and framing','Make 4 variations, changing only one thing each time','Edit part of an image without regenerating all of it','Build a 6-image moodboard in one consistent style']],
+['UI and prototypes','Figma agent or Claude Design',['Describe one app screen: user, goal and content','Ask for 3 layout options and note why one wins','Fix spacing, type and contrast yourself','Make it clickable and test it with one person']],
+['Brand graphics','Canva or Adobe Firefly',['Write a short brand brief: colors, type and tone','Generate a social post and edit every text layer','Resize it into 3 formats','Check usage rights before publishing anything']],
+['Figma basics','Figma',['Design one screen using frames and auto layout','Turn a button into a reusable component','Ask the Figma agent for another design direction','Make a clickable prototype in Figma Make or on the canvas']],
+['Adobe basics','Photoshop and Firefly',['Remove an object with Generative Fill','Change the lighting with Relight','Generate a background in Firefly','Compare your result with the original and fix the edges']]];
+const $=id=>document.getElementById(id);
+let done={};try{done=JSON.parse(localStorage.getItem('done'))||{}}catch(e){}
+let filter='All',query='';
+const level=n=>({high:'Learn',medium:'Good to know',low:'Skip'})[ux[n[2]][0]]||'Good to know';
+const long={
+'Figma’s agent comes to Slack':['Teams often discuss design changes in chat and then copy them into Figma by hand. Now you can mention @Figma in a thread and ask it to act on that feedback.','For UX work, the risk is that casual comments become changes too quickly. Decide what counts as approved feedback, work on a copy or branch, and check the result against your user research.'],
+'Figma agent gets December upgrades':['The update includes glass effects, model and effort controls, finding and importing skills, prompt queuing, memory, video attachments and tagging the agent in comments.','Video attachments are useful for showing motion you want as a reference. Skills and memory can help keep output consistent, but still check spacing, states and contrast yourself.'],
+'Figma canvases work inside ChatGPT':['FigJam, Specs, Slides and design canvases can now be used within ChatGPT, so planning and design can sit closer together.','Check your company’s data rules before connecting client files.'],
+'Claude Design moves into Claude':['You can start from a prompt or a static mockup and get a shareable interactive prototype. Exports include PDF, PPTX and HTML, and work can be handed to Claude Code.','Treat the first result as a draft. Test the flow with users and add empty, loading and error states.'],
+'Google launches Nano Banana 3':['Google presents it as its most precise image model so far, with layer-by-layer editing.','In product design it suits illustrations and mockup imagery. Keep interface text and components in your design tool.'],
+'Figma image tools give more options':['Make image and Edit image can return several versions from a single prompt.','Compare them inside the real layout, checking crop, text legibility and consistency with your brand.'],
+'Adobe MAX brings AI assistants':['At the 10 November event, Adobe expanded its AI assistant in Firefly, with a plan mode, model choice and saved brand preferences.','Firefly Graph chains AI models and Adobe tools into repeatable workflows. Much of this is beta, so test before using it in production.']};
+const ux={
+'Figma’s agent comes to Slack':['high','Feedback can turn into design changes faster, so agree who approves them.','Test it on a copy of a file with three real comments.'],
+'Adobe adds an AI off switch':['low','Mostly relevant if a client or employer restricts generative AI.','Check your project’s AI rules.'],
+'Figma agent gets December upgrades':['high','This affects daily work: clearer instructions and saved context can reduce repeat prompting.','Save your design system rules as a skill and test it on one screen.'],
+'Figma canvases work inside ChatGPT':['medium','Helpful if your team already plans and writes there.','Turn a short user flow into a FigJam diagram.'],
+'Claude Design moves into Claude':['high','A quick way to explore flows and prototypes before detailed design.','Prototype one onboarding flow and check it for accessibility.'],
+'Midjourney version 9 is the default':['low','Useful for moodboards and visuals, less for interface layout.','Rerun one moodboard prompt and compare.'],
+'Google launches Nano Banana 3':['medium','Layered editing can help with mockup images and illustrations.','Make a hero image, then change just one element.'],
+'Canva launches Cora':['low','Better for marketing graphics than product UI.','Try it for a launch post for your app.'],
+'Firefly adds experimental tools':['low','Experimental features, so avoid relying on them for client work.','Test Expand video on a short demo clip.'],
+'Figma image tools give more options':['medium','Faster comparison of placeholder and product images.','Generate 4 avatar or hero options and test them in your layout.'],
+'Adobe MAX brings AI assistants':['medium','Watch Firefly Builder, since it targets prototyping. It is still a private beta.','Try Relight on a product photo you use in a mockup.']};
+const points={
+'Adobe adds an AI off switch':['In Photoshop 28.1, untick the generative AI box in Preferences.','Illustrator and InDesign follow in January, Premiere and After Effects in spring.'],
+'Claude Design moves into Claude':['The separate design site has closed.','It is on every plan, including Free. Using your own design system needs a paid plan.'],
+'Midjourney version 9 is the default':['New prompts now use version 9 unless you choose another.','Compare it with your older results before client work.'],
+'Google launches Nano Banana 3':['Images can be edited layer by layer.','It is also rolling out in Google Search to signed-in adults where AI Mode is supported.'],
+'Canva launches Cora':['It builds designs element by element, so you can edit without starting over.','It suggests templates as you type, and template creators are paid when theirs are used.'],
+'Figma’s agent comes to Slack':['You can ask it to apply thread feedback to a linked file.','Review its changes before you share them.'],
+'Figma agent gets December upgrades':['Adds model and effort controls, memory and prompt queuing.','You can import skills and tag the agent in comments.'],
+'Figma canvases work inside ChatGPT':['Figma Design, FigJam, Slides and Specs can be used there.','Useful for working with your team without switching apps.'],
+'Firefly adds experimental tools':['Try Remix prompt and Generate camera angles.','Also includes Blend looks and Expand video.'],
+'Figma image tools give more options':['Ask for 2, 4 or 6 options from one prompt.','You can run one prompt across up to 3 image models.'],
+'Adobe MAX brings AI assistants':['Photoshop gets Relight and Generative Restyle.','Firefly Builder, a prototyping tool, is in private beta.','Previews let outside AI agents work in Photoshop, Illustrator, Premiere and After Effects.']};
+function when(d){const p=d.match(/(\d*)\s*([A-Z][a-z]{2})/);if(!p)return 0;const now=new Date(),x=new Date(`${p[2]} ${p[1]||1}, ${now.getFullYear()}`);if(x-now>172800000)x.setFullYear(x.getFullYear()-1);return +x||0}
+function drawNews(){news.sort((a,b)=>when(b[0])-when(a[0]));
+$('fsum').textContent='Filter: '+new DOMParser().parseFromString(filter,'text/html').body.textContent;
+$('filters').innerHTML=[['How important',['All','Learn','Good to know','Skip']],['Topic',[...new Set(news.map(n=>n[1]))]]].map(([h,l])=>`<p class="mh">${h}</p>`+l.map(f=>`<button aria-pressed="${f===filter}">${f}</button>`).join('')).join('');
+$('list').innerHTML=news.filter(n=>(filter==='All'||n[1]===filter||level(n)===filter)&&(!query||(n[2]+' '+n[3]+' '+(kws[n[2]]||[]).join(' ')).toLowerCase().includes(query))).map(n=>`<article><span class="tag ${ux[n[2]][0]==='high'?'hot':''}">${level(n)}</span> <small>${n[0]}, ${n[1]}</small><h2>${n[2]}</h2><p>${n[3]}</p>${(kws[n[2]]||[]).length?`<p class="kws">${kws[n[2]].map(k=>`<button class="kw">${k}</button>`).join('')}</p>`:''}<details><summary>Key points for UX/UI</summary><ul>${points[n[2]].map(k=>`<li>${k}</li>`).join('')}</ul><p><b>Why:</b> ${ux[n[2]][1]}</p><p><b>Try this:</b> ${ux[n[2]][2]}</p></details>${long[n[2]]?`<details><summary>Read more</summary>${long[n[2]].map(t=>`<p>${t}</p>`).join('')}</details>`:''}${ai?`<details><summary>Ask AI about this</summary><form data-i="${news.indexOf(n)}"><input class="q" aria-label="Your question" placeholder="How does this affect my work?" required><button>Ask</button><p class="a" role="status"></p></form></details>`:''}<a href="${n[4]}" target="_blank" rel="noopener">Read source</a></article>`).join('');
+}
+$('q').oninput=e=>{query=e.target.value.trim().toLowerCase();drawNews()};
+$('kwbar').onclick=$('list').onclick=e=>{if(e.target.classList.contains('kw')){$('q').value=query=e.target.textContent.toLowerCase();drawNews()}};
+$('filters').onclick=e=>{if(e.target.tagName==='BUTTON'){filter=e.target.textContent;$('fbox').open=false;drawNews()}};
+$('learn').innerHTML=paths.map((p,i)=>`<section class="path"><h2>${p[0]}</h2><p>Practice in ${p[1]}</p><progress id="p${i}" max="${p[2].length}" aria-label="${p[0]} progress"></progress>${p[2].map((s,j)=>`<label><input type="checkbox" data-k="${i}-${j}" ${done[i+'-'+j]?'checked':''}><span>${s}</span></label>`).join('')}</section>`).join('');
+function progress(){paths.forEach((p,i)=>$('p'+i).value=p[2].filter((_,j)=>done[i+'-'+j]).length)}
+$('learn').onchange=e=>{done[e.target.dataset.k]=e.target.checked;try{localStorage.setItem('done',JSON.stringify(done))}catch(x){}progress()};
+const sites={
+'Design news':[['It’s Nice That','itsnicethat.com'],['Creative Bloq','creativebloq.com'],['Creative Boom','creativeboom.com'],['Dezeen','dezeen.com'],['Designboom','designboom.com'],['Core77','core77.com'],['PRINT','printmag.com'],['Communication Arts','commarts.com'],['Brand New','underconsideration.com/brandnew'],['WE AND THE COLOR','weandthecolor.com'],['Fast Company Design','fastcompany.com/co-design']],
+'UX and web':[['Smashing Magazine','smashingmagazine.com'],['UX Collective','uxdesign.cc'],['Nielsen Norman Group','nngroup.com'],['UX Magazine','uxmag.com'],['Codrops','tympanus.net/codrops'],['Awwwards','awwwards.com'],['Muzli','muz.li']],
+'AI and tool makers':[['Figma Blog','figma.com/blog'],['Adobe Blog','blog.adobe.com'],['Canva Newsroom','canva.com/newsroom'],['Google Design','design.google'],['The Verge AI','theverge.com/ai-artificial-intelligence'],['TechCrunch AI','techcrunch.com/category/artificial-intelligence'],['The Rundown AI','therundown.ai'],['Ben’s Bites','bensbites.com']]};
+const more={
+'Inspiration and portfolios':'Behance|behance.net,Dribbble|dribbble.com,Abduzeedo|abduzeedo.com,SiteInspire|siteinspire.com,Godly|godly.website,Land-book|land-book.com,Mobbin|mobbin.com,Page Flows|pageflows.com,Lapa Ninja|lapa.ninja,One Page Love|onepagelove.com,httpster|httpster.net,Minimal Gallery|minimal.gallery,CSS Design Awards|cssdesignawards.com,The FWA|thefwa.com,Savee|savee.it,Designspiration|designspiration.com',
+'Branding, type and print':'BP&O|bpando.org,The Dieline|thedieline.com,Packaging of the World|packagingoftheworld.com,Fonts In Use|fontsinuse.com,I Love Typography|ilovetypography.com,Typewolf|typewolf.com,Logo Design Love|logodesignlove.com,LogoLounge|logolounge.com,D&AD|dandad.org,Type Directors Club|oneclub.org',
+'Product and UX learning':'UX Planet|uxplanet.org,Laws of UX|lawsofux.com,Interaction Design Foundation|interaction-design.org,UX Matters|uxmatters.com,Boxes and Arrows|boxesandarrows.com,A List Apart|alistapart.com,CSS-Tricks|css-tricks.com,web.dev|web.dev,Mind the Product|mindtheproduct.com,Designlab Blog|designlab.com/blog,UsabilityGeek|usabilitygeek.com,Webdesigner Depot|webdesignerdepot.com',
+'Architecture, product and visual culture':'ArchDaily|archdaily.com,Archinect|archinect.com,Yanko Design|yankodesign.com,Design Milk|design-milk.com,Wallpaper|wallpaper.com,Dwell|dwell.com,Colossal|thisiscolossal.com,Creative Review|creativereview.co.uk,Eye Magazine|eyemagazine.com,Motionographer|motionographer.com,Stash|stashmedia.tv,80 Level|80.lv',
+'More AI news':'MIT Technology Review|technologyreview.com,VentureBeat|venturebeat.com,Ars Technica AI|arstechnica.com/ai,Wired AI|wired.com/tag/artificial-intelligence,The Decoder|the-decoder.com,TLDR|tldr.tech,Product Hunt|producthunt.com,Hugging Face Blog|huggingface.co/blog,Google AI Blog|blog.google/technology/ai,OpenAI News|openai.com/news,Anthropic News|anthropic.com/news,Midjourney Updates|midjourney.com/updates',
+'More tool blogs':'Framer Blog|framer.com/blog,Webflow Blog|webflow.com/blog,Sketch Blog|sketch.com/blog,Penpot Blog|penpot.app/blog,Spline|spline.design,Runway|runwayml.com,Recraft|recraft.ai,Kittl Blog|kittl.com/blog,Lovable Blog|lovable.dev/blog,Affinity|affinity.studio,Blender News|blender.org/news,InVideo Blog|invideo.io/blog'};
+Object.assign(more,{
+'UI patterns and inspiration':'Collect UI|collectui.com,Refero|refero.design,Nicelydone|nicelydone.club,SaaSframe|saasframe.io,Landingfolio|landingfolio.com,SaaS Landing Page|saaslandingpage.com,UI Sources|uisources.com,Dark Design|dark.design,Footer|footer.design,Navbar Gallery|navbar.gallery,Bento Grids|bentogrids.com,Call to Inspiration|calltoinspiration.com,UI Garage|uigarage.net,Curated Design|curated.design,Screenlane|screenlane.com',
+'Design systems':'Material Design|m3.material.io,Apple HIG|developer.apple.com/design,Fluent|fluent2.microsoft.design,Carbon|carbondesignsystem.com,Polaris|polaris.shopify.com,Atlassian|atlassian.design,Ant Design|ant.design,Lightning|lightningdesignsystem.com,GOV.UK|design-system.service.gov.uk,USWDS|designsystem.digital.gov,Primer|primer.style,Base Web|baseweb.design,Design Systems Repo|designsystemsrepo.com,Component Gallery|component.gallery,Storybook|storybook.js.org',
+'Components and UI kits':'shadcn/ui|ui.shadcn.com,Radix|radix-ui.com,Chakra UI|chakra-ui.com,MUI|mui.com,Headless UI|headlessui.com,Tailwind CSS|tailwindcss.com,Untitled UI|untitledui.com,UI8|ui8.net,Figma Community|figma.com/community,Aceternity UI|ui.aceternity.com,Magic UI|magicui.design,Uiverse|uiverse.io,daisyUI|daisyui.com',
+'Icons, images and motion':'Lucide|lucide.dev,Phosphor|phosphoricons.com,Heroicons|heroicons.com,Feather|feathericons.com,Noun Project|thenounproject.com,Iconify|iconify.design,unDraw|undraw.co,Storyset|storyset.com,Humaaans|humaaans.com,Open Peeps|openpeeps.com,Unsplash|unsplash.com,Pexels|pexels.com,LottieFiles|lottiefiles.com,Rive|rive.app',
+'Color and fonts':'Coolors|coolors.co,Adobe Color|color.adobe.com,Realtime Colors|realtimecolors.com,Color Hunt|colorhunt.co,Google Fonts|fonts.google.com,Fontshare|fontshare.com,Fontpair|fontpair.co,Type Scale|typescale.com,Happy Hues|happyhues.co,uiGradients|uigradients.com,Khroma|khroma.co,Adobe Fonts|fonts.adobe.com',
+'Accessibility':'W3C WAI|w3.org/WAI,WebAIM|webaim.org,A11y Project|a11yproject.com,Deque|deque.com,Stark|getstark.co,Who Can Use|whocanuse.com,Inclusive Components|inclusive-components.design,Accessible Colors|accessible-colors.com,WAVE|wave.webaim.org',
+'Research and product':'Maze|maze.co,UserTesting|usertesting.com,Dovetail|dovetail.com,Optimal Workshop|optimalworkshop.com,Hotjar|hotjar.com,Lenny’s Newsletter|lennysnewsletter.com,SVPG|svpg.com,Baymard|baymard.com,GoodUI|goodui.org,Growth.Design|growth.design,Department of Product|departmentofproduct.com,Useberry|useberry.com',
+'Courses and practice':'DesignCode|designcode.io,Coursera|coursera.org,Refactoring UI|refactoringui.com,Checklist Design|checklist.design,UX Tools|uxtools.co,ADPList|adplist.org,Daily UI|dailyui.co,Frontend Mentor|frontendmentor.io,UX Design Institute|uxdesigninstitute.com,Toools.design|toools.design'});
+Object.assign(more,{
+'Prototyping tools':'Axure|axure.com,ProtoPie|protopie.io,Origami|origami.design,Principle|principleformac.com,Balsamiq|balsamiq.com,Whimsical|whimsical.com,Miro|miro.com,Lunacy|icons8.com/lunacy,UXPin|uxpin.com,Zeplin|zeplin.io',
+'No-code and site builders':'Bubble|bubble.io,Softr|softr.io,Glide|glideapps.com,Wix Studio|wix.com/studio,Squarespace|squarespace.com,Readymag|readymag.com,Cargo|cargo.site,Carrd|carrd.co,v0|v0.app,Bolt|bolt.new',
+'AI design tools':'Uizard|uizard.io,Visily|visily.ai,Google Stitch|stitch.withgoogle.com,Magic Patterns|magicpatterns.com,Subframe|subframe.com,Leonardo|leonardo.ai,Ideogram|ideogram.ai,Krea|krea.ai,Magnific|magnific.com,Dzine|dzine.ai',
+'Mockups':'Mockup World|mockupworld.co,Mockuuups|mockuuups.studio,Shots|shots.so,Rotato|rotato.app,LS Graphics|ls.graphics,Artboard Studio|artboard.studio,Screely|screely.com,Previewed|previewed.app,Ray.so|ray.so,Cleanmock|cleanmock.com',
+'More icons and illustrations':'Flaticon|flaticon.com,Icons8|icons8.com,Tabler Icons|tabler.io/icons,Remix Icon|remixicon.com,Iconoir|iconoir.com,Blush|blush.design,DrawKit|drawkit.com,Absurd Design|absurd.design,ManyPixels|manypixels.co/gallery,Pixabay|pixabay.com',
+'More fonts':'Font Squirrel|fontsquirrel.com,DaFont|dafont.com,Velvetyne|velvetyne.fr,League of Moveable Type|theleagueofmoveabletype.com,Uncut|uncut.wtf,Pangram Pangram|pangrampangram.com,Klim|klim.co.nz,Commercial Type|commercialtype.com,MyFonts|myfonts.com,Use and Modify|usemodify.com',
+'Communities':'r/userexperience|reddit.com/r/userexperience,r/UI_Design|reddit.com/r/UI_Design,UX Stack Exchange|ux.stackexchange.com,Layers|layers.to,Contra|contra.com,Friends of Figma|friends.figma.com,IxDA|ixda.org,AIGA|aiga.org,UXPA|uxpa.org,Hacker News|news.ycombinator.com',
+'Jobs and portfolios':'We Work Remotely|weworkremotely.com,Working Not Working|workingnotworking.com,Authentic Jobs|authenticjobs.com,Wellfound|wellfound.com,Remote OK|remoteok.com,Cofolios|cofolios.com,Bestfolios|bestfolios.com,Semplice|semplice.com,Adobe Portfolio|portfolio.adobe.com,UXfolio|uxfol.io',
+'Reading and listening':'99% Invisible|99percentinvisible.org,Design Better|designbetterpodcast.com,UI Breakfast|uibreakfast.com,UX Movement|uxmovement.com,UX Myths|uxmyths.com,Built for Mars|builtformars.com,UX Writing Hub|uxwritinghub.com,Deceptive Patterns|deceptive.design,Designers Italia|designers.italia.it,Little Big Details|littlebigdetails.com',
+'Code for designers':'MDN|developer.mozilla.org,CodePen|codepen.io,Josh W. Comeau|joshwcomeau.com,Every Layout|every-layout.dev,Modern CSS|moderncss.dev,GSAP|gsap.com,Motion|motion.dev,Three.js|threejs.org,Can I Use|caniuse.com,Utopia|utopia.fyi'});
+for(const g in more)sites[g]=more[g].split(',').map(x=>x.split('|'));
+$('sites').innerHTML=Object.entries(sites).map(([g,l])=>`<section class="path"><h2>${g}</h2>${l.map(s=>`<p><a href="https://${s[1]}" target="_blank" rel="noopener">${s[0]}</a></p>`).join('')}</section>`).join('');
+function tab(t){[['news','bn'],['learn','bl'],['sites','bs']].forEach(([v,b])=>{$(v).hidden=v!==t;$(b).setAttribute('aria-pressed',v===t)})}
+$('bn').onclick=()=>tab('news');$('bl').onclick=()=>tab('learn');$('bs').onclick=()=>tab('sites');
+let ai=null;const kws={};
+const esc=t=>String(t).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+function add(list){[...list].reverse().forEach(x=>{const t=esc(x.title);if(!/^https:\/\//.test(x.url)||points[t])return;points[t]=x.points.map(esc);kws[t]=(x.keywords||[]).map(esc);ux[t]=[esc(x.priority),esc(x.why),esc(x.tryIt)];news.unshift([esc(x.date),esc(x.source||'New'),t,esc(x.summary),esc(x.url)])})}
+let saved=[];try{saved=JSON.parse(localStorage.getItem('fresh'))||[];add(saved)}catch(e){saved=[]}
+$('list').onsubmit=async e=>{e.preventDefault();const f=e.target,n=news[f.dataset.i],out=f.querySelector('.a'),b=f.querySelector('button');b.disabled=true;out.textContent='Thinking…';
+try{const r=await ai(`You help a UX/UI designer. Answer briefly in plain text, in the language of the question. Search the web if needed, and say if something is unknown.\nArticle: ${n[2]}. ${n[3]} Notes: ${points[n[2]].join(' ')} Source: ${n[4]}\nQuestion: ${f.querySelector('.q').value}`,{webSearch:true,cache:false,onText:({text})=>out.textContent=text});out.textContent=r.text}catch(x){out.textContent='No answer this time. Please try again in a moment.'}b.disabled=false};
+$('up').onclick=async()=>{const b=$('up');b.disabled=true;$('st').textContent='Searching. This can take a minute.';
+try{const list=await ai.json(`Today is ${new Date().toDateString()}. Search the web for the most important news from the last few days for a UX/UI designer (AI design tools, Figma, Adobe). Use your own words. Reply with only a JSON array of up to 5 items: {"title","date":"like 29 Dec","summary","points":[2 strings],"priority":"high if it teaches a skill a UX/UI designer should learn such as design systems in Figma, medium if only good to know, low for business, money, stock or executive news","why","tryIt","url":"https source you found"}. Skip these: ${news.map(n=>n[2]).join('; ')}`,{webSearch:true,cache:false});const before=news.length;add(list);try{localStorage.setItem('day',new Date().toDateString())}catch(e){}saved=list.concat(saved).slice(0,30);try{localStorage.setItem('fresh',JSON.stringify(saved))}catch(e){}filter='All';drawNews();$('st').textContent=news.length>before?'Added '+(news.length-before)+' new stories.':'Nothing new found.'}catch(x){$('st').textContent='Could not get news. Please try again later.'}b.disabled=false};
+document.addEventListener('click',e=>{if(e.target.isConnected&&(e.target===$('fbox')||!$('fbox').contains(e.target)))$('fbox').open=false});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')$('fbox').open=false});
+drawNews();progress();
+fetch('news.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(j=>{if(!j)return;add(j.items);$('kwbar').innerHTML=(j.keywords||[]).map(k=>`<button class="kw">${esc(k)}</button>`).join('');$('upd').textContent='News updated '+j.updated+' from the sites in the Sites tab.';drawNews()}).catch(()=>{});
+window.claude?.use('sample').then(s=>{if(s){ai=s;$('up').hidden=false;drawNews();let tried;const check=()=>{const d=new Date().toDateString();let last;try{last=localStorage.getItem('day')}catch(e){}if(!document.hidden&&last!==d&&tried!==d&&!$('up').disabled){tried=d;$('up').click()}};check();document.addEventListener('visibilitychange',check);setInterval(check,3600000)}});
+if('serviceWorker'in navigator&&location.protocol!=='file:')navigator.serviceWorker.register('sw.js');
+</script>
+</body>
+</html>
