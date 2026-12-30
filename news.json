@@ -25,6 +25,24 @@
  "items": [
   {
    "date": "30 Dec",
+   "source": "Medium UX",
+   "title": "Product design with AI: my ways of working were in my sessions all along",
+   "summary": "I asked Claude to read back through my past sessions and tell me how I work. Continue reading on Muzli - Design Inspiration »",
+   "url": "https://medium.muz.li/product-design-with-ai-my-ways-of-working-were-in-my-sessions-all-along-236fbc3d1456?source=rss------ux_design-5",
+   "keywords": [
+    "Claude"
+   ],
+   "priority": "medium",
+   "points": [
+    "I asked **Claude** to read back through my past sessions and tell me how I work.",
+    "Continue reading on Muzli - Design Inspiration »"
+   ],
+   "why": "AI assistants are quickly becoming part of design research and prototyping.",
+   "tryIt": "Run **one real task** (a flow, a copy edit, a prototype) and note what you had to fix.",
+   "long": []
+  },
+  {
+   "date": "30 Dec",
    "source": "Midjourney",
    "title": "An enthusiast created a 3D city in Blender using Claude from a single image. Midjourney",
    "summary": "An enthusiast named @daimajinart transformed a single Midjourney-generated image into a full-fledged 3D city in Blender using the Claude neural network.",
@@ -67,19 +85,14 @@
    ],
    "also": [
     {
-     "source": "TechRadar",
-     "title": "How to use Adobe Firefly to level-up your AI image generation",
-     "url": "https://www.techradar.com/pro/software-services/how-to-use-adobe-firefly-to-level-up-your-ai-image-generation"
+     "source": "SmartCompany",
+     "title": "Four ways creators can use Adobe Firefly’s image and video AI tools in 2027",
+     "url": "https://www.smartcompany.com.au/partner-content/four-ways-creators-can-use-adobe-fireflys-image-and-video-ai-tools-in-2027/"
     },
     {
      "source": "TechRadar",
      "title": "How to bring AI video generation into a professional video workflow with Adobe Firefly",
      "url": "https://www.techradar.com/pro/software-services/how-to-bring-ai-video-generation-into-a-professional-video-workflow-with-adobe-firefly"
-    },
-    {
-     "source": "SmartCompany",
-     "title": "Four ways creators can use Adobe Firefly’s image and video AI tools in 2027",
-     "url": "https://www.smartcompany.com.au/partner-content/four-ways-creators-can-use-adobe-fireflys-image-and-video-ai-tools-in-2027/"
     },
     {
      "source": "CNET",
@@ -89,7 +102,12 @@
     {
      "source": "TechRepublic",
      "title": "Adobe Firefly vs Runway: Which Is Better in 2026?",
-     "url": "https://www.techrepublic.com/article/adobe-firefly-vs-runway/"
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE05V2dVVmVWTmEwcFlNT05yUjlpMFBIM2FNMDdydHExMkhLZGJWblZfaVNaNnRRLUxFWGxpZGtyZ3dvVWE0Wm94Q0J5cnVsSThIc2F4dkFNV0gtRWM1a0ZoZDVvcVZVOE8yZlF1aC1n?oc=5"
+    },
+    {
+     "source": "TechRadar",
+     "title": "How to use Adobe Firefly to level-up your AI image generation",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONW9famxWWnpxQ2tYYXE2bzhCczhwZlpQd0R2OGxCMEEzVVNrTUJDcWdlekltMDI2WmJ2U2RaalVYUmRBQjFLbFU4ejF0b3FfMXZoN0tROVJVZHVOWlhVTGNZVzBFd3U3ak8xODhwMTE3ZXRqSjNsYXVodnd3Y3JLWXFlUDlWc2xBRWRDOXp0cTBRMlhiV1Z6elRVdlFJcVlrR0txMHlJcjBnWE11MEE?oc=5"
     }
    ]
   },
@@ -212,27 +230,6 @@
    "long": [
     "(Photo: AI-generated illustration) As a **UX** practitioner, I have seen the gains in research efficiency firsthand. To be clear, this is not an argument against using AI in UX research, nor does it assume that human researchers are inherently more reliable. “Synthesis” is four jobs hiding behind one word Verifying what users said and determining what it means require different forms of judgment.",
     "(Photo: AI-generated illustration) In product teams, what is commonly referred to as research synthesis often spans four distinct activities: extracting evidence from research materials, identifying patterns and relationships across that evidence, interpreting what those patterns mean, and determining which findings should influence product decisions. The four layers of research synthesis require distinct evaluation criteria, different forms of AI assistance, and corresponding human responsibilities. (Photo: Original exhibit by the author) While these activities are interdependent, their outputs require different forms of evaluation."
-   ]
-  },
-  {
-   "date": "27 Dec",
-   "source": "Google Design",
-   "title": "Best AI for UI Design (2026): 5 Tools, One Brief, Tested",
-   "summary": "The best AI for UI design depends on what you want back, and we have the screenshots to show why.",
-   "url": "https://felloai.com/best-ai-for-ui-design/",
-   "keywords": [
-    "UI"
-   ],
-   "priority": "medium",
-   "points": [
-    "One told us its screen met WCAG AA contrast , and its dark-mode button measures **2.80**:1 , well under the 4.5:1 that standard requires.",
-    "We ran it on 2 November **2026** , in a fresh session for each tool, between about 13:40 and 14:20 Central European Time."
-   ],
-   "why": "It shows how AI is changing design work.",
-   "tryIt": "Read the source and pick **one idea** to test in your next project.",
-   "long": [
-    "We gave five tools one identical brief for an iPhone home screen: ChatGPT , Claude Design , Gemini Canvas , Google Stitch and Figma Make . Most of the pages ranking for this question come from companies that sell a **UI** design tool, and four of them put their own product on top. It also gives you the brief, so you can rerun the test on whatever you already pay for.",
-    "Ask GPT, Claude and Gemini the same question and compare the answers. Ask GPT, Claude and Gemini the same question and compare the answers. The best AI for **UI** design for most people is Claude Design , because it hands back an editable design rather than a picture."
    ]
   },
   {
@@ -415,19 +412,9 @@
      "url": "https://www.redsharknews.com/adobe-photoshop-lightroom-generative-ai-off-switch"
     },
     {
-     "source": "Digital Boom",
-     "title": "Adobe Adds a Switch to Turn Off Generative AI in Photoshop",
-     "url": "https://adigitalboom.com/news/photoshop-turn-off-generative-ai/"
-    },
-    {
      "source": "Yahoo Tech",
      "title": "Adobe will allow Photoshop and Lightroom users to turn off generative AI if they want",
      "url": "https://tech.yahoo.com/ai/meta-ai/articles/adobe-allow-photoshop-lightroom-users-103236518.html"
-    },
-    {
-     "source": "gHacks",
-     "title": "Photoshop 28.1 and Lightroom Let Users Turn Off Generative AI Features With One Setting",
-     "url": "https://www.ghacks.net/2026/12/23/photoshop-lightroom-turn-off-generative-ai/"
     },
     {
      "source": "PetaPixel",
@@ -448,6 +435,11 @@
      "source": "PCMag",
      "title": "Adobe Photoshop, Lightroom Get AI Toggle: Here’s How to Turn AI Off",
      "url": "https://www.pcmag.com/news/adobe-photoshop-lightroom-get-ai-toggle-heres-how-to-turn-ai-off"
+    },
+    {
+     "source": "gHacks",
+     "title": "Photoshop 28.1 and Lightroom Let Users Turn Off Generative AI Features With One Setting",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYVBFWWljVXJsX2lHQklsR0NQcUdvTUNHZzZkUkE2NFpSUmVtMXVGcTZ6cUMxYzljVVNHdFFXOEI2Z2tLT2p5ZHVXb0lKSTVZQmFCb1ZqbUVxV1dsSkdYeGVUWnRFazBXTk5xSDV1dmZLbVFxcXlrZWYySksyeTd5NzIydw?oc=5"
     },
     {
      "source": "MacRumors",
@@ -570,34 +562,6 @@
      "source": "marketech apac",
      "title": "Canva gives its AI a creative role with the launch of ‘Cora’",
      "url": "https://marketech-apac.com/canva-gives-its-ai-a-creative-role-with-the-launch-of-cora/"
-    }
-   ]
-  },
-  {
-   "date": "19 Dec",
-   "source": "Canva",
-   "title": "Canva AI Features: Capabilities, Pricing, and What G2 Users Say",
-   "summary": "Your buyers are comparing you right now – see where you stand. Learn about our contributor guidelines, process, and timeline.",
-   "url": "https://learn.g2.com/canva-ai-features",
-   "keywords": [
-    "Canva"
-   ],
-   "priority": "medium",
-   "points": [
-    "**Canva** also earns 93% for both Customization and Image Quality in G2’s Winter **2027** Grid® Report for AI Image Generators.",
-    "I evaluated **Canva**’s AI features using 540 AI-related G2 reviews from December **2025** to December 2026, G2’s Winter 2027 Grid® Reports, and Canva’s official documentation."
-   ],
-   "why": "It shows how AI is changing design work.",
-   "tryIt": "Read the source and pick **one idea** to test in your next project.",
-   "long": [
-    "**Canva** AI helps users create designs, draft copy, generate images, and edit visuals without leaving Canva. This guide covers Canva’s AI features, common workflows, pricing, and when upgrading makes sense. I used the Grid Reports to benchmark feature satisfaction and Canva’s documentation to verify access, pricing, usage limits, and controls.",
-    "**Canva**’s core AI features include Magic Design, AI presentations, Magic Write, Magic Media, Dream Lab, Background Remover, Magic Eraser, Magic Edit, Magic Expand, Magic Resize, and Magic Switch. Together, they help users start, refine, and adapt creative assets. Magic Design turns a brief into an editable first layout."
-   ],
-   "also": [
-    {
-     "source": "PetaPixel",
-     "title": "Canva Now Lets Users Turn Off Generative AI Features",
-     "url": "https://petapixel.com/2026/11/19/canva-now-lets-users-turn-off-generative-ai-features/"
     }
    ]
   },
@@ -867,11 +831,6 @@
    ],
    "also": [
     {
-     "source": "TechRadar",
-     "title": "Canva launches end-to-end Cora AI as a successor to Canva AI 2.0, and it's 95% cheaper to run",
-     "url": "https://www.techradar.com/pro/canva-launches-end-to-end-cora-ai-as-a-successor-to-canva-ai-2-0-and-its-95-percent-cheaper-to-run"
-    },
-    {
      "source": "Small Business Trends",
      "title": "Canva Launches Advanced AI Model Craft for Enhanced Image Generation",
      "url": "https://smallbiztrends.com/canva-launches-advanced-ai-model-craft-for-enhanced-image-generation/"
@@ -921,6 +880,49 @@
    ]
   },
   {
+   "date": "8 Dec",
+   "source": "Canva",
+   "title": "Canva launches Cora, a conversational AI that orchestrates end-to-end visual design projects",
+   "summary": "Canva today launches Cora , the intelligent agent at the heart of its reimagined AI strategy.",
+   "url": "https://diginomica.com/canva-launches-cora-conversational-ai-orchestrates-end-end-visual-design-projects",
+   "keywords": [
+    "Canva"
+   ],
+   "priority": "medium",
+   "points": [
+    "As a result, Cora generates designs at up to **16x** lower cost than frontier models, he adds.",
+    "**Canva** today launches Cora , the intelligent agent at the heart of its reimagined AI strategy."
+   ],
+   "why": "It shows how AI is changing design work.",
+   "tryIt": "Read the source and pick **one idea** to test in your next project.",
+   "long": [
+    "The refresh is a big step forward from the AI capabilities launched and then put on hold earlier this year, after demand outstripped what the vendor could afford to deliver at the time. Cora provides a conversational agent experience, similar to ChatGPT or Claude, combined with a deep knowledge of visual design and all of the capabilities of **Canva**'s suite of creative tools. Some of the components behind Cora are enhancements to the AI capabilities launched earlier this year, but the breakthrough came just last month, according to co-Founder and CEO Melanie Perkins, when Canva shipped a new set of editing APIs and an updated harness for Canva Code, which creates working code from plain-language prompts.",
+    "We believe you shouldn't have to be a master prompt engineer to be able to create a design, and so with Cora, you can just say what you need, and it takes care of the rest. To help users create professional-looking designs that are a cut above what they can typically produce with generic foundation model agents such as ChatGPT, Claude and Gemini, Cora offers a vast library of design templates they can pick as a starting point. Where designs have been created by people within the **Canva** ecosystem, the platform includes a mechanism for compensating those original creators for their work."
+   ],
+   "also": [
+    {
+     "source": "TechRadar",
+     "title": "Canva launches end-to-end Cora AI as a successor to Canva AI 2.0, and it's 95% cheaper to run",
+     "url": "https://www.techradar.com/pro/canva-launches-end-to-end-cora-ai-as-a-successor-to-canva-ai-2-0-and-its-95-percent-cheaper-to-run"
+    },
+    {
+     "source": "FoneArena.com",
+     "title": "Canva introduces Cora AI assistant for creating entire design projects",
+     "url": "https://www.fonearena.com/blog/498354/canva-cora-ai-assistant-design-projects.html"
+    },
+    {
+     "source": "The Mac Observer",
+     "title": "Canva Launches Cora, a New AI Design Agent That Can Build Entire Projects",
+     "url": "https://www.macobserver.com/news/canva-launches-cora-a-new-ai-design-agent-that-can-build-entire-projects/"
+    },
+    {
+     "source": "YourStory.com",
+     "title": "Canva launches Cora, an AI agent that can design almost anything",
+     "url": "https://yourstory.com/ai-story/canva-launches-cora-an-ai-agent-that-can-design-almost-anything-"
+    }
+   ]
+  },
+  {
    "date": "9 Dec",
    "source": "Canva",
    "title": "Canva unveils AI design agent Cora as AI users surpass 80 million",
@@ -958,19 +960,9 @@
      "url": "https://www.digitaltrends.com/computing/canvas-new-cora-ai-agent-can-create-edit-and-manage-entire-design-projects-for-you/"
     },
     {
-     "source": "The Mac Observer",
-     "title": "Canva Launches Cora, a New AI Design Agent That Can Build Entire Projects",
-     "url": "https://www.macobserver.com/news/canva-launches-cora-a-new-ai-design-agent-that-can-build-entire-projects/"
-    },
-    {
      "source": "AFP.com",
      "title": "Canva Unveils Cora: A Breakthrough in Creative AI",
      "url": "https://www.afp.com/en/external-communications/canva-unveils-cora-breakthrough-creative-ai"
-    },
-    {
-     "source": "YourStory.com",
-     "title": "Canva launches Cora, an AI agent that can design almost anything",
-     "url": "https://yourstory.com/ai-story/canva-launches-cora-an-ai-agent-that-can-design-almost-anything-"
     },
     {
      "source": "Business Wire",
@@ -980,7 +972,7 @@
     {
      "source": "MLQ.ai",
      "title": "Canva launches Cora, an AI design agent it says runs at 90% lower cost",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTDJ2LUVsT3J6dHJ2ZkRBakhnUzQxWUhOTlNVQXQ3RS1HMmNMYWhEMmgyR2t2dW1PT1c3UERYaEl5a0lIVFQ1dVN1anNJQ1IwUzN4Z1k4UllBQ25yVk5LLWlraXgzNkxDX3JUMEYzSlZxY0l4OUhpMDcwRUZLRWxFS3hCRXd4d0t3cTZ1dkk1MlVoazF4cDZsU0x1dHd6ZndhMlZjUnNJdV9ZMmpkM1Bzb3N5QlB0ampEdFNRZ1ZoVlpvX29GUkE?oc=5"
+     "url": "https://mlq.ai/news/canva-launches-cora-a-unified-ai-design-agent-built-to-run-at-over-90-lower-cost-after-pausing-canva-ai-20/"
     }
    ]
   },
@@ -1380,6 +1372,40 @@
    ]
   },
   {
+   "date": "19 Nov",
+   "source": "Canva",
+   "title": "Canva adds a switch that turns off most of its generative AI tools",
+   "summary": "Free and Pro users get the master toggle under Profile, Settings, Permissions, while Magic Write, Dream Lab and Canva Code go dark.",
+   "url": "https://startupfortune.com/canva-adds-a-switch-that-turns-off-most-of-its-generative-ai-tools/",
+   "keywords": [
+    "Canva",
+    "generative"
+   ],
+   "priority": "medium",
+   "points": [
+    "**Canva** announced on Thursday, November 19, two new controls for Free and Pro users: a master toggle that hides its **generative** AI features across the app.",
+    "**Canva** built both controls 'after listening to our community, with many telling us they wanted a simple way to switch off **generative** AI.' The company also said it will…"
+   ],
+   "why": "It shows how AI is changing design work.",
+   "tryIt": "Read the source and pick **one idea** to test in your next project.",
+   "long": [
+    "Background Remover and Magic Grab stay active, and **Canva** didn't say how many users it expects to opt out. Canva has built its brand on AI design tools, and it now lets you hide them. If you use it for work, check what the switch actually removes before you tell your team it's gone.",
+    "The master switch sits under Profile, then Settings, then Permissions, labelled 'Enable **generative** AI features.' Turn it off and the tools disappear from the editor. That includes Magic Write, Magic Design, Magic Layers, Magic Edit, Dream Lab, **Canva** Code and AI Shapes, per the list 9to5Mac and other outlets compiled from Canva's announcement. Background Remover and Magic Grab, the tool that lets you pick an object in a photo and move it, keep working."
+   ],
+   "also": [
+    {
+     "source": "The Verge",
+     "title": "Canva adds an AI ‘off’ button",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1037126/canva-ai-features-off-button"
+    },
+    {
+     "source": "Fast Company",
+     "title": "Canva added an AI ‘kill switch’ to its tools",
+     "url": "https://www.fastcompany.com/91645826/canva-added-an-ai-kill-switch-to-its-tools"
+    }
+   ]
+  },
+  {
    "date": "6 Oct",
    "source": "Figma",
    "title": "Workflow lab: Staying in the flow with Figma’s agent",
@@ -1414,39 +1440,6 @@
      "source": "Figma",
      "title": "Workflow lab: Turning context into a plan with Specs and the Figma agent",
      "url": "https://www.figma.com/blog/workflow-lab-specs-and-the-figma-agent/"
-    }
-   ]
-  },
-  {
-   "date": "19 Nov",
-   "source": "Canva",
-   "title": "Canva Launches AI 'Off' Button Amid User Control Debate",
-   "summary": "Design platform adds toggle to disable generative AI features while keeping traditional tools. Canva just gave its 190 million users something tech companies rarely offer: the power to opt out of AI.",
-   "url": "https://www.techbuzz.ai/articles/canva-launches-ai-off-button-amid-user-control-debate",
-   "keywords": [
-    "Canva"
-   ],
-   "priority": "medium",
-   "points": [
-    "**Canva** just gave its 190 million users something tech companies rarely offer: the power to opt out of AI.",
-    "The move comes as creators increasingly push back against mandatory AI integration, though **Canva**'s keeping some AI features running regardless of what users choose."
-   ],
-   "why": "It shows how AI is changing design work.",
-   "tryIt": "Read the source and pick **one idea** to test in your next project.",
-   "long": [
-    "**Canva** is drawing a line in the sand on AI, but it's not quite where you'd expect. The design platform announced today it's letting users flip a switch to turn off its generative AI features, a rare concession in an industry that's been racing to cram AI into every corner of the user experience. The toggle disables what Canva calls its generative tools - the features that create new content from scratch.",
-    "For designers who've felt overwhelmed by AI suggestions or simply prefer traditional tools, it's a welcome escape hatch. The company's background remover and Magic Grab tool - which lets you pluck objects from images and reposition them - stay on regardless of your toggle preference. Just three weeks ago, **Canva** cut 22% of its workforce in what CEO Melanie Perkins called a company \"refound.\" That restructuring axed 1,271 jobs as Canva repositioned itself for what it sees as the next phase of design software."
-   ],
-   "also": [
-    {
-     "source": "Startup Daily",
-     "title": "Canva brings in AI f-off button for users",
-     "url": "https://www.startupdaily.net/topic/business/canva-brings-in-ai-f-off-button-for-users/"
-    },
-    {
-     "source": "The Verge",
-     "title": "Canva adds an AI ‘off’ button",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcE4xZV9mX2VDUGs5LVlMbWtKRjVocGl0NlJzaXhKTlJJLXdfeHlVQnN1MXBsRXdvZldTTnRwc0FCLUVfQ3Vra0ZGZ0hMbWRyQXdQY0JPdmk4N05hVTVZSmtaYkRSQm1LZnU1a0k0UVM4ZFBTN3JXSXY0NHBENXphaTdrWjE2U3lfeV9kQ0QzTXFyZw?oc=5"
     }
    ]
   },
