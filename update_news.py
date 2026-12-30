@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Fetch RSS/Atom feeds from the tracker's sites and write news.json."""
-import json, re, sys, time, html, urllib.request, urllib.parse
+import json, os, re, sys, time, html, urllib.request, urllib.parse
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
@@ -53,6 +53,21 @@ def relevance(title, text):
     score = sum((3 if r.search(title) else 0) + (1 if r.search(text) else 0) for r in DESIGN_RE)
     return score - 4 * bool(OFF_TOPIC.search(title))
 KW_RE = {k: re.compile(r'(?<!\w)' + re.escape(k) + r'(?!\w)', re.I) for k in KEYWORDS}
+AI_KEY = os.environ.get('AI_API_KEY', '')
+AI_URL = os.environ.get('AI_BASE_URL', 'https://api.openai.com/v1').rstrip('/')
+AI_MODEL = os.environ.get('AI_MODEL', 'gpt-4o-mini')
+AI_MAX_CALLS = int(os.environ.get('AI_MAX_CALLS', '40'))
+CACHE_FILE = Path(__file__).with_name('ai_cache.json')
+PROMPT = '''You write for a UX/UI designer who wants to stay current on AI in design.
+Using ONLY the article text given (never invent facts), reply with a JSON object:
+{"relevant": true/false (is it genuinely useful for a UX/UI designer? false for general tech or business news),
+ "importance": "high" or "medium" (high = changes how designers work, new feature/tool, or important research),
+ "summary": one plain sentence, max 140 characters,
+ "points": 3 short key points for high importance, 2 otherwise,
+ "why": one or two sentences on why it matters to a UX/UI designer,
+ "tryIt": one concrete action to try this week,
+ "long": for high importance only, 1-2 short paragraphs with more detail; otherwise []}
+Wrap the most important words or numbers in **double asterisks** in points, why, tryIt and long (2-4 per field). Plain language, no hype.'''
 NS = {'a': 'http://www.w3.org/2005/Atom', 'c': 'http://purl.org/rss/1.0/modules/content/'}
 
 
@@ -159,6 +174,47 @@ def group(items):
     return [o for o in out if id(o) not in drop]
 
 
+def ai_enrich(it, cache, calls):
+    # Replace the rule-based text with an AI-written version; results are cached per URL so each article is paid for once.
+    if it['url'] in cache:
+        return cache[it['url']]
+    if not AI_KEY or calls[0] >= AI_MAX_CALLS or it['size'] < 300:
+        return None
+    calls[0] += 1
+    body = json.dumps({'model': AI_MODEL, 'temperature': 0.3, 'response_format': {'type': 'json_object'},
+                       'messages': [{'role': 'system', 'content': PROMPT},
+                                    {'role': 'user', 'content': f"Title: {it['title']}\nSource: {it['source']}\n\n{it['_text']}"}]}).encode()
+    req = urllib.request.Request(AI_URL + '/chat/completions', body, {'Content-Type': 'application/json', 'Authorization': 'Bearer ' + AI_KEY})
+    try:
+        r = json.loads(urllib.request.urlopen(req, timeout=60).read())
+        res = json.loads(r['choices'][0]['message']['content'])
+        assert isinstance(res.get('points'), list) and res.get('why') and res.get('tryIt')
+    except Exception as ex:
+        print(f"AI skipped for {it['url']}: {ex}", file=sys.stderr)
+        return None
+    cache[it['url']] = res
+    return res
+
+
+def apply_ai(items):
+    cache = json.loads(CACHE_FILE.read_text()) if CACHE_FILE.exists() else {}
+    calls, out = [0], []
+    for it in items:
+        res = ai_enrich(it, cache, calls)
+        if res:
+            if res.get('relevant') is False:
+                continue
+            high = res.get('importance') == 'high'
+            it.update(priority='high' if high else 'medium', summary=str(res.get('summary') or it['summary'])[:160],
+                      points=[str(x) for x in res['points']][:4], why=('**Important:** ' if high else '') + str(res['why']),
+                      tryIt=str(res['tryIt']), long=[str(x) for x in (res.get('long') or [])][:2] if high else [], ai=True)
+        out.append(it)
+    live = {i['url'] for i in items}
+    CACHE_FILE.write_text(json.dumps({u: v for u, v in cache.items() if u in live}, ensure_ascii=False, indent=1))
+    print(f'AI wrote {calls[0]} new summaries' if AI_KEY else 'No AI_API_KEY: using rule-based text')
+    return out
+
+
 def main():
     cutoff = datetime.now(timezone.utc) - timedelta(days=DAYS)
     items, seen = [], set()
@@ -204,7 +260,7 @@ def main():
                 items.append({
                     'date': f'{d.day} {d.strftime("%b")}', 'ts': d.timestamp(), 'source': source,
                     'title': title, 'summary': clean(text, 140) or (f'Via {publisher}.' if publisher else title), 'url': link,
-                    'rel': rel, 'size': len(text), 'gnews': gnews,
+                    'rel': rel, 'size': len(text), '_text': text[:4000], 'gnews': gnews,
                     'keywords': matched[:5], 'priority': 'high' if high else 'medium',
                     'points': [bold(clean(p, 220 if high else 160), matched) for p in pts],
                     'why': ('**Important:** ' if high else '') + bold(why, matched),
@@ -215,8 +271,9 @@ def main():
             print(f'skip {source}: {ex}', file=sys.stderr)
     items = group(items)
     items.sort(key=lambda i: -i['ts'])
+    items = apply_ai(items[:MAX_ITEMS])
     for i in items:
-        for k in ('ts', 'rel', 'size', 'gnews'):
+        for k in ('ts', 'rel', 'size', 'gnews', '_text'):
             del i[k]
     out = {'updated': datetime.now().strftime('%-d %B %Y'), 'keywords': KEYWORDS, 'items': items[:MAX_ITEMS]}
     Path(__file__).with_name('news.json').write_text(json.dumps(out, ensure_ascii=False, indent=1))
