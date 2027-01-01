@@ -1,21 +1,29 @@
 {
- "updated": "31 December 2026",
+ "updated": "1 January 2027",
  "videos": [
   {
-   "title": "What's new in Lovable - November 2026",
-   "channel": "Lovable",
-   "date": "3 Dec",
-   "url": "https://www.youtube.com/watch?v=FDToS2E4r84",
-   "thumb": "https://i3.ytimg.com/vi/FDToS2E4r84/hqdefault.jpg",
-   "summary": "Here's what shipped in Lovable in November: visitor monitoring for your published apps, sharper dictation, a real audio player in chat, and 24 new connectors."
+   "title": "Turn Sketches and Low-Res Logos into Clean Vectors in Illustrator",
+   "channel": "Adobe Creative Cloud",
+   "date": "23 Dec",
+   "url": "https://www.youtube.com/watch?v=Izyt0UyiOIk",
+   "thumb": "https://i2.ytimg.com/vi/Izyt0UyiOIk/hqdefault.jpg",
+   "summary": "A rough sketch or a blurry client JPEG is all you need to start."
   },
   {
-   "title": "Stop upskilling in AI (Do this instead)",
-   "channel": "Mizko",
-   "date": "24 Nov",
-   "url": "https://www.youtube.com/watch?v=EbCa4s3Cik0",
-   "thumb": "https://i2.ytimg.com/vi/EbCa4s3Cik0/hqdefault.jpg",
-   "summary": "Today's video timestamps: 0:00 - I pushed myself to... Today I'm building and scaling a portfolio of businesses."
+   "title": "Lenne Chai on Starting, Trying, and Making (and Sometimes Failing) | Adobe Creative Cloud",
+   "channel": "Adobe Creative Cloud",
+   "date": "21 Dec",
+   "url": "https://www.youtube.com/watch?v=Qw-bpBaXl40",
+   "thumb": "https://i2.ytimg.com/vi/Qw-bpBaXl40/hqdefault.jpg",
+   "summary": "Get a peek into Lenne Chai’s artistic mindset and her philosophy of doing in this exclusive clip. Simply making, trying, and doing (and using Lightroom to do it)."
+  },
+  {
+   "title": "Vectorize Sketches Without Losing the Hand-Drawn Feel in Illustrator",
+   "channel": "Adobe Creative Cloud",
+   "date": "18 Dec",
+   "url": "https://www.youtube.com/watch?v=eExe5Qwpp9M",
+   "thumb": "https://i2.ytimg.com/vi/eExe5Qwpp9M/hqdefault.jpg",
+   "summary": "The hardest part of vectorizing a sketch is keeping the line quality you drew."
   }
  ],
  "courses": [
@@ -68,12 +76,12 @@
    "summary": "What does professional growth look like beyond the certificate?"
   },
   {
-   "title": "The Ultimate UI UX Tutorial for 2025",
-   "source": "Simplilearn.com",
-   "kind": "Guide",
-   "date": "20 Oct",
-   "url": "https://www.simplilearn.com/tutorials/ui-ux-tutorial",
-   "summary": "In this UI/UX career resources tutorial, we will be taking you through a journey which will form a strong base to kickstart your career as a UI/UX designer."
+   "title": "IIT Delhi opens applications for fourth batch of UX Design Thinking Certificate Programme",
+   "source": "Education Times",
+   "kind": "Course",
+   "date": "13 Oct",
+   "url": "https://www.educationtimes.com/news/iit-delhi-opens-applications-for-fourth-batch-of-ux-design-thinking-certificate-programme/articleshow/134910280.cms",
+   "summary": "The Indian Institute of Technology (IIT) Delhi has announced the launch of the fourth batch of its six-month certificate programme in 'Design Thinking for"
   },
   {
    "title": "IIT Delhi opens applications for UX design certificate programme; check eligibility, fees",

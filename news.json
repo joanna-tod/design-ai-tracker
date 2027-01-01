@@ -1,5 +1,5 @@
 {
- "updated": "31 December 2026",
+ "updated": "1 January 2027",
  "keywords": [
   "Figma",
   "Adobe",
@@ -25,28 +25,70 @@
  "items": [
   {
    "date": "31 Dec",
-   "source": "Medium UX",
-   "title": "Figma’s AI Agent Got 8 New Features. Here’s What Designers Should Know",
-   "summary": "What’s new in the Figma agent, who can use it, how the credits work, and which features are worth trying first.",
-   "url": "https://medium.com/@designedbydhirajm/figmas-ai-agent-got-8-new-features-here-s-what-designers-should-know-00ba65138d4b?source=rss------ux_design-5",
+   "source": "UX Collective",
+   "title": "Gems, games and guilt: my year of Duolingo",
+   "summary": "A UX designer gives a critical account of their first year using the Duolingo mobile app, sharing their thoughts on how the design balances learning with engagement.",
+   "url": "https://uxdesign.cc/gems-games-and-guilt-my-year-of-duolingo-dbb677a000bb?source=rss----138adf9c44c---4",
    "keywords": [
-    "Figma",
-    "agent"
+    "ChatGPT",
+    "prompt",
+    "UX",
+    "accessibility"
+   ],
+   "priority": "medium",
+   "points": [
+    "Vestibular disorders are one reason a person would turn animations off, and the Web Content **Accessibility** Guidelines include a success criterion for exactly this: **2.3.3**.",
+    "A Duolingo blog article that remains memorable for me was a May **2026** piece titled “ What Are the Most Common French Mistakes that Learners Make?"
+   ],
+   "why": "AI assistants are quickly becoming part of design research and prototyping.",
+   "tryIt": "Run **one real task** (a flow, a copy edit, a prototype) and note what you had to fix.",
+   "long": [
+    "First, the article appeared at a time when I was struggling with word order and offered an easy-to-remember acronym to help. Perhaps boosts should apply to a set number of lessons, however long the learner takes over them. Duolingo The problem I have with the perfection quests is that they arrive without warning and I cannot choose when my accuracy is tested.",
+    "That is a frustrating mindset to be pushed into, because learning should be the most important aspect, yet suddenly it is the game that puts the most pressure on me. I would relish Hard Mode as a test of my limits if there were no quest looming over it and no fear of performing the mental equivalent of an “ironic error”, a phenomenon where our chances of failure increase precisely because we are told not to fail. Alternatively, allow people to customise their quests for each of the three chests."
+   ]
+  },
+  {
+   "date": "31 Dec",
+   "source": "Medium UX",
+   "title": "Companies were killing UX long before AI came along",
+   "summary": "Lets think criticaly about what actualy impacts quality of design Continue reading on UX Anonymous »",
+   "url": "https://medium.com/ux-anonymous/companies-were-killing-ux-long-before-ai-came-along-2fc5277500be?source=rss------ux_design-5",
+   "keywords": [
+    "UX"
+   ],
+   "priority": "medium",
+   "points": [
+    "Lets think criticaly about what actualy impacts quality of design Continue reading on **UX** Anonymous »"
+   ],
+   "why": "It shows how AI is changing design work.",
+   "tryIt": "Read the source and pick **one idea** to test in your next project.",
+   "long": []
+  },
+  {
+   "date": "31 Dec",
+   "source": "UX Collective",
+   "title": "Beyond the interface: how AI is rewriting UX",
+   "summary": "From structure-based to intent-driven navigation: how UI components, patterns and user expectations are changing.",
+   "url": "https://uxdesign.cc/beyond-the-interface-how-ai-is-rewriting-ux-df8110a2cfc0?source=rss----138adf9c44c---4",
+   "keywords": [
+    "prompt",
+    "generative",
+    "UX",
+    "UI"
    ],
    "priority": "high",
    "points": [
-    "What’s new in the **Figma** **agent**, who can use it, how the credits work, and which features are worth trying first.",
-    "Continue reading on Medium »"
+    "With **generative** **UI** , a response can take the form of a card, table or editable form, built around the context of the request.",
+    "Follow me on Medium & LinkedIn to continue with me on my journey through **UX**/**UI** design more aware and accessible ❤ Beyond the interface: how AI is rewriting UX was originally published in UX Collective on Medium.",
+    "From structure-based to intent-driven navigation: how **UI** components, patterns and user expectations are changing.",
+    "A new interaction paradigm for **UX** AI is changing one of the basic assumptions behind UX design."
    ],
-   "why": "**Important:** **Figma** is where most of your files live, so changes here can alter your daily workflow.",
-   "tryIt": "Try it on a **copy of a real file** before using it on shared work.",
-   "long": [],
-   "also": [
-    {
-     "source": "Medium Figma",
-     "title": "Figma’s AI Agent Got 8 New Features. Here’s What Designers Should Know",
-     "url": "https://medium.com/@designedbydhirajm/figmas-ai-agent-got-8-new-features-here-s-what-designers-should-know-00ba65138d4b?source=rss------figma-5"
-    }
+   "why": "**Important:** Agents act on your files for you, so agree what they may change and who reviews it.",
+   "tryIt": "Give an agent **one small, reversible task** and review every change.",
+   "long": [
+    "That change is showing up in the interface itself. Familiar components are taking on new functions, while AI **UX** patterns are emerging to handle conversation, context and autonomy. How traditional **UI** components are evolving AI is reshaping user flows and giving familiar components new functions, states and behaviors.",
+    "Standard catalog navigation can sit alongside options tied to a specific need, such as “Help me choose.” A CTA on a product page can open an assistant with the product already in context, rather than a generic chat. Menus and CTAs New AI **UX** patterns As familiar components evolve, new patterns are emerging to help people work with systems whose behavior is not always predictable. Initial suggestions and follow-up questions make the blank input less daunting and help people understand what the assistant can do.",
+    "People should be able to see the context that shapes a response. Interactive outputs Designing the relationship: the changing role of the designer AI is changing how people interact with digital products and, more importantly, what they expect from them. Interaction designers now have a broader set of decisions to make ."
    ]
   },
   {
@@ -116,6 +158,39 @@
      "source": "TechRepublic",
      "title": "Adobe Firefly vs Runway: Which Is Better in 2026?",
      "url": "https://www.techrepublic.com/article/adobe-firefly-vs-runway/"
+    }
+   ]
+  },
+  {
+   "date": "30 Nov",
+   "source": "Midjourney",
+   "title": "What Is Midjourney? How to Use This AI Image Generator (2026)",
+   "summary": "Start your free trial with Shopify today—then use these resources to guide you through every step of the process. It's an AI tool that turns text prompts into images and video.",
+   "url": "https://www.shopify.com/blog/what-is-midjourney",
+   "keywords": [
+    "Midjourney"
+   ],
+   "priority": "medium",
+   "points": [
+    "Since it was introduced in **2022**, **Midjourney** has evolved, now offering a web interface that makes it easier for non-designers to use.",
+    "**Midjourney** is one of a handful of generative AI tools that turn plain-language text prompts into images and short video clips."
+   ],
+   "why": "It shows how AI is changing design work.",
+   "tryIt": "Read the source and pick **one idea** to test in your next project.",
+   "long": [
+    "See what it costs, its limits, and how to write better prompts. Even if only 10% of those images are good enough to test in-market, that’s still around 50 fresh ad variants a day, letting Ridge test more creative than any human design team could produce. Here’s how AI image generators like **Midjourney** work, and how you can use them in your business.",
+    "**Midjourney** is a generative AI tool that turns natural language prompts into images and video clips, letting you generate everything from simple line drawings to photorealistic, painterly, cinematic, surreal, and other aesthetic styles. Describe a scene—its style, lighting, composition—and Midjourney AI produces multiple image options matching your prompt, which you can then refine. AI tools like Midjourney can generate product mockups , visual ideas for marketing campaigns, banner ads , and social media graphics."
+   ],
+   "also": [
+    {
+     "source": "The Decoder",
+     "title": "Midjourney is back with a major V9 update to its AI image generator",
+     "url": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/"
+    },
+    {
+     "source": "TechRepublic",
+     "title": "Midjourney vs. Dall-E 2: Which AI Image Generator Is Better?",
+     "url": "https://www.techrepublic.com/fr/article/midjourney-vs-dall-e/"
     }
    ]
   },
@@ -241,99 +316,6 @@
    ]
   },
   {
-   "date": "27 Dec",
-   "source": "Google Design",
-   "title": "Best AI for UI Design (2026): 5 Tools, One Brief, Tested",
-   "summary": "The best AI for UI design depends on what you want back, and we have the screenshots to show why.",
-   "url": "https://felloai.com/best-ai-for-ui-design/",
-   "keywords": [
-    "UI"
-   ],
-   "priority": "medium",
-   "points": [
-    "One told us its screen met WCAG AA contrast , and its dark-mode button measures **2.80**:1 , well under the 4.5:1 that standard requires.",
-    "We ran it on 2 November **2026** , in a fresh session for each tool, between about 13:40 and 14:20 Central European Time."
-   ],
-   "why": "It shows how AI is changing design work.",
-   "tryIt": "Read the source and pick **one idea** to test in your next project.",
-   "long": [
-    "We gave five tools one identical brief for an iPhone home screen: ChatGPT , Claude Design , Gemini Canvas , Google Stitch and Figma Make . Most of the pages ranking for this question come from companies that sell a **UI** design tool, and four of them put their own product on top. It also gives you the brief, so you can rerun the test on whatever you already pay for.",
-    "Ask GPT, Claude and Gemini the same question and compare the answers. Ask GPT, Claude and Gemini the same question and compare the answers. The best AI for **UI** design for most people is Claude Design , because it hands back an editable design rather than a picture."
-   ]
-  },
-  {
-   "date": "26 Dec",
-   "source": "Creative Bloq",
-   "title": "Adobe spent the year upsetting creatives... but finally I think they've got it right",
-   "summary": "After a year of cramming AI into everything, it gave us a feature people actually wanted.",
-   "url": "https://www.creativebloq.com/features/adobe-spent-the-year-upsetting-creatives-but-finally-i-think-theyve-got-it-right",
-   "keywords": [
-    "Adobe"
-   ],
-   "priority": "medium",
-   "points": [
-    "Later that month, freelance photographers on assignment for The New York Times were told to steer clear of Photoshop **2027** .",
-    "If you've seen any communications from **Adobe** in the last year, whether that's promotional emails, ads on YouTube , webinars or its annual MAX event."
-   ],
-   "why": "**Adobe** tools often sit in production workflows, so check what is stable and what is beta.",
-   "tryIt": "Test the new feature on **one asset** and compare it with your usual process.",
-   "long": [
-    "Because on the one hand, **Adobe** tells me these AI tools are wildly popular, and I have no reason to doubt that. They tell me how they've spent years, maybe decades, mastering Adobe's software, often paying large sums for courses or online training. One designer there told CNET she \"could do without all the AI being shoved down our throats\".",
-    "Photoshop and Lightroom gained a checkbox in Preferences marked \"Enable generative AI features\". I think it's the smartest thing **Adobe** has done all year. Giving people a choice is always a good thing, and it does nothing to limit the choices of people who do wish to use AI."
-   ]
-  },
-  {
-   "date": "25 Dec",
-   "source": "UX Collective",
-   "title": "A product manager’s 24 reflections on 2026",
-   "summary": "And all of it landing as I was also going through some big changes, hanging up my individual contributor status as a product manager and becoming a manager/director.",
-   "url": "https://uxdesign.cc/a-product-managers-24-reflections-on-2026-7f9a01c1eadd?source=rss----138adf9c44c---4",
-   "keywords": [
-    "Claude",
-    "agent",
-    "UX"
-   ],
-   "priority": "medium",
-   "points": [
-    "and why I had to learn to trust my stupid meat brain **2026** — harness engineering, spec driven development, persistence, agentic misalignment, connectors, swarms.",
-    "If you liked this A product manager’s 48 reflections on **2025** The Accountability Gap The Relevance Trap A product manager’s 24 reflections on 2026 was originally…"
-   ],
-   "why": "AI assistants are quickly becoming part of design research and prototyping.",
-   "tryIt": "Run **one real task** (a flow, a copy edit, a prototype) and note what you had to fix.",
-   "long": [
-    "I suspect quite a few of us were playing with such AI setups privately but seeing it so openly discussed and used certainly set off panic waves in the product community to both understand what the heck this thing was and if it posed a threat to our **2026** roadmaps. These last two weeks before Christmas, I was deep in a run of strategy sessions for LeapSpace in 2027. I had gathered what every team wanted and why, fed it into my system, and then asked the natural question: so, what should we do?",
-    "Ironically in **2024** I wrote that an LLM “will always regress to a mean of generality”. And because the AI does such a good job of arguing, you question yourself at a fundamental level, and then you reason yourself out of the decision entirely, because you’re not sure you can trust yourself to make it. If you can’t say it simply, you don’t understand it."
-   ]
-  },
-  {
-   "date": "25 Dec",
-   "source": "UX Collective",
-   "title": "Human-led is a losing brand",
-   "summary": "The tool gets you the competent version. The hour that makes it good is the part nobody can download.",
-   "url": "https://uxdesign.cc/human-led-is-a-losing-brand-85f27e10cbf8?source=rss----138adf9c44c---4",
-   "keywords": [
-    "Figma",
-    "Claude",
-    "prompt",
-    "generative",
-    "prototype"
-   ],
-   "priority": "high",
-   "points": [
-    "He’s got the same models, can **prompt** them all day for free, get an outcome that sort of resembles what he’s looking to make, and he can have the same fights with **Claude** I can.",
-    "Takuma Kakehi traces the Bootstrap era, when by **2013** half the web had the same gray background, the same blue button, the same twelve-column grid, and “it looks like Bootstrap” became an insult.",
-    "Build it on what you can do with your own talent and how tools complement you, whether that’s **Figma** or **Claude**.",
-    "Your clients are building their own prototypes now."
-   ],
-   "why": "**Important:** **Figma** is where most of your files live, so changes here can alter your daily workflow.",
-   "tryIt": "Try it on a **copy of a real file** before using it on shared work.",
-   "long": [
-    "Unfortunately, most designers are taking the opposite approach. In a survey of UK creatives, Saeema Ahmed-Kristensen and Ji Han found designers were the most skeptical group, with four in five saying AI dulls creativity. AI has basically taken the entry-level work that we used to train designers on.",
-    "We’re on pace to run out of good designers with judgment as the industry consolidates at exactly the wrong time, when it’s those people who are the one thing worth paying for, if they would just understand how their role has changed. The instinct isn’t crazy and you can see it in the work. Paul Boag said that no designer should build a reputation on refusing AI, because the label is vague, it turns away the people who want to try it, and it will age badly.",
-    "Clients can get competent craft work from dozens of outlets now, but what’s missing is that there are still limited experts on understanding quality visuals, user experience, strategy, or code. A founder opens Lovable or v0, describes the app they want, and watches as a version of their vision comes to life without ever having to write a single line of code. Andrej Karpathy nicknamed this vibe coding and the term, which I find slightly vomit-inducing, went from a tweet to a behavior reality in weeks."
-   ]
-  },
-  {
    "date": "25 Dec",
    "source": "NN/g",
    "title": "Top 10 UX Videos of 2026",
@@ -363,52 +345,40 @@
    ]
   },
   {
-   "date": "24 Dec",
-   "source": "UX Collective",
-   "title": "Good enough for whom?",
-   "summary": "We usually measure enough against our own constraints. The people using the work measure it against what they had before.",
-   "url": "https://uxdesign.cc/good-enough-for-whom-bdfeab70dd3a?source=rss----138adf9c44c---4",
-   "keywords": [
-    "UX"
-   ],
-   "priority": "medium",
-   "points": [
-    "Simon, Psychological Review (**1956**) Herbert Simon described a version of this seventy years ago.",
-    "In **1956** he wrote that organisms adapt well enough to ‘ satisfice ’."
-   ],
-   "why": "It shows how AI is changing design work.",
-   "tryIt": "Read the source and pick **one idea** to test in your next project.",
-   "long": [
-    "Every designer has met the screen they couldn’t let go of. You can only say something is enough if you know what more would look like. It comes out of his work on bounded rationality: the idea that our time and attention are limited, so we can’t search for the best option every time.",
-    "What it should mean is better enough for the people using our products. Having an initial destination does not take away your ability to course correct.” — Lea Verou, The Hovercar Framework for Deliberate Product Design There’s a possible objection here. Even then, that first version needs thinking behind it: a hypothesis, the assumptions we’re testing, an idea of where it could go, and the metrics we want to move."
-   ]
-  },
-  {
-   "date": "20 Dec",
+   "date": "16 Dec",
    "source": "Adobe",
-   "title": "How to Turn Off Generative AI in Photoshop and Lightroom",
-   "summary": "Adobe now lets you switch off every generative AI tool in Photoshop and Lightroom with a single checkbox.",
-   "url": "https://fstoppers.com/artificial-intelligence/adobe-lets-photographers-turn-generative-ai-photoshop-and-lightroom-906054",
+   "title": "Adobe adds a one-click switch to turn off generative AI in Photoshop and Lightroom",
+   "summary": "Adobe's new checkbox in Photoshop and Lightroom greys out Generative Fill, Generative Remove and Generative Expand, but leaves older tools like subject selection alone.",
+   "url": "https://startupfortune.com/adobe-adds-a-one-click-switch-to-turn-off-generative-ai-in-photoshop-and-lightroom/",
    "keywords": [
+    "Adobe",
     "Photoshop",
     "generative"
    ],
-   "priority": "medium",
+   "priority": "high",
    "points": [
-    "Adobe announced the new setting on December 16, and it appears once you update to **Photoshop** 28.1, Lightroom 10.1, or Lightroom Classic 16.1.",
-    "A few weeks before the announcement, in late November, The New York Times told its contributing photographers to avoid **Photoshop** 2027 while on assignment."
+    "**Adobe**'s new checkbox in **Photoshop** and Lightroom greys out **Generative** Fill, Generative Remove and Generative Expand, but leaves older tools like subject selection alone.",
+    "**Adobe** said on December 16 that **Photoshop** and Lightroom users can switch off its **generative** AI features, according to TechCrunch.",
+    "The setting reaches the desktop and web versions of **Photoshop** and the desktop, Classic and web versions of Lightroom, with the required updates reported as Photoshop **28.1**, Lightroom Classic 16.1 and Lightroom 10.1.",
+    "**Adobe**'s growth story for the last two years has been that **generative** AI is the reason to keep paying, with Firefly models wired into **Photoshop**'s core and a credit system that meters how much generating you do."
    ],
-   "why": "Adobe tools often sit in production workflows, so check what is stable and what is beta.",
+   "why": "**Important:** **Adobe** tools often sit in production workflows, so check what is stable and what is beta.",
    "tryIt": "Test the new feature on **one asset** and compare it with your usual process.",
    "long": [
-    "In the same post, Adobe admitted that it isn't always easy for users to tell which of its tools rely on **generative** AI. In **Photoshop**, the disabled tools stay on screen but are grayed out, while in Lightroom it appears that most of them disappear from the interface altogether. What surprised me is how far past the \"make me a picture\" category Adobe went.",
-    "Its **Photoshop** help page also lists Neural Filters, AI Denoise, and AI Sharpen among the features that go dark when you uncheck the box. Denoise isn't on the Lightroom list, so you can keep cleaning up high-ISO files there. I have never understood that argument, since I want every feature available and I'll decide out in the field what is valuable to me."
+    "It's ticked by default, skips third-party plugins, and Illustrator and InDesign are due to follow by January. If you pay for Creative Cloud and never wanted **Generative** Fill in your toolbar, you can now hide it. DPReview reports the control is a single checkbox, labeled 'Enable generative AI features', in the Preferences menu under a Generative AI section.",
+    "The switch covers the tools **Adobe** has spent two years building its pitch around: **Generative** Fill, Generative Remove and Generative Expand. DPReview says that once you untick the box, those options are grayed out in **Photoshop**, and some Lightroom features may disappear from view entirely. Older machine-learning tools such as subject selection in Photoshop and smart masks in Lightroom keep working, according to the coverage.",
+    "If your objection is to generated pixels, that's the line **Adobe** has drawn. Adobe also said it's working on letting people disable individual **generative** features rather than using one blanket switch, so the all-or-nothing design is a first step, not the finished product. Adobe announced on June 25 it will acquire Topaz Labs, maker of the Emmy-winning Astra video upscaling and Wonder image retouching models, integrating its NeuroStream on-device inference technology into Creative Cloud and Firefly."
    ],
    "also": [
     {
-     "source": "Yahoo Tech",
-     "title": "Tired of Generative AI? Adobe Just Added an Off Switch to Photoshop and Lightroom",
-     "url": "https://tech.yahoo.com/ai/meta-ai/articles/tired-generative-ai-adobe-just-010037618.html"
+     "source": "Fstoppers",
+     "title": "How to Turn Off Generative AI in Photoshop and Lightroom",
+     "url": "https://fstoppers.com/artificial-intelligence/adobe-lets-photographers-turn-generative-ai-photoshop-and-lightroom-906054"
+    },
+    {
+     "source": "WinBuzzer",
+     "title": "Adobe Photoshop and Lightroom Get a Generative AI Off Switch",
+     "url": "https://winbuzzer.com/2026/12/17/photoshop-and-lightroom-get-a-generative-ai-off-switch-xcxwbn/"
     },
     {
      "source": "Unite.AI",
@@ -416,9 +386,9 @@
      "url": "https://www.unite.ai/adobe-adds-generative-ai-opt-outs-to-photoshop-and-lightroom-classic/"
     },
     {
-     "source": "The Verge",
-     "title": "Photoshop and Lightroom will let you disable generative AI",
-     "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai"
+     "source": "Creative Bloq",
+     "title": "Adobe announces AI off button for Photoshop and Lightroom",
+     "url": "https://www.creativebloq.com/news/adobes-new-ai-off-button-is-a-welcome-response-to-frustrated-users"
     },
     {
      "source": "TechCrunch",
@@ -446,14 +416,14 @@
      "url": "https://www.ghacks.net/2026/12/23/photoshop-lightroom-turn-off-generative-ai/"
     },
     {
+     "source": "Notebookcheck",
+     "title": "Adobe Photoshop now has an AI off switch",
+     "url": "https://www.notebookcheck.net/Adobe-Photoshop-now-has-an-AI-off-switch.1480934.0.html"
+    },
+    {
      "source": "PetaPixel",
      "title": "Adobe Adds Generative AI Kill Switch to Lightroom and Photoshop",
      "url": "https://petapixel.com/2026/12/16/adobe-adds-generative-ai-kill-switch-to-lightroom-and-photoshop/"
-    },
-    {
-     "source": "Inc.com",
-     "title": "Adobe Faced Intense Backlash for Forcing AI Into Photoshop. Now You Can Turn It Off",
-     "url": "https://www.inc.com/jason-aten/adobe-faced-intense-backlash-for-forcing-ai-into-photoshop-now-you-can-turn-it-off/91457107"
     },
     {
      "source": "Gizmodo",
@@ -461,19 +431,19 @@
      "url": "https://gizmodo.com/adobe-is-giving-artists-an-off-switch-for-its-ai-obsession-2000853477"
     },
     {
+     "source": "TechRepublic",
+     "title": "Adobe Adds a Generative AI Off Switch to Photoshop and Lightroom",
+     "url": "https://www.techrepublic.com/article/news-adobe-photoshop-lightroom-generative-ai-off-switch/"
+    },
+    {
      "source": "PCMag",
      "title": "Adobe Photoshop, Lightroom Get AI Toggle: Here’s How to Turn AI Off",
      "url": "https://www.pcmag.com/news/adobe-photoshop-lightroom-get-ai-toggle-heres-how-to-turn-ai-off"
     },
     {
-     "source": "WinBuzzer",
-     "title": "Adobe Photoshop and Lightroom Get a Generative AI Off Switch",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ2dfNngxQ2VLZVM0cHBkelZMN0hhbVYwNmNsQW5qRWl3dDdOV0FjYXQ5ZFhXZTFseTI4V0p6bS00QU1wUk5mTXh1dHpYbWZyRUtOODlKbkg3SHloTFdEeTdKaHVIek9NOGVKZXVoVzlmSTVhR1c3WjUzNTMwaU4zclV5RVFWTFFxUHRNMXd5bUhaZzhSbUg3cm9Yaw?oc=5"
-    },
-    {
-     "source": "MacRumors",
-     "title": "Photoshop and Lightroom Now Let You Disable Generative AI",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9xOURZY1pLRnRrOU9qenlQYWowWGY3OGh1QjFhb3EwTWdXUC1qMy1vX2lfaGc1RFJnekw2T1VxbDlYT1NidVlIcS1YSGxzY1FZXzBWazJHd3N2eU5Ua1lvaU1LaVBOQWRLQUxJLWxNV3dRMGM?oc=5"
+     "source": "Imaging Resource",
+     "title": "Adobe Adds a Switch to Disable Generative AI Features in Photoshop and Lightroom",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNanBud2F5Tm1WYk03cGhlT3lobldJV3YyUk9RUGVlNDRRSTNXOHZqOGhRdEw2LWxoSUNYbm5zQThCeG5SQ3F3b1VkNm9fVkdubFp2S29vaEZuY19CLUh2cF9GMXpvTUl2STdsZjFCVGcyT2dlN1EwdUJOcldkSmxobmdVVFVrdXZwM0pSdWp6ZTR6RlB2VlAzUm5DTG1QbGZRX1hWdC1jTXpTY0syeU14a1J4RlZPOUR6T2RN?oc=5"
     }
    ]
   },
@@ -562,30 +532,35 @@
    ]
   },
   {
-   "date": "19 Dec",
+   "date": "10 Dec",
    "source": "Canva",
-   "title": "Canva AI Features: Capabilities, Pricing, and What G2 Users Say",
-   "summary": "Your buyers are comparing you right now – see where you stand. Learn about our contributor guidelines, process, and timeline.",
-   "url": "https://learn.g2.com/canva-ai-features",
+   "title": "Canva Cora shifts AI creative work to whole campaigns",
+   "summary": "Cora coordinates creative projects inside Canva, putting brand governance, revision costs and human approval at the center of AI production.",
+   "url": "https://www.contentgrip.com/canva-cora-ai-campaign-workflow/",
    "keywords": [
     "Canva"
    ],
    "priority": "medium",
    "points": [
-    "**Canva** also earns 93% for both Customization and Image Quality in G2’s Winter **2027** Grid® Report for AI Image Generators.",
-    "I evaluated **Canva**’s AI features using 540 AI-related G2 reviews from December **2025** to December 2026, G2’s Winter 2027 Grid® Reports, and Canva’s official documentation."
+    "Cora coordinates creative projects inside **Canva**, putting brand governance, revision costs and human approval at the center of AI production.",
+    "**Canva** has begun rolling out Cora, an AI assistant designed to coordinate creative projects rather than generate individual assets in isolation."
    ],
    "why": "It shows how AI is changing design work.",
    "tryIt": "Read the source and pick **one idea** to test in your next project.",
    "long": [
-    "**Canva** AI helps users create designs, draft copy, generate images, and edit visuals without leaving Canva. This guide covers Canva’s AI features, common workflows, pricing, and when upgrading makes sense. I used the Grid Reports to benchmark feature satisfaction and Canva’s documentation to verify access, pricing, usage limits, and controls.",
-    "**Canva**’s core AI features include Magic Design, AI presentations, Magic Write, Magic Media, Dream Lab, Background Remover, Magic Eraser, Magic Edit, Magic Expand, Magic Resize, and Magic Switch. Together, they help users start, refine, and adapt creative assets. Magic Design turns a brief into an editable first layout."
+    "In its December 8 announcement , **Canva** described an assistant that can work across presentations, websites, video, email and social content. The more important test for brand teams is whether the resulting materials remain usable after a brief changes, an offer needs correcting or another colleague takes ownership. Canva previously divided AI work among task-specific agents.",
+    "In its launch examples, **Canva** describes a team supplying a brief and related Slack conversation, then receiving a presentation, social assets and a short campaign summary together. The company's help documentation also describes planning, research, editing and data analysis capabilities. Canva also describes generating a brand kit from an existing website, PDF or design."
    ],
    "also": [
     {
-     "source": "PetaPixel",
-     "title": "Canva Now Lets Users Turn Off Generative AI Features",
-     "url": "https://petapixel.com/2026/11/19/canva-now-lets-users-turn-off-generative-ai-features/"
+     "source": "Small Business Trends",
+     "title": "Canva Unveils Cora: The Revolutionary AI That Transforms Creative Work",
+     "url": "https://smallbiztrends.com/canva-unveils-cora-the-revolutionary-ai-that-transforms-creative-work/"
+    },
+    {
+     "source": "marketech apac",
+     "title": "Canva gives its AI a creative role with the launch of ‘Cora’",
+     "url": "https://marketech-apac.com/canva-gives-its-ai-a-creative-role-with-the-launch-of-cora/"
     }
    ]
   },
@@ -696,35 +671,6 @@
    ]
   },
   {
-   "date": "16 Dec",
-   "source": "Adobe",
-   "title": "Adobe Photoshop Now Has An AI Killswitch For Those Who Just Don't Want It",
-   "summary": "This toggle is also coming to Illustrator, InDesign, Premiere and After Effects.",
-   "url": "https://www.engadget.com/2348144/adobe-photoshop-has-an-ai-killswitch/",
-   "keywords": [
-    "Adobe",
-    "Photoshop"
-   ],
-   "priority": "medium",
-   "points": [
-    "People will have to update to **Photoshop** 28.1, Lightroom Classic 16.1 and Lightroom 10.1 to gain access.",
-    "**Adobe** **Photoshop** is getting a new toggle that should please creatives who hate dealing with AI, according to a report by TechCrunch ."
-   ],
-   "why": "**Adobe** tools often sit in production workflows, so check what is stable and what is beta.",
-   "tryIt": "Test the new feature on **one asset** and compare it with your usual process.",
-   "long": [
-    "It's rolling out now, so look for \"Enable generative AI features\" in the settings menu and unselect it to turn off all of those tools. However, traditional machine learning tools that don't rely on generative AI will still be available after hitting that toggle. The same toggle is also currently rolling out to the photo-editing app Lightroom.",
-    "It'll be available for **Photoshop** users on the web and desktop, in addition to Lightroom Classic and Lightroom users. The company has announced plans to bring the AI killswitch to Illustrator, InDesign, Premiere and After Effects in the future. **Adobe** is going even further to distinguish its traditional features from newer AI tools."
-   ],
-   "also": [
-    {
-     "source": "Notebookcheck",
-     "title": "Adobe Photoshop now has an AI off switch",
-     "url": "https://www.notebookcheck.net/Adobe-Photoshop-now-has-an-AI-off-switch.1480934.0.html"
-    }
-   ]
-  },
-  {
    "date": "23 Oct",
    "source": "Figma",
    "title": "How to put your design system to work with the Figma agent",
@@ -803,34 +749,6 @@
    "long": [
     "Automation isn’t the only value that AI assistance provides for **UX** work; it can also help you produce work faster or improve the quality of what you’re already making. To get started: Pick one high-frequency, low-precision task you’ve done without AI’s help this week (such as creating placeholder copy for a wireframe) and hand it to AI the next time it comes up. Your organization may limit which AI tools you can use, but a single approved product often functions in multiple environments (Copilot, for example, has its own app and also works as a sidebar in Excel).",
     "AI tools relevant to **UX** work can usually be used across 3 different types of environments: their own standalone app, embedded in another app as a sidebar or extension, or in an integrated development environment (IDE). For most UX practitioners, standalone desktop and mobile apps (such as the Claude desktop app, Gemini chat in a web browser, or the Perplexity mobile app) are the home base. Lower-level models can produce weaker results on complex work, but using higher-level models for everything wastes tokens (the units AI providers use to measure and limit usage) ."
-   ]
-  },
-  {
-   "date": "30 Nov",
-   "source": "Midjourney",
-   "title": "What Is Midjourney? How to Use This AI Image Generator (2026)",
-   "summary": "Start your free trial with Shopify today—then use these resources to guide you through every step of the process. It's an AI tool that turns text prompts into images and video.",
-   "url": "https://www.shopify.com/blog/what-is-midjourney",
-   "keywords": [
-    "Midjourney"
-   ],
-   "priority": "medium",
-   "points": [
-    "Since it was introduced in **2022**, **Midjourney** has evolved, now offering a web interface that makes it easier for non-designers to use.",
-    "**Midjourney** is one of a handful of generative AI tools that turn plain-language text prompts into images and short video clips."
-   ],
-   "why": "It shows how AI is changing design work.",
-   "tryIt": "Read the source and pick **one idea** to test in your next project.",
-   "long": [
-    "See what it costs, its limits, and how to write better prompts. Even if only 10% of those images are good enough to test in-market, that’s still around 50 fresh ad variants a day, letting Ridge test more creative than any human design team could produce. Here’s how AI image generators like **Midjourney** work, and how you can use them in your business.",
-    "**Midjourney** is a generative AI tool that turns natural language prompts into images and video clips, letting you generate everything from simple line drawings to photorealistic, painterly, cinematic, surreal, and other aesthetic styles. Describe a scene—its style, lighting, composition—and Midjourney AI produces multiple image options matching your prompt, which you can then refine. AI tools like Midjourney can generate product mockups , visual ideas for marketing campaigns, banner ads , and social media graphics."
-   ],
-   "also": [
-    {
-     "source": "The Decoder",
-     "title": "Midjourney is back with a major V9 update to its AI image generator",
-     "url": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/"
-    }
    ]
   },
   {
@@ -994,26 +912,6 @@
      "url": "https://mlq.ai/news/canva-launches-cora-a-unified-ai-design-agent-built-to-run-at-over-90-lower-cost-after-pausing-canva-ai-20/"
     }
    ]
-  },
-  {
-   "date": "9 Dec",
-   "source": "Midjourney",
-   "title": "Best AI Image Generators: ChatGPT, Gemini, Firefly and Midjourney Compared",
-   "summary": "Compare the best AI image generators: ChatGPT Images, Gemini, Adobe Firefly and Midjourney, with free limits, prices, commercial use and common fixes.",
-   "url": "https://www.ghacks.net/chatgpt-revolution-top-ai-image-generators-of-2023/",
-   "keywords": [
-    "Firefly",
-    "Midjourney",
-    "ChatGPT",
-    "Gemini"
-   ],
-   "priority": "high",
-   "points": [
-    "Best AI Image Generators: **ChatGPT**, **Gemini**, **Firefly** and **Midjourney** Compared"
-   ],
-   "why": "**Important:** Adobe tools often sit in production workflows, so check what is stable and what is beta.",
-   "tryIt": "Test the new feature on **one asset** and compare it with your usual process.",
-   "long": []
   },
   {
    "date": "9 Dec",
@@ -1253,83 +1151,73 @@
    ]
   },
   {
-   "date": "24 Nov",
+   "date": "25 Nov",
    "source": "Adobe",
-   "title": "The New York Times Restricts Photoshop 2027 Over AI Metadata",
-   "summary": "The Verge reported on November 24, 2026 that The New York Times had directed freelance photographers not to use Adobe Photoshop 2027, release 28.0.0 or subsequent updates.",
-   "url": "https://www.unite.ai/the-new-york-times-restricts-photoshop-2027-over-ai-metadata/",
+   "title": "The New York Times bars Photoshop 2027 from assignments over unclear AI use",
+   "summary": "Photography leaders Meaghan Looram and Josh Haner sent contributors the instruction without naming a single Photoshop feature to avoid.",
+   "url": "https://startupfortune.com/the-new-york-times-bars-photoshop-2027-from-assignments-over-unclear-ai-use/",
    "keywords": [
     "Photoshop"
    ],
    "priority": "medium",
    "points": [
-    "The Verge reported on November 24, **2026** that The New York Times had directed freelance photographers not to use Adobe **Photoshop** 2027.",
-    "Adobe’s November **2026** release notes identify the desktop update as version 28.0 and show AI spread across guided editing."
+    "**Photoshop**'s newest release, **28.0.0**, is off limits to contributing photographers working for The New York Times.",
+    "In an email first reported by The Verge on Tuesday, November 24, the paper told them to stay away from Adobe's new **Photoshop** 2027, including every later update."
    ],
    "why": "Adobe tools often sit in production workflows, so check what is stable and what is beta.",
    "tryIt": "Test the new feature on **one asset** and compare it with your usual process.",
    "long": [
-    "The email from Times photography leaders Meaghan Looram and Josh Haner says the features use AI “in ways that may not be apparent to users.” Its requirement applies to all contributing photographers working on Times assignments; it does not extend to every **Photoshop** version or to other editing software. Neither Adobe nor the Times immediately responded to a request for more information. An AI Assistant in beta gives step-by-step guidance for editing tasks.",
-    "Firefly Upscaler 2 is designed to preserve faces, textures and fine details when images are enlarged for large-format printing or high-resolution delivery. Relight can change lighting or introduce new sources after the shot, and the upgraded Remove tool detects and removes related shadows, reflections, ripples and other environmental traces. Which specific **Photoshop** feature prompted the Times’ directive remains unidentified."
+    "Anyone who has already upgraded can return to **version 27.0**, though no further back, PetaPixel reported on November 24. The reason is that you can't always see when the software is using generative AI. Times spokesperson Graham James told PetaPixel that certain functions in **Photoshop** 2027 use generative AI \"in ways that may not be apparent to users of the software.\" The email, as The Verge reported it, spells out the risk: using them can result in metadata identifying photographs as AI-generated.",
+    "If you've already updated, PetaPixel says you can roll back to **Photoshop** 27.0, but no earlier as of its writing. Adobe shipped Photoshop 2027 at its MAX conference on November 10, and the names of its new tools are an uneven guide. Relight, which lets you add up to three light sources after the shot, doesn't, although Adobe's own research page calls it a generative AI feature."
    ],
    "also": [
+    {
+     "source": "Unite.AI",
+     "title": "The New York Times Restricts Photoshop 2027 Over AI Metadata",
+     "url": "https://www.unite.ai/the-new-york-times-restricts-photoshop-2027-over-ai-metadata/"
+    },
     {
      "source": "Techaeris",
      "title": "Avoid Photoshop 2027: New York Times Tells Photographers, Over AI Metadata",
      "url": "https://techaeris.com/2026/11/27/avoid-photoshop-2027-new-york-times-tells/"
     },
     {
-     "source": "The Verge",
-     "title": "The New York Times warns photographers not to update Photoshop over AI features",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features"
-    },
-    {
      "source": "Boing Boing",
      "title": "New York Times bans Adobe Photoshop 2027 over AI tool use and metadata disclosures",
      "url": "https://boingboing.net/2026/11/25/new-york-times-bans-adobe-photoshop-2027-over-ai-tool-use-and-metadata-disclosures.html"
-    },
-    {
-     "source": "Startup Fortune",
-     "title": "The New York Times bars Photoshop 2027 from assignments over unclear AI use",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMHoyY25XSjFCMTNydERiWGl5TXFaVUZGY2JRcjV1ZUUtcTJQQzBDNHdIQnZ3dU14am95WXNkaXNSSk1oUGY1amIyTE5tU1hSaVZCMnBBUm9Ec1FibzBBUVFsYUVqVWtKajBNd2c5dlBuVnB4NU1abG83bmUzM3RGaWNmRVFPbjFodG1IaGFRMHBaeDBfbXZRM0lPNkJqbGNONmkxZ29R?oc=5"
     }
    ]
   },
   {
    "date": "24 Nov",
    "source": "Canva",
-   "title": "Canva opens its design tools to AI agents and outside developers",
-   "summary": "New APIs, service accounts, and access to its Craft image model let companies build Canva into their own products.",
-   "url": "https://thenextweb.com/news/canva-mcp-ai-agents-developers",
+   "title": "Canva opens AI tools to developers in platform push",
+   "summary": "The news: Canva has expanded access to its AI models and design tools, allowing developers to build its technology into their own products and pay for usage.",
+   "url": "https://www.capitalbrief.com/briefing/canva-opens-ai-tools-to-developers-in-platform-push-cae13933-6ca2-45c8-afaa-2525e6f61402/",
    "keywords": [
     "Canva"
    ],
    "priority": "medium",
    "points": [
-    "Those who come in through an AI assistant are **2.5** times more likely to use its AI tools.",
-    "New APIs, service accounts, and access to its Craft image model let companies build **Canva** into their own products."
+    "The news: **Canva** has expanded access to its AI models and design tools, allowing developers to build its technology into their own products and pay for usage.",
+    "The context: **Canva** is expanding two ways for developers to use its technology."
    ],
-   "why": "Agents act on your files for you, so agree what they may change and who reviews it.",
-   "tryIt": "Give an agent **one small, reversible task** and review every change.",
+   "why": "It shows how AI is changing design work.",
+   "tryIt": "Read the source and pick **one idea** to test in your next project.",
    "long": [
-    "**Canva** is opening its design tools to AI agents and to developers building other products. The company has made its MCP server generally available with no waitlist, and added new APIs so Canva can run inside other software rather than only in its own apps. Canva’s server, built on it, already powers millions of design tasks inside assistants such as ChatGPT , Claude, and Gemini.",
-    "**Canva** becomes the design layer inside Claude with new Anthropic partnership. Moreover, Canva says nearly 500,000 people have signed up through MCP since October, and that usage grew 93% in a month. Agents can now generate editable designs, images, and video, remove backgrounds, turn flat images into layered files, and resize and export the finished work."
+    "The first is Model Context Protocol (MCP), an open standard that allows AI assistants to connect to outside software and use its tools. **Canva** already supports design tasks through ChatGPT, Claude and Gemini, and has removed the approval process for developers wanting to connect their own AI applications. The second is through application programming interfaces (APIs), which allow developers to incorporate Canva’s technology directly into their own software.",
+    "Developers can also access **Canva**’s homegrown Craft image generation model. Through service accounts, eligible businesses can use these APIs without requiring every customer to have a Canva account. This allows companies to offer Canva-powered design features within their own products."
    ],
    "also": [
     {
-     "source": "Capital Brief",
-     "title": "Canva opens AI tools to developers in platform push",
-     "url": "https://www.capitalbrief.com/briefing/canva-opens-ai-tools-to-developers-in-platform-push-cae13933-6ca2-45c8-afaa-2525e6f61402/"
-    },
-    {
-     "source": "Dealroom",
-     "title": "Canva opens its design engine to every AI agent",
-     "url": "https://app.dealroom.co/news/note/canva-opens-its-design-engine-to-every-ai-agent"
+     "source": "The Next Web",
+     "title": "Canva opens its design tools to AI agents and outside developers",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xamJLQmRIeV83X1kzdVRPS3UtNW1jdGJaazN4OGlQTFJyNjk1S0VMRzhpQUNRc0V4ZnlyZF9xTFloNm4wOHVsQlNIQ3UxTGNMSU5tZ3RXM2RSQnFrWHFBaDZvT004TEl4OVE?oc=5"
     },
     {
      "source": "Dataconomy",
      "title": "Canva Opens Design Tools To AI Agents And Developers",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPejRPekNDUEtvLTRJb1VZRHZEZGZRQlh0RXZ5WmhSWC1HQmpjSjExdC1weldTTW9TUlRMYmlLbWFoVHR0REx4MGRmeTdnd2gyT1A1Z0JLUlpWd3J0bFhGQk5saWtFeFZWSkFJb2k5X1pUZ0NOcUtkZGFLYVJvNU5yNnlQR2pxQTcwb2pKRU83ZW0?oc=5"
+     "url": "https://dataconomy.com/2026/11/25/canva-opens-design-tools-to-ai-agents-and-developers/"
     }
    ]
   },
@@ -1648,6 +1536,35 @@
    "long": [
     "Like any effect in **Figma**, you can combine 3D transforms with other effects like shaders, animate them with Figma Motion, or explore with the **agent** to take your work in new directions. For the Figma Brand Studio team, these tools help us explore spatial layouts in new ways, save time by automating tedious tasks, and build on each other’s ideas from the design phase all the way through to animation. Our team put these effects to work on a fitting project: the launch video for 3D transforms.",
     "For the 3D transforms launch video, the team’s brief was simple: push the feature as far as we could, to the edges of what’s possible in **Figma**. We began scoping the video through exploration, testing how brand elements relate to one another in static spaces and in motion, making layouts feel more playful, immersive, or dimensional. These are a few of the use cases we landed on for the launch video."
+   ]
+  },
+  {
+   "date": "12 Nov",
+   "source": "Adobe",
+   "title": "Adobe Firefly Expands as the AI Creative Studio, Bringing Adobe’s Trusted Creative Tools to Every Creator",
+   "summary": "Adobe Expands Creative Agent Across Creative Cloud and Firefly, Previews Local MCP Integrations, and Adds Always-On Agents, Firefly Design, Firefly Builder, and More Third-Party Models.",
+   "url": "https://futurumgroup.com/insights/adobe-firefly-expands-as-the-ai-creative-studio-bringing-adobes-trusted-creative-tools-to-every-creator/",
+   "keywords": [
+    "Adobe",
+    "Firefly"
+   ],
+   "priority": "medium",
+   "points": [
+    "The News: On November 10, **2026**, at **Adobe** MAX in Miami Beach, Adobe expanded Adobe Creative Agent across Creative Cloud and Adobe **Firefly**.",
+    "Recent model additions include Dreamina Seedance **2.5**, Kling 4.0, GPT Image 2.6 Sunburst, GPT Image 2.6 Flare, and Nano Banana 2.1."
+   ],
+   "why": "**Adobe** tools often sit in production workflows, so check what is stable and what is beta.",
+   "tryIt": "Test the new feature on **one asset** and compare it with your usual process.",
+   "long": [
+    "**Adobe** expanded Adobe Creative Agent across Creative Cloud and **Firefly** and previewed local MCP integrations that let third-party agents edit native Photoshop, Illustrator, Premiere, and After Effects files. Adobe is positioning its applications and file formats as the place any agent does creative work, which raises the bar for its own agent. Creative Agent powers Firefly AI Assistant (beta), which adds customization for reusable formats, colors, brand guidelines, characters, and products; Plan Mode, which lets users review and approve a plan before the agent starts; and a Model Selector.",
+    "Creative Agent is now available in **Firefly** Boards, and AI Assistants (beta) are available in Premiere, Illustrator, InDesign, After Effects, Frame.io, and the Photoshop beta app. **Adobe** also previewed local MCP integrations that let creators direct a third-party agent to edit native Photoshop, Illustrator, Premiere, and After Effects files, with layers, sequences, and compositions kept editable. New Firefly capabilities include always-on agents (preview) that handle recurring tasks such as organizing incoming assets, checking quality, and preparing content for different channels in the background."
+   ],
+   "also": [
+    {
+     "source": "Adobe Newsroom",
+     "title": "Adobe Firefly Expands as the AI Creative Studio, Bringing Adobe’s Trusted Creative Tools to Every Creator",
+     "url": "https://news.adobe.com/news/2026/11/adobe-firefly-expands"
+    }
    ]
   },
   {
@@ -1974,6 +1891,32 @@
    "long": [
     "**UX** also discovers what users need, strengthens the team’s shared judgment about what to build, and evaluates what gets built. This article examines Anthropic’s playbook to show where it leaves UX out and what UX teams can do about it. UX has long fought to defend its place in the traditional SDLC.",
     "Context can include coding conventions, brand guidelines, security rules, and **UX** standards. Designers parse the documented requirements to create, iterate on, and test designs. The product owner mocks up and iterates on the interface with an AI-design tool, then approves the spec."
+   ]
+  },
+  {
+   "date": "21 Oct",
+   "source": "Google Design",
+   "title": "AI UI design tools: which one to pick (Figma Make, Banani, UX Pilot, Uizard, Galileo AI)",
+   "summary": "Choosing an AI UI design tool wastes hours if you don't know what prompt-to-UI generation actually delivers versus what marketing implies.",
+   "url": "https://www.netguru.com/blog/ai-ui-design",
+   "keywords": [
+    "Figma",
+    "UX",
+    "UI"
+   ],
+   "priority": "high",
+   "points": [
+    "This guide compares **Figma** Make, Banani, **UX** Pilot, Uizard, and Galileo AI directly: what each generates, where design-to-code export breaks down, pricing tiers, and the underlying generative AI for design architecture.",
+    "The comparison below assesses **Figma** Make, Banani, **UX** Pilot, Uizard, and Galileo AI on the criteria that decide whether a tool survives contact with a real project: layout accuracy, component fidelity.",
+    "According to a16z's **2024** report on generative AI in , the technology compresses the first-draft phase of design work dramatically but still requires a human pass before anything reaches production.",
+    "Running the identical prompt through **Figma** Make, Banani, **UX** Pilot, Uizard, and Galileo AI surfaces real differences in output quality, not just interface polish."
+   ],
+   "why": "**Important:** **Figma** is where most of your files live, so changes here can alter your daily workflow.",
+   "tryIt": "Try it on a **copy of a real file** before using it on shared work.",
+   "long": [
+    "Most AI **UI** design tool comparisons fail because reviewers test onboarding screens, not the workflow that decides project timelines: turning a written brief into a usable, exportable layout under real design system constraints. When AI output falls short of production quality, teams often turn to a professional UI design agency to refine the layout under real design system constraints. According to a16z's analysis of generative AI in UI/**UX** , prompt-to-UI generation is collapsing early-stage layout iteration from days to hours for teams that adopt it before scaling a design system around it.",
+    "Quick win: if your team already designs in **Figma**, run tomorrow's feature brief through Figma Make before opening a blank canvas. The sections below break down each tool's architecture, export quality, and where prompt-to-**UI** generation still needs a designer's hand. Prompt-to-UI generation produces a first-draft layout, not a shippable product.",
+    "That gap is the entire hype-versus-reality gap in AI **UI** design right now. Understanding their strengths helps explain why the gap between first draft and production-ready design remains so significant. What none of the five tools handles well: accessibility compliance, responsive edge cases beyond the breakpoints they were prompted for, or design tokens that map cleanly onto an existing component library without designer intervention."
    ]
   },
   {
